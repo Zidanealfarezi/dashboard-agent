@@ -1,0 +1,118 @@
+{
+  "id": "isk-2026-11-29",
+  "plan_date": "2026-11-29",
+  "status": "draft_awaiting_owner_acc",
+  "character_id": "isk",
+  "kind": "video",
+  "duration_seconds": 10,
+  "final_duration_seconds": 14.07,
+  "role_tags": [
+    "solusi praktis mandor dan toko bangunan (pagar kebun tahan karat, kereta sorong medan berat)",
+    "uji ketahanan ekstrem material (stress test paku cap keris vs paku kiloan, tes lentur kawat)"
+  ],
+  "role_reason": "Rotasi 4 pilar wajib: 28 November Paku Cap Keris, 27 November Kawat Duri Diamond, 26 November Kawat Licin Diamond, 24 November Kawat Duri Diamond, 23 November Kereta Sorong Five Star. Pilar yang paling lama tidak tampil adalah Kereta Sorong Five Star (23 November, enam hari), jadi hari ini pilar itu dipakai lagi dengan format Uji Ketahanan Fisik yang berbeda dari 23 November: bukan uji beban semen di halaman datar, melainkan bak penuh batu didorong melewati jalan tanah dan kerikil bergelombang sambil memperlihatkan rangka serta bak tetap lurus. Tidak ada tema timbangan 25 kg dan tidak ada nomor WhatsApp di naskah maupun caption.",
+  "title": "Kereta Sorong Five Star Penuh Batu Lewat Jalan Bergelombang",
+  "hook": "Bak kereta sorong penuh batu didorong melewati jalan kerikil bergelombang dan rangkanya tetap lurus",
+  "story": "Di halaman proyek rumah sederhana, seorang mandor sudah memegang gagang kereta sorong Five Star merah sejak frame pertama; bak baja merahnya penuh batu abu-abu dan stiker putih FIVE STAR di pipa gagang kiri menghadap kamera. Ia mendorong kereta itu melewati jalan tanah dan kerikil yang tidak rata, roda anginnya melewati batu-batu lepas, sementara bak dan rangka merah tetap lurus tanpa meleyot. Penutup: ia berhenti, menurunkan kereta sampai kedua kakinya menyentuh tanah, lalu mengangguk tenang ke arah bak sambil mengarahkan penonton bertanya ukuran lewat DM tanpa nomor WhatsApp.",
+  "caption": "Kereta sorong Five Star dibawa penuh batu lewat jalan bergelombang dan rangkanya tetap lurus. Mau tanya ukuran bak yang cocok untuk proyek? Balas di DM ya.\n#keretasorong #fivestar #alatproyek #materialmedan",
+  "hashtags": [
+    "#keretasorong",
+    "#fivestar",
+    "#alatproyek",
+    "#materialmedan"
+  ],
+  "image_prompt": "Pakai referensi produk resmi characters/isk/assets/brand/kereta_sorong_five_star_angle.jpg dan characters/isk/assets/brand/kereta_sorong_five_star_top.jpg: bak plat baja press merah cerah, rangka pipa merah dengan bemper lengkung depan, stiker putih FIVE STAR di pipa gagang kiri, grip karet hitam, ban angin tebal berulir. Tidak membuat master wajah baru; mandor digambarkan generik tanpa mengklaim identitas karakter lain.",
+  "concept_options": [
+    {
+      "id": "A",
+      "format": "Follow shot handheld berjalan di samping kereta, satu take, kamera setinggi pinggang",
+      "opening": "Sejak 0.0s kereta sorong merah sudah penuh batu di tangan mandor, stiker FIVE STAR di gagang kiri menghadap kamera",
+      "camera": "Handheld smartphone setinggi pinggang berjalan mundur pelan di samping kereta, goyangan langkah natural, tidak ada cut",
+      "core_action": "Mendorong kereta penuh batu melewati kerikil bergelombang, roda angin melewati batu lepas, bak dan rangka tetap lurus",
+      "closing": "Berhenti, menurunkan kereta sampai kedua kaki menyentuh tanah, satu anggukan tenang ke arah bak",
+      "risk": "Batu bisa tampak melayang atau berjatuhan; wajib dijaga oleh aturan kontinuitas properti di prompt"
+    },
+    {
+      "id": "B",
+      "format": "Makro statis sudut rendah tepat di depan roda, hanya roda dan bak, tanpa wajah",
+      "opening": "Sejak 0.0s hanya roda angin dan bibir bak merah yang terlihat di atas kerikil",
+      "camera": "Statis sangat rendah di permukaan jalan, fokus ke ban dan batu lepas",
+      "core_action": "Roda menggilas kerikil satu per satu sampai melewati jalur bergelombang",
+      "closing": "Kaki kereta menapak tanah mengakhiri gerak",
+      "risk": "Wajah dan konteks ISK hilang total, dan klaim rangka tetap lurus tidak terlihat"
+    },
+    {
+      "id": "C",
+      "format": "Wide statis di halaman proyek, mandor mengisi bak dengan sekop lalu mendorong pergi",
+      "opening": "Kereta kosong dan tumpukan batu di halaman sejak 0.0s",
+      "camera": "Wide statis setinggi mata dari sudut halaman, tanpa gerak kamera",
+      "core_action": "Menyekop batu ke bak sampai penuh lalu mendorong kereta keluar frame",
+      "closing": "Kereta keluar frame, halaman kosong",
+      "risk": "Aksi mengisi memakan separuh durasi sehingga uji jalan bergelombang tidak sempat terlihat, dan sekop menambah properti yang sulit dijaga kontinuitasnya"
+    }
+  ],
+  "concept_selection": {
+    "chosen": "A",
+    "reason": "Uji dorong melewati kerikil memperlihatkan klaim rangka dan bak tetap lurus secara kasat mata dalam satu take, produk merah dan stiker FIVE STAR terbaca sejak detik nol, dan aksinya berbeda dari uji beban semen 23 November, uji pukul paku 28 November, tarik kawat duri 27 November, serta lentur kawat licin 26 November.",
+    "history_checked": "Riwayat terverifikasi ISK lima video terakhir: 28 Nov Paku Cap Keris dipukul miring (published, https://www.tiktok.com/@intansuarkartika/video/7713097768721550644); 27 Nov Kawat Duri Diamond ditarik kencang (published, .../video/7712737378300906758); 26 Nov Kawat Licin Diamond uji lentur (published, .../video/7712355404969217281); 24 Nov Kawat Duri Diamond edukasi lapisan galvanis (published, .../video/7711613614158892294); 23 Nov Kereta Sorong Five Star uji beban semen di halaman datar (published, .../video/7711242735331609908). Tidak ada data views per video di sumber lokal."
+  },
+  "creative": {
+    "character": "Mandor proyek Indonesia pria 50 tahun, kemeja kerja navy pudar berlengan digulung, celana kerja gelap, topi lapangan lusuh, kulit sawo matang, tangan berdebu, ekspresi tenang dan ramah",
+    "background": "Halaman proyek rumah sederhana: jalan tanah padat bercampur kerikil dan batu lepas, tumpukan bata di kejauhan blur, cahaya siang mendung terang dari samping",
+    "action": "Mendorong kereta sorong merah penuh batu melewati jalur kerikil bergelombang, roda angin menggilas batu lepas, bak dan rangka tetap lurus, lalu berhenti dan menurunkan kereta sampai kedua kakinya menapak tanah",
+    "selection_reason": "Satu aksi dorong yang bisa diperiksa frame awal sampai akhir, produk resmi terlihat sejak detik nol, properti hanya kereta dan batunya sehingga kontinuitas mudah dijaga.",
+    "dialogue": "Kereta sorong Five Star penuh batu di jalan bergelombang. PT Intan Suar Kartika rangkanya tetap lurus.",
+    "dialogue_start_seconds": 0.0,
+    "dialogue_read_seconds": 9.0,
+    "action_end_seconds": 9.7
+  },
+  "flow": {
+    "account_id": "flow_2",
+    "model": "Omni 1.2 Flash",
+    "resolution": "720p",
+    "aspect_ratio": "9:16",
+    "outputs": 1,
+    "duration_options_seconds": [4, 6, 8, 10, 12],
+    "duration_chosen_seconds": 10,
+    "estimated_credits_displayed": 30,
+    "references_attached": 2,
+    "verified_from": "Pill komposer Google Flow flow_2 pada 29 November 2026 10.01 WIB: 'Video · 720p · 10 dtk crop_9_16 x1'. Menu akun Coral Gaming pukul 10.05 WIB menampilkan 20 kredit dengan keterangan kredit diperbarui setiap hari pukul 10.35; saldo wajib dibaca ulang setelah pembaruan sebelum reserve."
+  },
+  "shots": [
+    {
+      "seconds": 10,
+      "dialogue": "Kereta sorong Five Star penuh batu di jalan bergelombang. PT Intan Suar Kartika rangkanya tetap lurus.",
+      "dialogue_start_seconds": 0.0,
+      "action_end_seconds": 9.7,
+      "prompt": "Photorealistic live-action video, vertical 9:16, 10 seconds, one continuous take, shot on smartphone vlog camera held at waist height beside a gravel construction path with gentle natural walking handheld sway, natural clean daylight neutral white balance, true-to-life colors, realistic matte human skin with visible fine pores, no plastic shine, no waxy skin, no glass skin, no yellow or orange tint, no artificial golden glow, zero CGI, authentic non-AI documentary look, clean frame without camera HUD, no REC icon, no viewfinder brackets, no camera display overlay, no on-screen text or captions of any kind. Location: a simple Indonesian house construction yard with an uneven packed dirt and gravel path scattered with loose grey stones, blurred brick stacks far in the background. From the very first frame an Indonesian site foreman about 50 years old in a faded navy work shirt with rolled sleeves, dark work trousers and a worn field cap is already gripping both handles of one bright red steel-tray Kereta Sorong Five Star wheelbarrow built exactly like the attached official reference photos: red pressed steel tray already full of medium grey stones, red tubular frame with curved front bumper, black rubber grips, thick treaded pneumatic tyre on the ground, and a white sticker with the words FIVE STAR clearly visible on the left handle pipe facing the camera. His face, hands and torso stay in frame for the whole take. PROP CONTINUITY RULE: from 0.0s to 10.0s exactly one red wheelbarrow with its white FIVE STAR sticker, the stones sitting inside its tray, two black handle grips, one pneumatic tyre and the gravel path are the only props; no second cart, shovel, bucket, cement bag, plank, machine, person or animal may appear, slide in, fall or disappear at any instant, no stone may float, bounce out or vanish, the tray must not bend, dent or change shape, and the sticker must not change, peel or disappear. BEATS: from 0.5s to 4.8s he pushes the loaded wheelbarrow forward at a steady calm pace over the bumpy gravel while looking at the camera and says in a calm low voice: Kereta sorong Five Star penuh batu di jalan bergelombang. From 5.2s to 9.0s the single front tyre rolls over the loose stones, the red tray and frame stay straight and level without bending while he keeps both hands on the handles and says calmly: PT Intan Suar Kartika rangkanya tetap lurus. From 9.0s to 9.7s he stops, lowers the wheelbarrow until both legs rest on the ground and gives one slow calm nod toward the tray. Calm slow natural speech with clear articulation and natural breathing pauses, no shouting, ambient construction yard sound only."
+    }
+  ],
+  "references": [
+    "characters/isk/assets/brand/kereta_sorong_five_star_angle.jpg",
+    "characters/isk/assets/brand/kereta_sorong_five_star_top.jpg"
+  ],
+  "flow_ingredients": [
+    "characters/isk/assets/brand/kereta_sorong_five_star_angle.jpg",
+    "characters/isk/assets/brand/kereta_sorong_five_star_top.jpg"
+  ],
+  "trend_sources": [
+    {
+      "url": "https://tokban.com/blog/gerobak-dorong",
+      "title": "Gerobak Dorong: Jenis, Roda, Kapasitas, dan Cara Memilih - Tokban",
+      "observed_at": "2026-11-29T09:58:00+07:00",
+      "evidence": "Dibaca 29 November 2026 pukul 09.58 WIB: rangka pipa menyalurkan beban ke roda dan gagang, dan rangka yang tipis serta lemah biasanya menjadi bagian pertama yang bengkok; ban angin lebih empuk meredam guncangan di tanah berbatu atau berlubang sehingga muatan lebih stabil; volume bak tidak sama dengan beban aman karena muatan berlebih memberi tekanan besar pada roda, as dan rangka. Dipakai sebagai dasar bahwa jalan kerikil bergelombang adalah uji yang wajar untuk memeriksa rangka tetap lurus, bukan klaim angka."
+    },
+    {
+      "url": "https://vinsteknik.id/produk/proquip-wheel-barrow-70l-kereta-sorong-70liter-1-roda-CaiJRHnKVG",
+      "title": "PROQUIP Wheel Barrow 70L Kereta Sorong 70 Liter 1 Roda - Vins Teknik",
+      "observed_at": "2026-11-29T10:00:00+07:00",
+      "evidence": "Dibaca 29 November 2026 pukul 10.00 WIB: spesifikasi gerobak sorong satu roda kategori proyek memakai rangka pipa galvanis diameter 34 mm tebal 1,5 mm dan ban pneumatik 350/8 diameter 380 mm agar manuver tetap stabil di medan berlumpur atau tidak rata. Dipakai sebagai konteks bahwa kekuatan rangka dan ban angin adalah bagian yang memang menentukan performa di medan tidak rata."
+    }
+  ],
+  "historical_fact_sources": [],
+  "owner_note_applications": {},
+  "new_biography_facts": [],
+  "promotional": false,
+  "source_note": "Video tidak menyebut harga, angka penjualan, uji laboratorium, atau merek pesaing. Sumber hanya dipakai untuk konteks kekuatan rangka dan ban di medan tidak rata. Klaim ketahanan dibatasi pada apa yang benar-benar terlihat di klip. Nama merek ditulis FIVE STAR tanpa angka sesuai catatan Owner 23 November 2026, dan tidak ada bahan yang melayang sesuai catatan yang sama. Tidak ada nomor WhatsApp di caption maupun naskah; ajakan diarahkan halus ke DM. Durasi klip 10 detik 720p native, outro resmi 4.07 detik dirakit lokal sehingga durasi final 14.07 detik.",
+  "status_note": "Slot 10 detik 720p native, outro resmi 4.07 detik dirakit lokal sehingga durasi final 14.07 detik."
+}
