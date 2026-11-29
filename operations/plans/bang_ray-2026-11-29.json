@@ -1,0 +1,121 @@
+{
+  "id": "bang_ray-2026-11-29",
+  "character_id": "bang_ray",
+  "kind": "video",
+  "duration_seconds": 10,
+  "role_tags": [
+    "kesalahan fatal struktur bangunan (keramik meledak terangkat, rangka atap baja ringan melintir, dinding retak rontok)",
+    "trik rahasia tukang senior vs kebiasaan salah di proyek (plesteran mortar, takaran air cor beton, sambungan pipa pvc)",
+    "komparasi teknik dan adu solusi tukang (bata merah siram vs rendam, acian kertas sak semen)"
+  ],
+  "role_reason": "Hari ini pilar pertama dipakai untuk kesalahan fatal yang jarang terlihat sampai gempa: stek kolom praktis hanya masuk sepuluh senti ke sloof sehingga dinding retak dan terlepas dari kolom. Pilar kedua dipakai untuk aturan tukang senior panjang penyaluran empat puluh kali diameter besi. Pilar ketiga dipakai untuk penutup yang mengadu dua kubu cara kerja: cor kolom dulu sebelum pasang bata versus cor kolom bersamaan dengan pasangan bata. Tidak mengulang latei kusen 28 November, ikatan angin 27 November, bata siram rendam 26 November, plesteran kepalaan 25 November, nat keramik 24 November, angkur kanopi 23 November, maupun perancah dak 22 November.",
+  "title": "Stek Kolom Praktis Kurang Masuk Sloof Bikin Dinding Retak Lalu Lepas",
+  "hook": "Dinding bata retak dan terlepas dari kolom karena stek kolom praktis cuma masuk sepuluh senti ke sloof. Aturan tukang senior: tulangan kolom diteruskan ke sloof minimal empat puluh kali diameter besi, jadi besi sepuluh mili wajib masuk empat puluh senti.",
+  "story": "Di sudut dinding bata belum diplester pada rumah setengah jadi di Banda Aceh, terlihat celah vertikal selebar satu senti antara pasangan bata dan garis kolom, sementara empat potongan besi pendek hanya menonjol sepuluh senti dari atas sloof beton. Sejak frame pertama Bang Ray sudah memegang satu batang besi beton sepuluh mili sepanjang enam puluh senti dengan pita merah di tanda empat puluh senti dari ujung bawah. Ia mengetukkan ujung besi ke potongan stek pendek di sloof, menelusuri celah retak dengan telapak tangan kiri, lalu menegakkan besi di tepi sloof sampai pita merah tepat sejajar permukaan sloof agar terlihat besi harus masuk empat puluh senti. Penutup: ia menahan besi tegak di sloof, menatap lensa, dan mengadu penonton memilih cor kolom dulu atau bata dulu. Tumpukan kardus tersegel bergaris merah kuning hijau bertulisan CAP KERIS diam di sudut kanan bawah sebagai properti lokasi.",
+  "caption": "Kolom praktis yang steknya cuma masuk sepuluh senti bikin dinding retak lalu lepas dari kolom, padahal aturan tukang senior tulangan kolom wajib masuk sloof empat puluh kali diameter besi. Rakan di sana tim cor kolom dulu atau tim bata dulu?\n#tipskonstruksi #kolompraktis #rumahtahangempa #tukangbangunan #bandaaceh",
+  "hashtags": "#tipskonstruksi #kolompraktis #rumahtahangempa #tukangbangunan #bandaaceh",
+  "image_prompt": "Pakai tiga aset yang disahkan: FOTO_KARAKTER/BangRay/bangray_three_expression_sheet.jpg untuk wajah, FOTO_KARAKTER/BangRay/bangray_fullbody_turnaround.jpg untuk postur dan pakaian kerja, serta characters/bang_ray/assets/brand/paku_cap_keris_stack_red_yellow_green.png untuk tumpukan kardus tersegel bergaris merah kuning hijau dengan tulisan CAP KERIS di sudut kanan bawah. Tidak membuat master wajah baru dan tidak menyebut merek di dialog maupun caption.",
+  "concept_options": [
+    {
+      "id": "A",
+      "format": "Berdiri di sudut dinding bata setengah jadi, kamera handheld setinggi dada menyudut sedikit rendah, satu take",
+      "opening": "Sejak 0.0s besi beton berpita merah sudah di tangan kanan, celah vertikal antara bata dan kolom serta stek pendek di sloof terbaca",
+      "camera": "Handheld smartphone setinggi dada, sedikit menyudut rendah dari sisi kanan sudut dinding, goyangan natural",
+      "core_action": "Mengetuk stek pendek di sloof dengan ujung besi lalu menegakkan besi sampai pita merah sejajar permukaan sloof",
+      "closing": "Menahan besi tegak di sloof, menatap lensa dan mengadu cor kolom dulu atau bata dulu",
+      "risk": "Besi berpita merah wajib satu batang dan utuh di tangan sejak frame pertama sampai akhir"
+    },
+    {
+      "id": "B",
+      "format": "Makro dekat ke sambungan sloof dan stek besi, hanya tangan dan beton, tanpa wajah",
+      "opening": "Sejak 0.0s hanya jari menunjuk empat stek pendek di atas sloof",
+      "camera": "Statis sangat dekat ke sloof, fokus ke besi dan beton",
+      "core_action": "Menjajarkan besi berpita merah ke stek pendek",
+      "closing": "Tangan menarik besi keluar frame",
+      "risk": "Wajah dan postur hilang sehingga identitas Bang Ray tidak terbaca, dan teks kehilangan konteks dinding retak"
+    },
+    {
+      "id": "C",
+      "format": "Wide statis memperlihatkan satu bidang dinding dengan dua sudut kolom, Bang Ray berjalan dari sudut retak ke sudut sehat",
+      "opening": "Dua sudut dinding tampak bersamaan sejak 0.0s",
+      "camera": "Wide statis setinggi pinggang di tengah ruangan",
+      "core_action": "Berjalan sambil menunjuk celah retak lalu sudut yang masih rapat",
+      "closing": "Berhenti di sudut sehat dan bicara ke kamera",
+      "risk": "Dua kondisi sambungan berbeda dalam satu take rawan berubah bentuk dan menambah properti tak terkendali"
+    }
+  ],
+  "concept_selection": {
+    "chosen": "A",
+    "reason": "Satu sudut dengan celah retak nyata, empat stek pendek, dan satu besi berpita merah membuat kesalahan struktur terbaca tanpa caption; hanya satu properti di tangan sehingga kontinuitas mudah diperiksa; penutup adu cor kolom dulu versus bata dulu memicu komentar.",
+    "history_checked": "Riwayat operasional Bang Ray lima slot terakhir: 28 Nov latei kusen ditahan QA (tidak tayang); 27 Nov rangka atap ikatan angin tayang; 26 Nov bata siram rendam tayang; 25 Nov plesteran kepalaan tayang; 24 Nov nat keramik tayang. Tidak ada video stek kolom praktis ke sloof pada lima slot itu maupun 14 sampai 23 November. Data views per video tidak tersedia di sumber lokal."
+  },
+  "creative": {
+    "character": "Bang Ray, pria 26 tahun asal Banda Aceh, kemeja kerja navy lengan pendek dua saku dada di atas kaus dalam putih, celana chino khaki, jam lapangan hitam di pergelangan kiri, sepatu bot kerja kulit cokelat tua, kulit sawo matang matte berpori",
+    "background": "Sudut dinding bata merah belum diplester pada rumah setengah jadi di Banda Aceh, sloof beton abu-abu di lantai, celah vertikal satu senti antara bata dan garis kolom, empat stek besi pendek menonjol di atas sloof, lantai semen berdebu, cahaya siang mendung dari bukaan pintu kiri",
+    "action": "Mengetuk stek pendek di sloof dengan ujung besi, menelusuri celah retak dengan telapak tangan kiri, lalu menegakkan besi sampai pita merah sejajar permukaan sloof sambil bicara ke kamera",
+    "selection_reason": "Satu properti di tangan sejak frame pertama dan tidak ada pergantian alat, jadi kontinuitas besi bisa diperiksa di frame awal tengah dan akhir.",
+    "dialogue": "Kolom praktis kurang masuk sloof bikin dinding retak lalu lepas. Rakan tim cor kolom dulu atau tim bata dulu?",
+    "dialogue_start_seconds": 0.5,
+    "dialogue_read_seconds": 9.0,
+    "action_end_seconds": 9.7
+  },
+  "flow": {
+    "account_id": "flow_3",
+    "model": "Omni 1.2 Flash",
+    "resolution": "720p",
+    "aspect_ratio": "9:16",
+    "outputs": 1,
+    "duration_options_seconds": [
+      3,
+      4,
+      6,
+      8,
+      10,
+      12,
+      15
+    ],
+    "duration_chosen_seconds": 10,
+    "estimated_credits_displayed": 30,
+    "references_attached": 3,
+    "verified_from": "Pill komposer Google Flow flow_3 pada 29 November 2026 14.01 WIB menampilkan 'Video · 720p · 10 dtk crop_9_16 x1'. Menu akun Pemuda pukul 14.03 WIB menampilkan 50 kredit Google Flow dengan keterangan kredit diperbarui setiap hari pukul 10.26."
+  },
+  "shots": [
+    {
+      "seconds": 10,
+      "dialogue": "Kolom praktis kurang masuk sloof bikin dinding retak lalu lepas. Rakan tim cor kolom dulu atau tim bata dulu?",
+      "dialogue_start_seconds": 0.5,
+      "action_end_seconds": 9.7,
+      "prompt": "Photorealistic live-action video, vertical 9:16, 10 seconds, one continuous take, shot on smartphone vlog camera held at chest height with gentle natural handheld sway and a slight low angle at the corner of a half-built brick house, natural clean daylight neutral white balance, true-to-life colors, realistic matte human skin with visible fine pores, no plastic shine, no waxy skin, no glass skin, no yellow or orange tint, no artificial golden glow, zero CGI, authentic non-AI documentary look, clean frame without camera HUD, no REC icon, no viewfinder brackets, no camera display overlay, no on-screen text or captions of any kind. Use the attached Bang Ray master references for identity: match the exact same face, same apparent age, same face shape, nose, eyebrows and hairline; do not change his identity, and keep the same 173 cm stocky posture and work clothing from the fullbody turnaround sheet. Location: an unplastered red brick wall corner in a half-built house in Banda Aceh, with a grey concrete sloof strip along the floor and a clear one centimetre vertical gap running between the brick wall and the corner column line, fine brick dust on the cement floor, bright overcast daylight coming from an open doorway on the left. He stands at the corner in a navy short-sleeved work shirt with two chest pockets over a clean white undershirt, khaki chino work trousers, a black field watch on his left wrist and dark brown leather work boots; his face, hands and torso stay in frame the whole take. From the very first frame he already holds one loose 10 mm steel rebar about 60 cm long in his right hand, with a single red tape band wrapped around it 40 cm from its lower end; four short cut rebar stubs no taller than 10 cm stand out of the top of the sloof beside the wall, and a stack of sealed kraft cardboard cartons with red, yellow and green stripes and the black printed words PAKU CAP KERIS sits on the floor in the bottom right corner. PROP CONTINUITY RULE: from 0.0s to 10.0s exactly one loose rebar in his right hand, the four short stubs in the sloof and the sealed CAP KERIS carton stack are the only objects; no second loose bar, hammer, trowel, measuring tape, bucket, ladder, brick or second person may appear, move in, fall or disappear at any instant, the red tape band must stay at the same position, the carton stripes and print must not change, and the loose rebar must never be set down or swapped. BEATS: from 0.0s to 0.5s he already holds the loose rebar upright in front of his chest and looks at the camera. From 0.5s to 4.5s he lowers its tip and taps the short stubs at the sloof twice, then turns his head to the camera and says in clear Indonesian: \"Kolom praktis kurang masuk sloof bikin dinding retak lalu lepas.\" From 4.5s to 5.5s he slides the flat of his open left hand along the vertical gap between wall and column. From 5.5s to 9.0s he stands the loose rebar upright against the sloof edge so the red band sits exactly level with the top of the sloof while he says in clear Indonesian: \"Rakan tim cor kolom dulu atau tim bata dulu?\" From 9.0s to 10.0s he keeps the rebar upright at the sloof, looks straight into the lens and gives one small nod while the red band and the carton stack stay fully visible. Ambient construction site sound, light breeze and distant birds, natural room tone, no music."
+    }
+  ],
+  "references": [
+    "FOTO_KARAKTER/BangRay/bangray_three_expression_sheet.jpg",
+    "FOTO_KARAKTER/BangRay/bangray_fullbody_turnaround.jpg",
+    "characters/bang_ray/assets/brand/paku_cap_keris_stack_red_yellow_green.png"
+  ],
+  "flow_ingredients": [
+    "FOTO_KARAKTER/BangRay/bangray_three_expression_sheet.jpg",
+    "FOTO_KARAKTER/BangRay/bangray_fullbody_turnaround.jpg",
+    "characters/bang_ray/assets/brand/paku_cap_keris_stack_red_yellow_green.png"
+  ],
+  "trend_sources": [
+    {
+      "url": "https://inarisk.bnpb.go.id/page/3/2.html",
+      "title": "Bangunan Tahan Gempa - InaRISK BNPB",
+      "observed_at": "2026-11-29T13:58:00+07:00",
+      "evidence": "Dibaca 29 November 2026 pukul 14.05 WIB pada bagian hubungan balok pengikat atau sloof dengan kolom: tulangan kolom diteruskan dan dibengkokkan ke dalam balok pengikat atau sloof dengan panjang lewatan paling pendek 40 x diameter tulangan atau 40 cm untuk besi 10 mm. Halaman yang sama juga menyebut hubungan kolom dengan dinding memakai angkur diameter 10 mm panjang minimal 40 cm setiap 6 lapis bata."
+    },
+    {
+      "url": "https://pkp.go.id/s3/website-perumahan/prod-storage/p2p-jawa-ii/produk/buku-saku-rumah-layak-huni/01k0tn7dqg4j9h42qs0qrxf1sp.pdf",
+      "title": "Buku Saku Rumah Layak Huni - Kementerian PKP",
+      "observed_at": "2026-11-29T13:59:00+07:00",
+      "evidence": "Dibaca 29 November 2026 pukul 14.06 WIB: kolom beton bertulang memakai tulangan utama 4 D10 mm dengan ujung tulangan utama ditekuk sepanjang 40 cm, begel diameter 8 mm jarak 15 cm, dan ujung begel ditekuk 135 derajat. Disebut juga kolom praktis wajib pada pertemuan sudut bata atau setiap jarak 3 sampai 4 meter. Dipakai sebagai dasar bahwa panjang penyaluran 40 cm adalah aturan baku, bukan kira-kira."
+    }
+  ],
+  "historical_fact_sources": [],
+  "owner_note_applications": {},
+  "new_biography_facts": [],
+  "promotional": false,
+  "source_note": "Video tidak menyebut harga, angka penjualan, uji laboratorium, merek pesaing, atau nomor WhatsApp. Angka sepuluh dan empat puluh senti di dialog adalah aturan penyaluran tulangan, bukan klaim produk. Tulisan CAP KERIS hanya terlihat sebagai properti lokasi dan tidak disebut di dialog maupun caption.",
+  "status_note": "Satu klip utama 10 detik 720p native Omni 1.2 Flash, tanpa outro, total final maksimal 30 detik. Subtitle editorial_tiktok bebas koma dibakar lokal setelah upscale Varian 3."
+}
