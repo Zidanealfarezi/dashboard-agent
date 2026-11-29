@@ -68,10 +68,10 @@
       "email": "coralgaming88@gmail.com",
       "chrome_profile_label": "Coral Gaming (FLOW)",
       "subscription_tier_observed": "FREE",
-      "balance_verified_at": "2026-11-28T10:40:35+07:00",
+      "balance_verified_at": "2026-11-29T10:46:00+07:00",
       "project_title": "intansuarkartika",
       "credits_reset_label_as_displayed": "Kredit diperbarui setiap hari pukul 10.35",
-      "balance_source": "Sinkronisasi CDP manual 28 Nov 2026 10.40 WIB lewat menu akun Coral Gaming: 50 kredit Google Flow setelah pembaruan harian pukul 10.35 (sebelumnya 20 kredit)."
+      "balance_source": "Sinkronisasi CDP manual 29 Nov 2026 10.46 WIB: tab baru proyek intansuarkartika pada browser ISK (9336) membaca menu akun Coral Gaming 50 kredit setelah pembaruan harian pukul 10.35 (tab lama masih menampilkan 20 kredit dari cache halaman)."
     },
     {
       "id": "flow_3",
