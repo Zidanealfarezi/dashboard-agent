@@ -1,0 +1,83 @@
+{
+  "character_id": "dinda",
+  "kind": "video",
+  "duration_seconds": 12,
+  "final_duration_seconds": 12,
+  "slot_id": "dinda-2026-11-29",
+  "title": "Kambang Iwak Minggu Pagi: Gratis, Car Free Day, dan Jam Paling Ramai",
+  "hook": "Kambang Iwak Minggu pagi gratis tanpa tiket masuk, paling ramai jam enam sampai sembilan pagi saat car free day.",
+  "story": "Dinda berjalan pelan di trek jogging Kambang Iwak Palembang pada Minggu pagi, di antara pohon besar yang rindang dan danau kecil di tengah taman. Ia menyapa penonton lalu menjelaskan bahwa masuk taman ini gratis tanpa tiket, hanya kendaraan yang kena biaya parkir. Ia menyebut waktu paling ramai adalah pukul enam sampai sembilan pagi saat car free day digelar dan warga jogging, senam, sampai duduk jajan di pinggir trek, lalu menambahkan tips datang sebelum jam tujuh supaya masih kebagian parkir dan udara masih sejuk. Penutupnya ia bertanya ringan ke penonton biasanya datang jam berapa.",
+  "caption": "Kambang Iwak Minggu pagi gratis tanpa tiket masuk, cuma bayar parkir. Paling ramai jam 06.00 sampai 09.00 pas car free day, jadi datang sebelum jam tujuh ya.\n#kambangiwak #palembang #carfreeday #joggingpalembang #wisatapalembang",
+  "hashtags": [
+    "#kambangiwak",
+    "#palembang",
+    "#carfreeday",
+    "#joggingpalembang",
+    "#wisatapalembang"
+  ],
+  "role_tags": [
+    "lifestyle & spot nongkrong anak muda Palembang (senja tepi Musi BKB, lari pagi di Kambang Iwak, kafe aesthetic lokal, thrifting di Pasar BJ/Monpera)"
+  ],
+  "role_reason": "Topik diambil apa adanya dari baris trend_selections hari ini (id sel_dinda_2026-11-29_morning, slot morning, trend_id opt_dinda_C_1795914268, decided_by pm_autonomous, skor 8,08). Eksekutor tidak memilih, tidak mengganti, dan tidak mengirim opsi A/B/C ke Telegram. Pilar yang dipakai adalah pilar kedua profil apa adanya karena larik pilarnya sendiri memuat 'lari pagi di Kambang Iwak', sehingga topik ini berada di dalam pilar karakter, bukan di luar. Momentum tinggi: artikel panduan terbit Sabtu 28 November 2026 pukul 23.00 WIB dan hari ini Minggu, jadi jam ramai pagi sedang berlangsung. Catatan audit: Kambang Iwak Fest 26 November memakai nama tempat yang sama, tetapi sudut hari ini adalah info praktis kunjungan mingguan (gratis, jam ramai, car free day, parkir) bukan acara festival, jadi bukan pengulangan adegan.",
+  "image_prompt": "Vertical 9:16 frame sumber 720p. Dinda Kemala, perempuan Indonesia modest 24 tahun, tinggi 165 cm, berpostur sehat dan proporsional alami (siluet feminin seimbang, bukan kurus dan bukan dada rata), pashmina jersey krem terlipat rapi, kemeja linen krem dikenakan terbuka di atas dalaman krem pas badan yang memperlihatkan kontur feminin alami, kulot cokelat lebar, kalung liontin emas kecil, berjalan pelan di trek jogging Taman Kambang Iwak Palembang pada Minggu pagi, di belakangnya pohon besar rindang, pagar rendah dan danau kecil taman, beberapa pejalan kaki dan pelari blur tanpa teks apa pun di sekitar; cahaya pagi alami dari samping dengan white balance netral tanpa cast kuning atau oranye, pori-pori kulit terlihat realistis, tanpa plastic atau waxy skin, frame mentah bersih tanpa teks tambahan, subtitle, maupun HUD kamera.",
+  "wardrobe": {
+    "outfit_id": "outfit_dinda_pagi_20261111",
+    "name": "Cream Oversized Linen Shirt & Chocolate Brown Palazzo",
+    "closeup_photo_path": "characters/dinda/wardrobe/outfit_dinda_pagi_20261111/closeup_portrait_916.jpg",
+    "fullbody_photo_path": "characters/dinda/wardrobe/outfit_dinda_pagi_20261111/fullbody_ootd_916.jpg",
+    "selection_reason": "Auto-Stylist memilih dari character_wardrobe busana berstatus active yang paling lama tidak dipakai dan belum dipakai hari ini: status active, master close-up dan full-body ada di disk (628 KB dan 203 KB), terakhir dipakai 22 November 2026, times_used 3. Busana mocha linen (outfit_dinda_pagi_20261110) dipakai 26 November dan striped taupe (outfit_dinda_5144187e) dipakai 28 November sehingga keduanya dilewati. Baris wardrobe hari ini (outfit_dinda_pagi_20261129, outfit_dinda_malam_20261129) masih status incomplete tanpa path foto dan tidak ada foldernya di disk, jadi belum bisa dijadikan referensi. Palet krem dan cokelat netral cocok untuk adegan pagi di taman. Chip fullbody busana ini sudah ada di library Flow flow_1 sebagai dinda_ootd_20261116_cream_linen_choco_fullbody.jpg.",
+    "flow_chip_name": "dinda_ootd_20261116_cream_linen_choco_fullbody.jpg"
+  },
+  "references": [
+    "FOTO_KARAKTER/Dinda/_Kemala_Three-Expression_Reference_Sheet-1.png_ccfbeaff.jpg",
+    "FOTO_KARAKTER/Dinda/dinda.jpg",
+    "characters/dinda/wardrobe/outfit_dinda_pagi_20261111/fullbody_ootd_916.jpg"
+  ],
+  "flow_ingredients": [
+    "FOTO_KARAKTER/Dinda/_Kemala_Three-Expression_Reference_Sheet-1.png_ccfbeaff.jpg",
+    "FOTO_KARAKTER/Dinda/dinda.jpg",
+    "characters/dinda/wardrobe/outfit_dinda_pagi_20261111/fullbody_ootd_916.jpg"
+  ],
+  "flow": {
+    "account_id": "flow_1",
+    "model": "Omni 1.2 Flash",
+    "resolution": "720p",
+    "aspect_ratio": "9:16",
+    "outputs": 1,
+    "duration_seconds": 12,
+    "duration_options_seconds": [4, 6, 8, 10, 12, 15],
+    "estimated_credits_displayed": 42,
+    "flow_ingredients": [
+      "FOTO_KARAKTER/Dinda/_Kemala_Three-Expression_Reference_Sheet-1.png_ccfbeaff.jpg",
+      "FOTO_KARAKTER/Dinda/dinda.jpg",
+      "dinda_ootd_20261116_cream_linen_choco_fullbody.jpg"
+    ],
+    "verified_from": "Sinkronisasi live Google Flow flow_1 29 November 2026 09.01 WIB: saldo 1050 kredit, pill 'Video 720p 12s crop_9_16 x1', switched360p false."
+  },
+  "shots": [
+    {
+      "seconds": 12,
+      "prompt": "Authentic handheld smartphone vlog video of Dinda Kemala, the exact same Indonesian woman shown in the attached reference images: image one is the three-expression face sheet for FACE IDENTITY (match her face shape, nose, eyebrows, eyes, skin tone and apparent age exactly and never change her facial structure), image two is her full-body reference photo for POSTURE and BODY PROPORTION (natural healthy and proportional feminine Indonesian silhouette, not skinny, with a natural feminine bust contour under her clothing), and image three is the outfit reference for CLOTHING (open cream oversized linen shirt worn over a fitted cream inner top, wide chocolate brown palazzo trousers, cream jersey pashmina hijab wrapped neatly, small gold round pendant necklace). Output exactly one woman in one continuous shot, never a collage, split screen or reference-sheet layout. Vertical 9:16 frame, one continuous shot, twelve seconds, shot on a smartphone vlog camera with slight natural handheld sway held at chest height about two metres away in a slow medium three-quarter front shot that walks backwards gently as she strolls toward the lens. Location: the jogging track inside Taman Kambang Iwak in Palembang early on a Sunday morning, a wide paved path curving around a small lake with big shady rain trees, low hedges, a few distant blurred walkers and joggers in soft focus, nothing written on any surface, no signs and no banners anywhere. True-to-life colours with neutral daylight white balance and no yellow or orange colour cast, realistic matte human skin with visible fine pores and natural micro texture, absolutely no waxy plastic or glossy shiny skin, zero CGI, authentic non-AI documentary look, absolutely no on-screen text, no viewfinder overlay, no camera HUD, no timestamp, no subtitles, no watermark. BEATS: from 0.0s she is already strolling along the path with a relaxed open smile, one hand lightly holding the edge of her open linen shirt; from 0.5s to 4.6s she glances at the lens and says in Indonesian with a light Palembang conversational delivery, \"Kambang Iwak Minggu pagi ini gratis tanpa tiket masuk\"; from 4.8s to 8.4s she slows her step, opens her free hand toward the path behind her and says, \"Paling ramai jam enam sampai sembilan pas car free day\"; from 8.6s to 11.2s she lifts one eyebrow with a small knowing smile and says, \"Kamu biasa datang jam berapa?\"; from 11.2s to 12.0s she keeps walking toward the lens with a warm smile and her hands relaxing down. Natural morning park ambience, light breeze in the leaves, distant soft chatter, real lip sync, no music. Keep her face, clothing and the park background consistent in every frame."
+    }
+  ],
+  "shots_dialogue": "Kambang Iwak Minggu pagi ini gratis tanpa tiket masuk. Paling ramai jam enam sampai sembilan pas car free day. Kamu biasa datang jam berapa?",
+  "trend_sources": [
+    {
+      "url": "https://www.detik.com/sumbagsel/wisata/d-8773123/panduan-wisata-ke-kambang-iwak-palembang-fasilitas-jam-ramai-hingga-kuliner",
+      "title": "Panduan Wisata ke Kambang Iwak Palembang: Fasilitas, Jam Ramai, hingga Kuliner (detikSumbagsel)",
+      "observed_at": "2026-11-29T09:06:00+07:00",
+      "evidence": "Dibaca utuh 29 November 2026 pukul 09.06 WIB dari HTML halaman; meta datePublished 2026-11-28T23:00:01+07:00. Isi yang terbaca: taman buka 24 jam setiap hari, pengunjung tidak dikenakan biaya tiket masuk alias gratis, hanya ada biaya parkir bagi yang membawa motor atau mobil. Waktu tepat berkunjung pagi hari sekitar pukul 06.00-09.00 WIB, terutama hari Minggu saat kawasan ramai warga berolahraga seperti jogging; pada pagi hingga siang jalan di sekitar kawasan biasanya memberlakukan car free day (CFD). Sore sekitar pukul 15.00-19.00 WIB taman kembali ramai warga bersantai. Fasilitas: jogging track, plaza, area bermain anak, area olahraga, tempat refleksi kaki, jembatan, gazebo, shelter, taman mini, tempat duduk, menara pantau."
+    },
+    {
+      "url": "https://palpres.disway.id/life-style/read/782905/bukan-cuma-olahraga-ini-alasan-kambang-iwak-palembang-selalu-jadi-primadona-tiap-minggu-pagi",
+      "title": "Bukan Cuma Olahraga! Ini Alasan Kambang Iwak Palembang Selalu Jadi Primadona Tiap Minggu Pagi (PALPRES)",
+      "observed_at": "2026-11-29T09:07:00+07:00",
+      "evidence": "Dibaca 29 November 2026 pukul 09.07 WIB; meta datePublished 2026-11-15T16:01:00+07:00 dan foto artikel bertanggal suasana Minggu pagi 15 November 2026. Isi yang terbaca: pada Minggu pagi saat Car Free Day digelar, ratusan warga memadati kawasan taman, mulai dari jogging, jalan santai, bersepeda, sampai nongkrong sambil jajan; trek jogging mengelilingi taman dan danau kecil dengan pohon besar rindang. Jam yang disebut untuk merasakan suasana itu: pukul 06.00-09.00 WIB sebagai waktu paling ramai dengan car free day, banyak yang jogging dan senam. Tips penulis: datang pagi-pagi sebelum jam 7 supaya dapat parkir dan suasana masih sejuk."
+    }
+  ],
+  "historical_fact_sources": [],
+  "new_biography_facts": [],
+  "promotional": false,
+  "source_note": "Semua angka di naskah dan caption (gratis tanpa tiket, parkir berbayar, jam 06.00-09.00 WIB sebagai jam paling ramai, car free day hari Minggu, tips datang sebelum jam tujuh) diambil dari dua artikel yang dibaca langsung hari ini: detikSumbagsel terbit 28 November 2026 pukul 23.00 WIB dan PALPRES terbit 15 November 2026. Tidak ada nominal harga parkir di sumber mana pun, jadi angka parkir tidak disebut baik di dialog maupun caption. Fasilitas taman disebut di brief riset tetapi tidak diucapkan di dialog karena keterbatasan durasi 12 detik.",
+  "production_note": "Satu klip 12 detik 720p native Omni 1.2 Flash, 9:16, output 1, tiga chip bahan: face sheet, dinda.jpg, dan chip outfit cream linen choco. Setelah unduh, rakit lewat app.media.assemble_character_video: upscale Varian 3 Hybrid Foto-Realistik ke 1080x1920 (upscayl-lite-4x, texture preserve 0.45, micro grain), hardsub editorial_tiktok dua tingkat bebas tanda koma, mixing lo-fi akustik 15 persen dengan vokal 100 persen. Nama final dnd_291126_v1.mp4. QA final wajib memeriksa kebersihan frame mentah, ketepatan angka jam ramai, dan tidak adanya teks atau HUD kamera."
+}
