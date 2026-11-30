@@ -1,0 +1,116 @@
+{
+  "id": "isk-2026-11-30",
+  "plan_date": "2026-11-30",
+  "status": "draft_awaiting_owner_acc",
+  "character_id": "isk",
+  "kind": "video",
+  "duration_seconds": 10,
+  "final_duration_seconds": 14.07,
+  "role_tags": [
+    "uji ketahanan ekstrem material (stress test paku cap keris vs paku kiloan, tes lentur kawat)",
+    "solusi praktis mandor dan toko bangunan (pagar kebun tahan karat, kereta sorong medan berat)"
+  ],
+  "role_reason": "Rotasi 4 pilar wajib: 29 November Kereta Sorong Five Star, 28 November Paku Cap Keris, 27 November Kawat Duri Diamond, 26 November Kawat Licin Diamond. Pilar yang paling lama tidak tampil adalah Kawat Licin Diamond (26 November, empat hari), jadi hari ini pilar itu dipakai lagi dengan format Uji Ketahanan Fisik yang berbeda dari 26 November: bukan uji lipat bolak balik, melainkan uji ikat dan angkat dua besi tulangan menyilang yang diangkat lewat simpul kawatnya sampai ikatan tetap kencang. Tidak ada tema timbangan 25 kg dan tidak ada nomor WhatsApp di naskah maupun caption.",
+  "title": "Kawat Licin Diamond Mengikat Besi Cor Lalu Diangkat",
+  "hook": "Kawat diikatkan ke dua besi tulangan menyilang lalu seluruh ikatan diangkat, simpulnya tetap kencang dan tidak melorot",
+  "story": "Di halaman proyek rumah sederhana, satu gulungan kawat galvanis mengkilap sudah berdiri di tanah dekat kaki kiri frame sejak detik nol, sementara pekerja pembesian berjongkok memegang ujung kawat di atas dua besi tulangan ulir yang menyilang. Ia melilitkan kawat ke persilangan dua besi itu dua kali, memuntir kedua ujungnya dengan tangan sampai kencang, lalu memegang simpul kawat dan mengangkat seluruh persilangan besi dari tanah; kedua besi tetap terkunci rapat dan simpul tidak melorot. Penutup: ia menurunkan kembali besi itu, menarik simpul sekali lagi untuk memeriksa, lalu mengangguk tenang ke arah kamera dan mengarahkan penonton bertanya ukuran lewat DM tanpa nomor WhatsApp.",
+  "caption": "Kawat Licin Diamond diikatkan ke dua besi cor menyilang lalu diangkat, simpulnya tetap kencang tanpa melorot. Mau tanya ukuran yang pas untuk proyek? Balas lewat DM ya.\n#kawatlicindiamond #kawatikat #besicor #materialbangunan",
+  "hashtags": [
+    "#kawatlicindiamond",
+    "#kawatikat",
+    "#besicor",
+    "#materialbangunan"
+  ],
+  "image_prompt": "Pakai referensi produk resmi characters/isk/assets/brand/kawat_licin_diamond_reference.jpg: gulungan kawat baja galvanis halus mengkilap keperakan, lilitan padat rapi, tampak ulet dan lentur. Tidak membuat master wajah baru; pekerja pembesian digambarkan generik tanpa mengklaim identitas karakter lain.",
+  "concept_options": [
+    {
+      "id": "A",
+      "format": "Medium close-up handheld setinggi lutut, satu take, kamera menunduk ke arah dua besi yang diikat",
+      "opening": "Sejak 0.0s gulungan kawat galvanis mengkilap berdiri di tanah dekat kaki kiri frame dan ujung kawat sudah di tangan pekerja",
+      "camera": "Handheld smartphone setinggi lutut, sedikit menunduk ke persilangan besi, goyangan tangan natural, tanpa cut",
+      "core_action": "Melilit kawat ke persilangan dua besi tulangan dua kali, memuntir ujungnya kencang, lalu mengangkat seluruh persilangan besi lewat simpul kawat",
+      "closing": "Menurunkan besi, menarik simpul sekali lagi untuk memeriksa, mengangguk ke kamera",
+      "risk": "Aksi memuntir harus terbaca jelas; bila tangan menutupi simpul, bukti ikatan tidak terlihat"
+    },
+    {
+      "id": "B",
+      "format": "Makro statis sangat dekat pada simpul kawat dan persilangan besi, tanpa wajah",
+      "opening": "Sejak 0.0s hanya simpul kawat mengkilap di persilangan dua besi yang terlihat",
+      "camera": "Statis sangat dekat, fokus pada simpul, tanpa gerak kamera",
+      "core_action": "Simpul dipuntir dua kali lalu besi terangkat sehingga simpul menahan beban",
+      "closing": "Simpul diturunkan dan tetap kencang",
+      "risk": "Wajah dan konteks pekerja hilang, gulungan produk tidak terbaca, hook produk 3 detik pertama lemah"
+    },
+    {
+      "id": "C",
+      "format": "Wide statis di halaman proyek, pekerja mengikat beberapa titik tulangan lalu berjalan pergi",
+      "opening": "Rangka tulangan kolom dan gulungan kawat di kejauhan sejak 0.0s",
+      "camera": "Wide statis setinggi mata dari sudut halaman, tanpa gerak kamera",
+      "core_action": "Mengikat beberapa titik tulangan satu per satu",
+      "closing": "Pekerja berdiri dan mengangguk ke rangka tulangan",
+      "risk": "Produk terlalu kecil di frame, aksi berulang tanpa bukti ketahanan yang bisa diperiksa, klaim ikatan kencang tidak terlihat"
+    }
+  ],
+  "concept_selection": {
+    "chosen": "A",
+    "reason": "Uji ikat lalu angkat memperlihatkan klaim simpul tetap kencang dan tidak melorot secara kasat mata dalam satu take, gulungan kawat mengkilap sudah terlihat sejak detik nol sebagai hook produk, dan aksinya berbeda dari uji lipat 26 November, tarik kawat duri 27 November, pukul paku 28 November, serta dorong kereta 29 November.",
+    "history_checked": "Riwayat terverifikasi ISK lima video terakhir: 29 Nov Kereta Sorong Five Star penuh batu di jalan bergelombang (published, https://www.tiktok.com/@intansuarkartika/video/7713469151104240897); 28 Nov Paku Cap Keris dipukul miring (published, .../video/7713097768721550644); 27 Nov Kawat Duri Diamond ditarik kencang (published, .../video/7712737378300906758); 26 Nov Kawat Licin Diamond uji lipat (published, .../video/7712355404969217281); 24 Nov Kawat Duri Diamond edukasi lapisan galvanis (published, .../video/7711613614158892294). Tidak ada data views per video di sumber lokal."
+  },
+  "creative": {
+    "character": "Pekerja pembesian proyek Indonesia pria 40 tahun, kemeja kerja abu-biru pudar berlengan digulung, celana kerja gelap, topi lapangan lusuh, sarung tangan kain, kulit sawo matang, tangan berdebu, ekspresi tenang dan ramah",
+    "background": "Halaman proyek rumah sederhana: tanah padat berdebu, dua besi tulangan ulir menyilang di atas tanah, rangka tulangan kolom blur di belakang, cahaya siang mendung terang dari samping",
+    "action": "Melilitkan kawat galvanis ke persilangan dua besi tulangan dua kali, memuntir kedua ujung sampai kencang, lalu mengangkat seluruh persilangan besi lewat simpul kawat dan menurunkannya lagi tanpa simpul melorot",
+    "selection_reason": "Satu aksi ikat lalu angkat yang bisa diperiksa frame awal sampai akhir, gulungan produk resmi terlihat sejak detik nol, properti hanya kawat dan dua besi sehingga kontinuitas mudah dijaga.",
+    "dialogue": "Kawat Licin Diamond PT Intan Suar Kartika mengikat besi cor. Diangkat pun tetap kencang.",
+    "dialogue_start_seconds": 0.5,
+    "dialogue_read_seconds": 8.5,
+    "action_end_seconds": 9.7
+  },
+  "flow": {
+    "account_id": "flow_2",
+    "model": "Omni 1.2 Flash",
+    "resolution": "720p",
+    "aspect_ratio": "9:16",
+    "outputs": 1,
+    "duration_options_seconds": [4, 6, 8, 10, 12],
+    "duration_chosen_seconds": 10,
+    "estimated_credits_displayed": 30,
+    "references_attached": 1,
+    "verified_from": "Pil komposer Google Flow flow_2 pada 30 November 2026 11.01 WIB: 'Video · 720p · 10 dtk crop_9_16 x1'. Menu akun Coral Gaming pukul 11.02 WIB menampilkan 50 kredit dengan keterangan kredit diperbarui setiap hari pukul 10.35."
+  },
+  "shots": [
+    {
+      "seconds": 10,
+      "dialogue": "Kawat Licin Diamond PT Intan Suar Kartika mengikat besi cor. Diangkat pun tetap kencang.",
+      "dialogue_start_seconds": 0.5,
+      "action_end_seconds": 9.7,
+      "prompt": "Photorealistic live-action video, vertical 9:16, 10 seconds, one continuous take, shot on smartphone vlog camera held at knee height slightly tilted down toward two crossing steel rebar bars on packed dirt, gentle natural handheld sway, natural clean daylight neutral white balance, true-to-life colors, realistic matte human skin with visible fine pores, no plastic shine, no waxy skin, no glass skin, no yellow or orange tint, no artificial golden glow, zero CGI, authentic non-AI documentary look, clean frame without camera HUD, no REC icon, no viewfinder brackets, no camera display overlay, no on-screen text or captions of any kind. Location: a simple Indonesian house construction yard with packed dusty dirt ground and a blurred rebar column cage far in the background. From the very first frame one tight coil of bright silver galvanized smooth binding wire built exactly like the attached official reference photo stands upright on the ground in the lower left corner of the frame, and a 40-year-old Indonesian rebar worker in a faded grey-blue work shirt with rolled sleeves, dark work trousers, a worn field cap and cloth work gloves is already crouching over two ribbed steel rebar bars that cross each other on the ground in front of him, a short piece of the same silver wire already in his gloved hands. His face, hands and torso stay in frame for the whole take. PROP CONTINUITY RULE: from 0.0s to 10.0s exactly one silver wire coil, the short piece of wire he is tying with, two ribbed steel rebar bars, his cloth gloves and this dirt ground are the only props; no pliers, hammer, shovel, second coil, third bar, bucket, cement bag, plank, machine, other person or animal may appear, slide in, fall or disappear at any instant, the wire must not change colour, thickness or shine, the coil must not roll away or vanish, the two rebar bars must not bend, dent, multiply or change position mid-take except when he lifts them, and the tied knot must not come loose or disappear. BEATS: from 0.5s to 4.5s he wraps the wire around the crossing point of the two rebar bars twice and twists both wire ends tightly with his gloved hands while he speaks the first sentence calmly; from 4.5s to 8.5s he grips the twisted knot itself and lifts the whole crossed rebar assembly slightly off the ground by that wire loop, both bars stay locked together and the knot stays tight without slipping while he speaks the second sentence; from 8.5s to 9.7s he sets the crossed bars back down on the dirt and tugs the knot once with two fingers to check it, then gives one calm nod toward the camera. Calm steady confident male Indonesian voice speaking natural Indonesian with a relaxed 1.0 to 1.5 second pause between the two sentences, ambient construction site sound only, no music, no other voices."
+    }
+  ],
+  "references": [
+    "characters/isk/assets/brand/kawat_licin_diamond_reference.jpg"
+  ],
+  "flow_ingredients": [
+    "characters/isk/assets/brand/kawat_licin_diamond_reference.jpg"
+  ],
+  "trend_sources": [
+    {
+      "url": "https://besi.jayasteel.com/p/kawat-bendrat-si-kecil-yang-punya-peran.html",
+      "title": "Kawat Bendrat: Si Kecil yang Punya Peran Besar di Dunia Konstruksi - Jayasteel",
+      "observed_at": "2026-11-30T11:03:00+07:00",
+      "evidence": "Dibaca 30 November 2026 pukul 11.03 WIB: kawat bendrat digunakan mengikat sambungan antar batang besi agar tetap kokoh sebelum pengecoran; ikatan yang terlalu kendor membuat tulangan bergeser, sedangkan puntiran berlebihan membuat kawat putus, dan dua sampai tiga putaran biasanya cukup. Dipakai sebagai dasar bahwa uji ikat lalu angkat adalah cara wajar memeriksa simpul kencang tanpa klaim angka."
+    },
+    {
+      "url": "https://perwirasteel.com/blog/cara-memilih-kawat-bendrat",
+      "title": "Kawat Bendrat yang Bagus Seperti Apa? Ini Cara Memilihnya - Perwira Steel",
+      "observed_at": "2026-11-30T11:04:00+07:00",
+      "evidence": "Dibaca 30 November 2026 pukul 11.04 WIB: kawat ikat yang bagus punya permukaan relatif seragam, tidak mudah putus saat dipuntir, dan kelenturannya sesuai metode pengikatan di lapangan; warna permukaan bukan satu-satunya indikator kualitas. Dipakai sebagai konteks bahwa ulet dan tidak mudah putus saat dipuntir adalah sifat yang memang dicari tukang pembesian."
+    }
+  ],
+  "historical_fact_sources": [],
+  "owner_note_applications": {},
+  "new_biography_facts": [],
+  "promotional": false,
+  "source_note": "Video tidak menyebut harga, angka penjualan, uji laboratorium, atau merek pesaing. Sumber hanya dipakai untuk konteks fungsi kawat ikat dan ciri kawat yang ulet. Klaim ketahanan dibatasi pada apa yang benar-benar terlihat di klip. Tidak ada nomor WhatsApp di caption maupun naskah; ajakan diarahkan halus ke DM. Durasi klip 10 detik 720p native, outro resmi 4.07 detik dirakit lokal sehingga durasi final 14.07 detik.",
+  "status_note": "Slot 10 detik 720p native, outro resmi 4.07 detik dirakit lokal sehingga durasi final 14.07 detik."
+}
