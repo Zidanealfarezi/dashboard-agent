@@ -1,0 +1,68 @@
+{
+  "character_id": "dinda",
+  "kind": "video",
+  "duration_seconds": 12,
+  "final_duration_seconds": 12,
+  "slot_id": "dinda-2026-11-30",
+  "title": "Beras Premium Pasar KM 5 Rp85 Ribu, Ritel Masih Rp74.500 tapi Dibatasi",
+  "hook": "Beras premium di Pasar KM 5 Palembang Rp85 ribu per karung lima kilo, sementara ritel masih Rp74.500 sesuai HET tapi tiap pembeli dibatasi satu karung.",
+  "story": "Dinda berdiri di lorong pasar tradisional pagi hari, di samping tumpukan karung beras putih. Ia menyebut harga beras premium di Pasar KM 5 sekarang Rp85 ribu per karung lima kilo. Lalu ia bandingkan dengan ritel yang masih menjual Rp74.500 sesuai HET, hanya saja stok dibatasi satu karung per pembeli. Penutupnya ia menyebut beras SPHP Rp62.500 per karung dan bertanya ringan penonton masih pilih premium atau pindah SPHP.",
+  "caption": "Beras premium di Pasar KM 5 sekarang Rp85 ribu per lima kilo, padahal di ritel masih Rp74.500 sesuai HET cuma dibatasi satu karung. Kamu masih pilih premium atau pindah SPHP?",
+  "hashtags": ["#pasarkm5", "#palembang", "#hargaberaspalembang", "#belanjapasar", "#infohargapalembang"],
+  "role_tags": ["keseharian cewek Palembang & serba-serbi kota (naik LRT Sumsel, dialek/istilah gaul Palembang sehari-hari, eksplorasi biaya jajan harian)"],
+  "role_reason": "Topik diambil apa adanya dari baris trend_selections hari ini (id sel_dinda_2026-11-30_morning, slot morning, trend_id opt_dinda_B_1796001504, decided_by pm_autonomous, skor 8,72). Eksekutor tidak memilih, tidak mengganti, dan tidak mengirim opsi A/B/C ke Telegram. Pilar yang dipakai adalah pilar ketiga profil apa adanya karena larik pilarnya memuat 'keseharian cewek Palembang & serba-serbi kota' termasuk eksplorasi biaya harian, sehingga liputan harga kebutuhan pokok di pasar kota Palembang berada di dalam pilar karakter. Momentum tinggi: artikel Tribun Sumsel terbit Minggu 29 November 2026 pukul 14.01 WIB dan dibaca ulang Senin 30 November 2026 pukul 08.26 WIB, jadi masih di bawah 24 jam. Angka diambil dari narasumber yang dikutip namanya (pedagang Pasar KM 5 dan KAM Lotte Mart), bukan statistik inflasi.",
+  "image_prompt": "Identitas memakai entitas Personal Flow Character 'Dinda Kemala' untuk wajah dan postur. Busana OOTD baru hari ini dari character_wardrobe id outfit_dinda_pagi_20261110 (belum dipakai hari ini, terakhir 26 November 2026): kemeja linen mocha hangat dipakai terbuka sebagai outer, dalaman inner top putih pas badan, celana kulot ivory berlipit, hijab voal beige lembut tersemat rapi, kalung liontin cincin emas kecil. Latar lorong pasar tradisional Palembang pagi hari, tumpukan karung beras putih anyaman polos tanpa tulisan di sisi kanan frame dan satu karung terbuka memperlihatkan beras putih. Cahaya pagi netral lembut, tanpa lampu kuning pasar yang berlebih.",
+  "shots": [
+    {
+      "seconds": 12,
+      "prompt": "Create an original 12-second vertical 9:16 handheld smartphone documentary vlog inside a traditional Indonesian morning market aisle in Palembang, South Sumatra. Use the attached personal Flow Character named Dinda Kemala for the face and body: one young Indonesian woman of about 24 wearing a soft beige voal square hijab pinned neatly, a warm mocha linen button shirt worn open as an outer layer over a plain fitted white inner top, ivory pleated straight culottes, a small gold ring pendant necklace, natural light makeup, no earrings, no visible jewelry other than the small gold pendant. Realistic matte human skin with fine visible pores and natural texture, no plastic shine, no waxy or glass skin, no beauty-filter smoothing, true-to-life warm brown skin tone with no orange or yellow color cast, authentic non-AI documentary look. Output exactly ONE woman in ONE continuous shot, never a collage, split screen or reference-sheet layout. SETTING: a semi-open traditional market aisle with a stack of plain white woven rice sacks at frame right, the topmost sack folded open showing loose white rice, a simple wooden stall frame and hanging plastic bags softly out of focus behind her, one or two distant shoppers blurred far in the background who never come close to her. No lettering, no printed brand marks, no price tags, no banners and no signage anywhere on the sacks, stall, walls or clothing. CAMERA: handheld medium close-up from about 1.4 metres away at her chest height, very slight natural handheld sway, framing her from the waist up with her eyes in the upper third, the open rice sack visible in the lower right of the frame, no zoom and no pan. BEATS: from the first frame she stands beside the open sack, already speaking, and one hand gestures lightly toward the rice; at about 0.6 to 4.4 seconds she says in Indonesian with a light relaxed Palembang conversational delivery, \\\"Beras premium di Pasar KM 5 sekarang Rp85 ribu per karung lima kilo\\\"; at about 4.8 to 8.2 seconds she tilts her head slightly toward the lens and says, \\\"Di ritel masih Rp74.500 sesuai HET, tapi dibatasi satu karung\\\"; at about 8.6 to 11.2 seconds she lifts her palm in a small questioning gesture and says, \\\"SPHP cuma Rp62.500, jadi kamu pilih yang mana?\\\"; the last second she holds a small knowing smile. Natural lip sync, quiet market ambience with distant footsteps, no music. Soft neutral morning daylight with natural white balance, gentle shadows, no artificial golden glow, zero CGI. Clean frame: absolutely no on-screen text, no subtitles, no captions, no titles, no watermark, no viewfinder overlay, no camera HUD, no timestamp, no logo and no lettering of any kind anywhere in the image.",
+      "dialogue": "Beras premium di Pasar KM 5 sekarang Rp85 ribu per karung lima kilo. Di ritel masih Rp74.500 sesuai HET, tapi dibatasi satu karung. SPHP cuma Rp62.500, jadi kamu pilih yang mana?",
+      "dialogue_start_seconds": 0.6,
+      "dialogue_read_seconds": 10.6,
+      "action_end_seconds": 11.2
+    }
+  ],
+  "references": [
+    "FOTO_KARAKTER/Dinda/_Kemala_Three-Expression_Reference_Sheet-1.png_ccfbeaff.jpg",
+    "FOTO_KARAKTER/Dinda/dinda.jpg",
+    "characters/dinda/wardrobe/outfit_dinda_pagi_20261110/fullbody_ootd_916.jpg"
+  ],
+  "flow_ingredients": [
+    "FOTO_KARAKTER/Dinda/_Kemala_Three-Expression_Reference_Sheet-1.png_ccfbeaff.jpg",
+    "FOTO_KARAKTER/Dinda/dinda.jpg",
+    "characters/dinda/wardrobe/outfit_dinda_pagi_20261110/fullbody_ootd_916.jpg"
+  ],
+  "flow": {
+    "account_id": "flow_1",
+    "model": "Omni 1.2 Flash",
+    "resolution": "720p",
+    "aspect_ratio": "9:16",
+    "outputs": 1,
+    "duration_seconds": 12,
+    "duration_options_seconds": [3, 10, 15],
+    "estimated_credits_displayed": null,
+    "duration_credit_verified": false,
+    "references_attached": 3,
+    "identity_chip_policy": "Memakai tiga chip referensi karakter pribadi: tiga ekspresi, dinda.jpg, dan fullbody OOTD hari ini.",
+    "verified_from": "Pembacaan live panel Flow flow_1 (port 9333) 30 November 2026 09:01 WIB: settings 'Video · 720p · 12s crop_9_16 x1', saldo akun 1.050 kredit dari menu akun Flow."
+  },
+  "trend_sources": [
+    {
+      "url": "https://sumsel.tribunnews.com/palembang/1037003/beras-premium-di-palembang-tembus-rp85-ribu-per-5-kg-di-pasar-ritel-terpaksa-batasi-pembelian",
+      "title": "Beras Premium di Palembang Tembus Rp85 Ribu per 5 Kg di Pasar, Ritel Terpaksa Batasi Pembelian (Tribun Sumsel)",
+      "observed_at": "2026-11-30T08:26:00+07:00",
+      "evidence": "Tayang Minggu 29 November 2026 pukul 14.01 WIB, dibaca ulang Senin 30 November 2026 pukul 08.26 WIB. Pedagang Pasar KM 5, Mifung, menjual beras premium merek Raja, Selancar, dan Koki Rp85.000 per kemasan 5 kilogram serta beras SPHP Rp62.500 per 5 kilogram. KAM Lotte Mart Palembang, Roni, menyebut beras premium merek Raja dan Selancar dijual Rp74.500 per kemasan 5 kilogram sesuai HET Rp14.900 per kg, stok kosong sejak sepekan, dan pembelian dibatasi satu karung per pelanggan."
+    },
+    {
+      "url": "https://lagitren.id/tiktok",
+      "title": "TikTok Viral Indonesia Hari Ini 30 November 2026 (lagitren.id)",
+      "observed_at": "2026-11-30T08:16:00+07:00",
+      "evidence": "Diakses Senin 30 November 2026 pukul 08:16 WIB dengan label 'diperbarui 30 Nov, 07.00 WIB'. Daftar tren nasional tidak memuat tag kuliner, harga pangan, atau daerah Palembang, jadi topik harga beras dipilih sebagai informasi praktis lokal, bukan karena pembanding tren makanan."
+    }
+  ],
+  "historical_fact_sources": [],
+  "new_biography_facts": [],
+  "promotional": false,
+  "source_note": "Angka Rp85.000 per 5 kg (premium di Pasar KM 5), Rp74.500 per 5 kg sesuai HET Rp14.900 per kg (ritel Lotte Mart), pembatasan satu karung per pelanggan, dan Rp62.500 per 5 kg (SPHP) semuanya mengacu liputan Tribun Sumsel 29 November 2026 yang dikutip ulang pada trend_selections dan trend_memory opt_dinda_B_1796001504. Tidak ada angka tambahan di dialog maupun caption di luar sumber itu.",
+  "production_note": "Satu klip 12 detik 720p native 9:16. Dialog tiga frasa 28 kata: frasa pertama beat 0.6-4.4 detik, frasa kedua 4.8-8.2 detik, frasa ketiga 8.6-11.2 detik, sisa hening di akhir. Frame mentah wajib bebas teks, HUD, dan tulisan pada karung, lalu dirakit python3 -m app.media --character dinda menjadi characters/dinda/content/dinda-2026-11-30/dnd_301126_v1.mp4 dengan upscale Varian 3 Hybrid, hardsub editorial_tiktok bebas koma, dan musik lo-fi akustik 15 persen."
+}
