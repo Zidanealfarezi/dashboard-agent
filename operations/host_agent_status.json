@@ -2,19 +2,19 @@
   "environment": "local_mac_mini",
   "is_cloud": false,
   "host_metrics": {
-    "timestamp_wib": "2026-11-30 14:17:42 WIB",
+    "timestamp_wib": "2026-11-30 15:09:37 WIB",
     "platform": "Darwin arm64 (macOS-26.6.2-arm64-arm-64bit)",
     "chip": "Apple M4 / Darwin 26.6.2",
     "cpu_load_1m_5m_15m": [
-      4.61,
-      4.65,
-      4.56
+      5.78,
+      5.14,
+      4.74
     ],
     "ram_summary": "16.0 GB Unified Memory",
     "ram_total_gb": 16.0,
-    "disk_free_gb": 27.8,
+    "disk_free_gb": 27.5,
     "disk_total_gb": 228.3,
-    "disk_used_percent": 87.8
+    "disk_used_percent": 88.0
   },
   "services": [
     {
@@ -56,10 +56,10 @@
       "name": "Telegram ACC Watcher",
       "type": "polling daemon",
       "label": "scripts/telegram_review_watcher.py",
-      "pid": 51459,
-      "status": "online",
+      "pid": null,
+      "status": "offline",
       "port": null,
-      "badge_color": "emerald",
+      "badge_color": "rose",
       "details": "Polling callback otorisasi Owner 3s"
     },
     {
@@ -89,7 +89,7 @@
       "name": "Flexible Pipeline Reconciler",
       "type": "reconciler daemon",
       "label": "scripts/run_flexible_reconciler.py",
-      "pid": 51460,
+      "pid": 55697,
       "status": "online",
       "port": null,
       "badge_color": "emerald",
