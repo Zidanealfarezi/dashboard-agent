@@ -1,0 +1,136 @@
+{
+  "brief_id": "tiktok-trend-dinda-2026-11-30",
+  "character_id": "dinda",
+  "slot": "morning",
+  "collected_at": "2026-11-30T08:40:00+07:00",
+  "collected_by": "hermes-cron-ootd-trend",
+  "note": "Riset pagi Senin 30 November 2026. Halaman lagitren.id/tiktok diperbarui 30 Nov 07.00 WIB dan sepuluh video viral hari ini masih didominasi Hari Guru (happyteachersday 17,6 jt, selamathariguru 5,3 jt, harigurunasional 5,7 jt, teachersday 17,6 jt, hariguru25november 10,2 jt, teacherday 17,6 jt) plus tag hiburan (boomclap 48,6 jt, auralys 1,1 jt) dan satu tag promo belanja (promomakangajian 799 ribu video, video 7,0 jt). Dua puluh hashtag tren halaman itu tidak memuat satu pun tag kuliner, OOTD, atau daerah Palembang, jadi brief ini tidak mengklaim angka tren nasional makanan atau fesyen apa pun dan bersandar pada artikel lokal bertanggal yang benar-benar dibaca. Variasi tema terjaga: nol kandidat dari keluarga pempek/cuko/tekwan (batas maksimal satu), satu kandidat budaya/busana (C, penjaga variasi), dan dua kandidat info publik praktis sesuai prioritas data 8 hari, yaitu perubahan lalu lintas satu arah di Jalan AKBP Cek Agus (A) dan harga kebutuhan pokok beras premium (B). Tidak ada ramalan cuaca BMKG, rilis seremonial dinas, atau statistik inflasi BPS; semua angka yang dipakai adalah harga eceran yang disebut pedagang, HET, jam berlaku, jumlah personel, dan jumlah rute yang tertulis langsung di artikel.",
+  "candidates": [
+    {
+      "url": "https://sumsel.tribunnews.com/palembang/1037025/ujicoba-satu-arah-di-jalan-akbp-cek-agus-hingga-dr-m-isa-palembang-berlaku-mulai-pukul-0530-wib",
+      "title": "Ujicoba Satu Arah di Jalan AKBP Cek Agus hingga Dr M Isa Palembang Berlaku Mulai Pukul 05.30 WIB (Tribun Sumsel)",
+      "verification_status": "source_read",
+      "published_at": "2026-11-29T21:58:00+07:00",
+      "observed_at": "2026-11-30T08:20:00+07:00",
+      "evidence": "Tayang Minggu 29 November 2026 pukul 21:58 WIB, diperbarui Senin 30 November 2026 pukul 00:48 WIB (halaman 'Tayang: Minggu, 29 November 2026 21:58 WIB / Diperbarui: Senin, 30 November 2026 00:48 WIB'), penulis Rachmad Kurniawan, editor Slamet Teguh, 12 paragraf isi dibaca Senin 30 November 2026 pukul 08:20 WIB. Isi: uji coba sistem satu arah (one way) di ruas Jalan AKBP Cek Agus hingga Jalan Dr M Isa Kota Palembang mulai berlaku Senin 30 November 2026 pukul 05.30 WIB. Sebanyak 102 personel gabungan dikerahkan untuk mengatur arus. Kasat Lantas Polrestabes Palembang AKBP Henryanto P Hutasoit menyebut durasi lampu hijau dari arah Simpang Patal ditambah karena arus ke sana diperkirakan lebih besar, dan di sekitar Simpang Veteran dekat rumah Haji Halim serta simpang Jalan Perintis tidak bisa belok ke kiri. Pengaturan fase lampu lalu lintas di Simpang Patal berubah dari tiga fase menjadi dua fase sehingga arus dari arah Taman Kenten menuju Jalan Abdul Razak tidak lagi melintas dengan pola sebelumnya. Rambu larangan belok kiri dan belok kanan serta papan imbauan sudah dipasang. Artikel tidak menyebut jam berakhirnya rekayasa harian, panjang ruas jalan, atau sanksi bagi pelanggar."
+    },
+    {
+      "url": "https://sumsel.tribunnews.com/palembang/1037019/besok-ujicoba-satu-arah-di-jalan-akbp-cek-agus-hingga-dr-m-isa-palembang-mulai-diterapkan",
+      "title": "Besok! Ujicoba Satu arah di Jalan AKBP Cek Agus hingga Dr M Isa Palembang Mulai Diterapkan (Tribun Sumsel)",
+      "verification_status": "source_read",
+      "published_at": "2026-11-29T18:02:00+07:00",
+      "observed_at": "2026-11-30T08:24:00+07:00",
+      "evidence": "Tayang Minggu 29 November 2026 pukul 18:02 WIB, penulis Rachmad Kurniawan, editor Slamet Teguh, 15 paragraf isi dibaca Senin 30 November 2026 pukul 08:24 WIB. Isi: uji coba satu arah di ruas Jalan AKBP Cek Agus hingga Jalan Dr M Isa mulai 30 November 2026, rencananya digelar 14 hari sebelum diterapkan permanen, dengan penebalan personel di titik rawan kepadatan terutama arus buangan dari kawasan Patal menuju Pakri via Jalan Bambang Utoyo. Tiga rute alternatif disebut lengkap: (1) Jalan Mayor Ruslan - Simpang Universitas IBA - SMAN 18 - Jalan AKBP Cek Agus - Jalan Letda Abdul Razak - Jalan Bambang Utoyo - Jalan RE Martadinata; (2) Jalan Veteran - Jalan Rajawali - Simpang Universitas IBA - Jalan AKBP Cek Agus - Jalan Letda Abdul Razak - Jalan Bambang Utoyo - Jalan Sultan Syahrir - Jalan Residen Abdul Rozak - Jalan MP Mangkunegara; (3) Jalan Veteran - Jalan Rajawali - Simpang Universitas IBA - Jalan AKBP Cek Agus - Jalan Letda Abdul Razak - Jalan Bambang Utoyo - Jalan Sultan Syahrir - Jalan Residen Abdul Rozak - Jalan Brigjen Hasan Kasim. Artikel memuat dua keterangan yang saling bertentangan soal durasi: ringkasan menyebut 14 hari, tetapi kutipan Kasat Lantas menyebut lama pemberlakuan belum ditentukan dan lebih kepada kemanfaatan; brief ini memakai angka 14 hari sebagai rencana awal dan menyebutnya sebagai rencana."
+    },
+    {
+      "url": "https://sumsel.tribunnews.com/palembang/1037003/beras-premium-di-palembang-tembus-rp85-ribu-per-5-kg-di-pasar-ritel-terpaksa-batasi-pembelian",
+      "title": "Beras Premium di Palembang Tembus Rp85 Ribu per 5 Kg di Pasar, Ritel Terpaksa Batasi Pembelian (Tribun Sumsel)",
+      "verification_status": "source_read",
+      "published_at": "2026-11-29T14:01:00+07:00",
+      "observed_at": "2026-11-30T08:26:00+07:00",
+      "evidence": "Tayang Minggu 29 November 2026 pukul 14:01 WIB (halaman 'Tayang: Minggu, 29 November 2026 14:01 WIB'), penulis Linda Trisnawati, editor Sri Hidayatun, 16 paragraf halaman 1 dibaca Senin 30 November 2026 pukul 08:26 WIB. Isi: harga beras di Kota Palembang naik sementara harga eceran tertinggi (HET) belum berubah. KAM Lotte Mart Palembang Roni menyebut beras premium merek Raja dan Selancar dijual Rp74.500 per kemasan 5 kilogram sesuai HET Rp14.900 per kg, stok beras sedang kosong sejak sepekan dengan alokasi kiriman sekitar 50 kemasan ukuran 20 kg, 50 kemasan 10 kg, dan 50 kemasan 5 kg, dan pembelian dibatasi satu karung per pelanggan supaya stok menjangkau lebih banyak konsumen; ritel mengaku menanggung kerugian karena harga dari pemasok naik, harga gabah sekitar Rp8.000 per kg dan biaya bahan baku beras bisa sekitar Rp16.000 per kg. Di Pasar KM 5 Palembang pedagang Mifung menjual beras premium merek Raja, Selancar, dan Koki Rp85.000 per 5 kilogram serta beras SPHP Rp62.500 per 5 kilogram. Gula juga naik: harga jual Rp17.500 per kg sementara dari pemasok sekitar Rp17.550 per kg. Artikel tidak menyebut harga beras medium di pasar tradisional lain atau jumlah pembeli harian."
+    },
+    {
+      "url": "https://sumsel.idntimes.com/news/sumatra-selatan/kala-wastra-sumsel-tampil-mewah-di-pfw-2026-bidik-panggung-dunia-00-dvg48-69z2qz",
+      "title": "Kala Wastra Sumsel Tampil Mewah di PFW 2026: Bidik Panggung Dunia (IDN Times Sumsel)",
+      "verification_status": "source_read",
+      "published_at": "2026-11-09T15:10:00+07:00",
+      "observed_at": "2026-11-30T08:31:00+07:00",
+      "evidence": "Tayang 9 November 2026 pukul 15:10 WIB (halaman '09 Nov 2026, 15:10 WIB Kota Palembang 3 min read'), penulis Feny Maulia Agustin, editor Hafidz Trijatnika, 17 paragraf isi dibaca Senin 30 November 2026 pukul 08:31 WIB. Isi: Palembang Fashion Week 2026 berlangsung lima hari 4-8 November 2026 di Hall M3 Palembang Trade Center Mall dengan tema Palembang: CollaborACTION - Goes to Trend 2027. Songket, batik, dan jumputan Sumsel diolah desainer Deden Siswanto, Ricky IDM, Rajendra Label, Brilianto, Rumah Songket Adis, Ilham Bahari, dan Jamila Patafito menjadi dress, outfit mewah, sampai gaya daily wear yang lebih santai. Tujuh rancangan dibawa warga binaan Lapas Perempuan Kelas IIA Palembang, ada juga perancang siswi SMP Palembang berusia 14 tahun yang debut, dan seorang model asing dari kolaborasi 3D by Icha Key USA memakai jumputan dan songket Palembang. Inisiator dan creative director Bimbo Titaley dari Stage Management; acara berkolaborasi dengan Dekranasda dan Indonesian Fashion Chamber. Artikel tidak menyebut harga kain, jumlah pengunjung, atau jadwal PFW berikutnya."
+    },
+    {
+      "url": "https://lagitren.id/tiktok",
+      "title": "TikTok Viral Indonesia Hari Ini 30 November 2026 (lagitren.id)",
+      "verification_status": "source_read",
+      "observed_at": "2026-11-30T08:16:00+07:00",
+      "evidence": "Halaman diakses Senin 30 November 2026 pukul 08:16 WIB, tertulis 'diperbarui 30 Nov, 07.00 WIB'. Sepuluh video viral: happyteachersday (17,6 jt), selamathariguru (5,3 jt), harigurunasional (5,7 jt), boomclap (48,6 jt), teachersday (17,6 jt), harigurunasional2026 (3,7 jt), teacherday (17,6 jt), hariguru25november (10,2 jt), promomakangajian (7,0 jt), auralys (1,1 jt). Daftar 20 hashtag tren berisi tag Hari Guru (harigurunasional 366 ribu video, hariguru 163 ribu video, happyteachersday 78 ribu video), hiburan (boomclap 23 ribu video), olahraga (hutpersija 8 ribu video), kampanye (stopbullying 16 ribu video), dan promosi belanja (promomakangajian 799 ribu video). Tidak ada tag kuliner, makanan, OOTD, atau daerah Palembang, dan halaman tidak memuat angka tren nasional untuk topik makanan atau fesyen."
+    }
+  ],
+  "topic_candidates": [
+    {
+      "code": "A",
+      "title": "Satu Arah Jalan AKBP Cek Agus sampai Dr M Isa Mulai Pagi Ini, Ada Tiga Rute Alternatif",
+      "pillar": "Info Publik Praktis (perubahan lalu lintas)",
+      "hook": "Mulai jam 05.30 pagi ini Jalan AKBP Cek Agus sampai Jalan Dr M Isa di Palembang dicoba satu arah, jadi ada tiga rute alternatif yang harus kamu tahu.",
+      "shots": [
+        "Shot 1 (8s): Dinda berdiri di pinggir Jalan AKBP Cek Agus dekat rambu satu arah, menyebut uji coba mulai Senin 30 November 2026 pukul 05.30 WIB dengan rencana 14 hari, 102 personel gabungan berjaga, dan lampu lalu lintas Simpang Patal berubah dari tiga fase jadi dua fase.",
+        "Shot 2 (9s): Dinda berjalan ke arah Simpang Veteran sambil menyebut di dekat rumah Haji Halim dan simpang Jalan Perintis tidak bisa belok kiri, lalu menyebut rute alternatif lewat Mayor Ruslan, SMAN 18, Jalan Letda Abdul Razak, Jalan Bambang Utoyo sampai Jalan RE Martadinata, atau lewat Jalan Veteran dan Jalan Rajawali ke arah MP Mangkunegara dan Brigjen Hasan Kasim."
+      ],
+      "sound": "Ambience jalan raya pagi, klakson samar dan suara kendaraan, tanpa musik",
+      "outfit": "Pastel Taupe Knit Cardigan with Fitted Inner & Wide Leg Pants (outfit_dinda_pagi_20261130)",
+      "caption": "Mulai jam 05.30 pagi ini Jalan AKBP Cek Agus sampai Jalan Dr M Isa dicoba satu arah dengan rencana 14 hari. Kalau biasanya kamu lewat Simpang Patal, sudah tahu belum tiga rute alternatifnya?",
+      "hashtags": "#palembang #lalulintaspalembang #infopalembang #kotapalembang",
+      "sources": [
+        "https://sumsel.tribunnews.com/palembang/1037025/ujicoba-satu-arah-di-jalan-akbp-cek-agus-hingga-dr-m-isa-palembang-berlaku-mulai-pukul-0530-wib",
+        "https://sumsel.tribunnews.com/palembang/1037019/besok-ujicoba-satu-arah-di-jalan-akbp-cek-agus-hingga-dr-m-isa-palembang-mulai-diterapkan",
+        "https://lagitren.id/tiktok"
+      ],
+      "factors": {
+        "pain_point_intensity": 6.8,
+        "actionable_solution": 9.0,
+        "local_relevance": 9.6,
+        "momentum": 9.5,
+        "evidence_strength": 9.2,
+        "format_fit": 9.1,
+        "risk_safety": 9.0
+      },
+      "why": "Kandidat paling mendesak hari ini: rekayasa satu arah berlaku mulai Senin 30 November 2026 pukul 05.30 WIB, jadi penonton yang berangkat kerja pagi ini langsung terdampak. Isinya bisa dipakai tanpa membaca berita: tiga rute alternatif ditulis jalan per jalan, larangan belok kiri di dekat rumah Haji Halim dan simpang Jalan Perintis, lampu Simpang Patal dari tiga fase jadi dua fase, 102 personel berjaga, rencana uji coba 14 hari. Momentum tertinggi di antara tiga kandidat (9,5). Pain point sedang, karena risikonya macet dan salah jalur bukan kerugian uang langsung. Novelty hanya 6,73 sehingga skor jatuh ke 8,30 dan kalah 0,42 dari B: bank ide sudah punya baris 22 November 2026 opt_dinda_A_1795309392 'Satu Arah M Isa Mulai 30 November: dari Dolog Tak Bisa Lagi ke Patal' berstatus discovered yang belum pernah diproduksi, tumpang kata 0,23. Baris lama itu tidak dicatat sebagai near_duplicate_id karena hari ini peristiwanya benar-benar mulai dan detailnya sudah berubah (tiga rute resmi, larangan belok, dua fase lampu), tetapi penalti novelty-nya tetap dihitung skrip. Catatan audit: artikel pembanding menyebut durasi 14 hari di ringkasan tetapi kutipan Kasat Lantas menyebut lama pemberlakuan belum ditentukan, jadi caption memakai kata 'rencana 14 hari', bukan kepastian. Kalau B gagal diproduksi, topik ini adalah cadangan pertama untuk besok karena uji cobanya masih berjalan."
+    },
+    {
+      "code": "B",
+      "title": "Beras Premium di Pasar KM 5 Tembus Rp85 Ribu per 5 Kg, Ritel Batasi Satu Karung",
+      "pillar": "Info Publik Praktis (harga kebutuhan pokok)",
+      "hook": "Beras premium di Pasar KM 5 Palembang sekarang Rp85 ribu per 5 kilo, sementara Lotte Mart masih jual Rp74.500 sesuai HET tapi dibatasi satu karung per pembeli.",
+      "shots": [
+        "Shot 1 (8s): Dinda berdiri di depan rak beras sebuah ritel modern, menyebut beras premium merek Raja dan Selancar dijual Rp74.500 per kemasan 5 kilogram sesuai HET Rp14.900 per kg, stok kosong sejak sepekan, dan tiap pelanggan dibatasi satu karung.",
+        "Shot 2 (9s): Dinda memegang kemasan beras di pasar, menyebut pedagang Pasar KM 5 menjual beras premium merek Raja, Selancar, dan Koki Rp85.000 per 5 kilogram sedangkan beras SPHP Rp62.500 per 5 kilogram, jadi selisihnya hampir Rp22.500 untuk karung yang sama."
+      ],
+      "sound": "Ambience pasar dan gesekan karung beras, tanpa musik",
+      "outfit": "Pastel Taupe Knit Cardigan with Fitted Inner & Wide Leg Pants (outfit_dinda_pagi_20261130)",
+      "caption": "Beras premium di Pasar KM 5 Palembang sudah Rp85 ribu per 5 kilo, sementara Lotte Mart masih jual Rp74.500 sesuai HET tapi dibatasi satu karung per pembeli. Kamu pilih tetap premium atau beralih ke SPHP Rp62.500?",
+      "hashtags": "#palembang #hargaberaspalembang #sembakopalembang #infohargapalembang",
+      "sources": [
+        "https://sumsel.tribunnews.com/palembang/1037003/beras-premium-di-palembang-tembus-rp85-ribu-per-5-kg-di-pasar-ritel-terpaksa-batasi-pembelian",
+        "https://lagitren.id/tiktok"
+      ],
+      "factors": {
+        "pain_point_intensity": 9.0,
+        "actionable_solution": 8.8,
+        "local_relevance": 9.5,
+        "momentum": 8.8,
+        "evidence_strength": 9.0,
+        "format_fit": 8.9,
+        "risk_safety": 8.8
+      },
+      "why": "Harga kebutuhan pokok versi paling konkret hari ini: beras premium di Pasar KM 5 Rp85.000 per karung 5 kilogram, sedangkan ritel menjual merek yang sama sesuai HET Rp74.500 (selisih Rp10.500), dan beras SPHP Rp62.500 lebih murah Rp22.500 dari premium pasar. Ada keresahan yang jelas (harga naik sementara HET tidak bergerak, ritel mengaku rugi, stok kosong sepekan, pembelian dibatasi satu karung) dan ada langkah yang bisa langsung diambil penonton (cek HET, pilih SPHP, jangan panic buying). Angka semuanya dari pedagang dan ritel yang dikutip namanya, bukan statistik inflasi. Skor akhir 8,72 tanpa boost kata kunci apa pun: pain 9,0 x 0,25 = 2,25; solusi 8,8 x 0,25 = 2,20; lokal 9,5 x 0,20 = 1,90; momentum 8,8 x 0,15 = 1,32; novelty 7,03 x 0,15 = 1,05. Runner-up A 8,30. Novelty 7,03 karena berbagi kata dengan ide 13 November 2026 opt_dinda_A_1794531814 'Beras Premium di Pasar Lemabang Tembus Rp19 Ribu, Warga Beralih ke SPHP' yang berstatus discovered dan belum pernah diproduksi; topik hari ini memakai artikel baru 29 November 2026, lokasi berbeda (Pasar KM 5 dan Lotte Mart), dan sudut baru (pembatasan satu karung per pelanggan serta selisih terhadap HET), jadi baris lama itu tidak dicatat sebagai near_duplicate_id penuh tetapi risiko pengulangan tema dicatat di sini."
+    },
+    {
+      "code": "C",
+      "title": "Songket Palembang Naik Panggung PFW 2026, dari Dress Mewah sampai Baju Harian",
+      "pillar": "Budaya & Busana (penjaga variasi harian)",
+      "hook": "Songket Palembang yang biasanya cuma muncul di acara nikahan sekarang dipakai jadi dress dan baju harian di Palembang Fashion Week 2026.",
+      "shots": [
+        "Shot 1 (7s): Dinda memakai selendang songket di atas kardigan pagi, menyebut Palembang Fashion Week 2026 berlangsung lima hari 4-8 November 2026 di Hall M3 PTC Mall dengan tema CollaborACTION Goes to Trend 2027.",
+        "Shot 2 (7s): Dinda berjalan di lorong mal sambil menyebut desainer seperti Deden Siswanto dan Rumah Songket Adis mengolah songket, batik, dan jumputan jadi gaya daily wear, plus tujuh rancangan warga binaan Lapas Perempuan Palembang dan debut perancang siswi SMP 14 tahun."
+      ],
+      "sound": "Ambience mal dan langkah kaki, tanpa musik",
+      "outfit": "Pastel Taupe Knit Cardigan with Fitted Inner & Wide Leg Pants (outfit_dinda_pagi_20261130)",
+      "caption": "Songket Palembang sekarang masuk runway jadi dress sampai baju harian di Palembang Fashion Week 2026. Kamu berani pakai songket buat kerja atau kuliah?",
+      "hashtags": "#palembang #songketpalembang #wastrasumsel #ootdpalembang",
+      "sources": [
+        "https://sumsel.idntimes.com/news/sumatra-selatan/kala-wastra-sumsel-tampil-mewah-di-pfw-2026-bidik-panggung-dunia-00-dvg48-69z2qz",
+        "https://lagitren.id/tiktok"
+      ],
+      "factors": {
+        "pain_point_intensity": 4.2,
+        "actionable_solution": 6.0,
+        "local_relevance": 9.0,
+        "momentum": 4.0,
+        "evidence_strength": 8.8,
+        "format_fit": 8.6,
+        "risk_safety": 9.3
+      },
+      "why": "Kandidat budaya dan busana wajib harian, disertakan supaya variasi pilar tetap terjaga walau data 8 hari mencatat topik budaya dan estetika hanya 0,2 kali baseline. Buktinya artikel bertanggal yang dibaca utuh (IDN Times Sumsel, 9 November 2026 pukul 15:10 WIB) dengan detail visual yang cocok untuk OOTD: songket jadi dress dan daily wear, nama desainer, tujuh rancangan warga binaan Lapas Perempuan, perancang siswi SMP 14 tahun, model asing dari 3D by Icha Key USA. Momentum rendah karena acaranya sudah lewat tiga pekan, dan memang tidak ada berita busana Palembang baru tanggal 29-30 November, jadi kandidat ini diposisikan sebagai penjaga variasi, bukan pemenang."
+    }
+  ]
+}
