@@ -1,0 +1,113 @@
+{
+  "id": "bang_ray-2026-11-30",
+  "character_id": "bang_ray",
+  "kind": "video",
+  "duration_seconds": 10,
+  "role_tags": [
+    "kesalahan bangunan yang bikin rugi dijelaskan dengan bahasa awam (keramik meledak terangkat, rangka atap melintir, dinding dan plester retak, rembes dan bocor)",
+    "trik praktis tukang di lapangan (plesteran dan acian, takaran air cor, pasang bata, sambungan pipa pvc, alat sederhana yang bikin kerja cepat)",
+    "cek dan pilih bahan bangunan biar tidak tertipu (besi, semen, bata, paku, cat, alat KW)"
+  ],
+  "role_reason": "Hari ini pilar ketiga dipakai untuk kerugian yang paling sering dialami tukang dan pemilik rumah: semen yang disimpan langsung di lantai lembap mengeras jadi batu sebelum dipakai. Pilar pertama dipakai sebagai akibatnya, yaitu bahan sudah rusak sebelum masuk adukan. Pilar kedua dipakai untuk trik lapangan menaikkan sak ke papan. Tidak mengulang stek kolom 29 November, latei kusen 28 November, ikatan angin 27 November, bata siram rendam 26 November, plesteran kepalaan 25 November, nat keramik 24 November, maupun angkur kanopi 23 November. Pola pembuka tukang senior dan penutup tim X atau tim Y tidak dipakai karena keduanya sudah terpakai 29 November.",
+  "title": "Semen Disimpan di Lantai Lembap Bikin Sekarung Jadi Batu",
+  "hook": "Sak semen yang duduk langsung di lantai lembap diam-diam menyerap uap air lalu mengeras seperti batu, jadi uang bahan habis sebelum sempat diaduk. Bang Ray mengetuk sak yang sudah keras sambil memberi padanan gula kena air, lalu menyebut trik menaikkan sak ke papan dan menutupnya rapat.",
+  "story": "Di sudut rumah setengah jadi di Banda Aceh, tiga sak semen kertas abu-abu tanpa merek tersusun langsung di atas lantai semen yang lembap dan gelap. Sejak frame pertama Bang Ray sudah berlutut satu kaki di samping tumpukan dengan tangan kanan terangkat ke atas sak paling atas. Ia mengetuk sak itu dua kali dengan buku jari sambil bicara ke kamera dan bunyinya keras seperti mengetuk batu, lalu telapak tangan kanannya berhenti menempel di atas sak. Pandangannya sempat beralih ke selembar papan palet kayu kosong yang bersandar di dinding kanan, lalu kembali ke lensa untuk menutup dengan pertanyaan simpan di papan atau di lantai. Tumpukan kardus tersegel bergaris merah kuning hijau bertulisan CAP KERIS diam di sudut kanan bawah sebagai properti lokasi dan tidak disebut di dialog.",
+  "caption": "Semen yang duduk langsung di lantai lembap bisa mengeras jadi batu sebelum sempat dipakai, jadi uang bahannya ikut mengeras. Di rumah kamu semennya ditaruh di papan atau langsung di lantai?",
+  "hashtags": "#tipskonstruksi #semen #tukangbangunan #rumahhemat #bandaaceh",
+  "image_prompt": "Pakai tiga aset yang disahkan: FOTO_KARAKTER/BangRay/bangray_three_expression_sheet.jpg untuk wajah, FOTO_KARAKTER/BangRay/bangray_fullbody_turnaround.jpg untuk postur dan pakaian kerja, serta characters/bang_ray/assets/brand/paku_cap_keris_stack_red_yellow_green.png untuk tumpukan kardus tersegel bergaris merah kuning hijau dengan tulisan CAP KERIS di sudut kanan bawah. Tidak membuat master wajah baru dan tidak menyebut merek di dialog maupun caption.",
+  "concept_options": [
+    {
+      "id": "A",
+      "format": "Berlutut satu kaki di samping tumpukan sak semen, kamera handheld setinggi dada, satu take",
+      "opening": "Sejak 0.0s tangan kanan sudah terangkat di atas sak paling atas dan lantai lembap di bawah tumpukan terbaca",
+      "camera": "Handheld smartphone setinggi dada, sedikit menyudut turun ke tumpukan sak, goyangan natural",
+      "core_action": "Mengetuk sak paling atas dua kali dengan buku jari sampai bunyi keras, lalu telapak tangan berhenti menempel",
+      "closing": "Menatap lensa dan bertanya semen di rumah disimpan di papan atau di lantai",
+      "risk": "Gerakan hanya satu tangan dan satu properti, jadi risiko tangan melebur dan properti berpindah kecil"
+    },
+    {
+      "id": "B",
+      "format": "Berdiri membawa satu sak semen di pundak lalu menjatuhkannya ke lantai untuk menunjukkan bunyi batu",
+      "opening": "Sak semen sudah di pundak sejak frame pertama",
+      "camera": "Handheld mengikuti dari samping",
+      "core_action": "Menjatuhkan sak lalu mengetuknya",
+      "closing": "Menunjuk sak yang keras",
+      "risk": "Sak di pundak menyembunyikan wajah dan postur, plus dua aksi berat dalam 10 detik rawan anatomi rusak"
+    },
+    {
+      "id": "C",
+      "format": "Makro ke permukaan sak yang mengeras dan butiran semen yang menggumpal, tanpa wajah",
+      "opening": "Sejak 0.0s hanya tekstur sak dan gumpalan semen",
+      "camera": "Statis sangat dekat, tanpa wajah",
+      "core_action": "Jari menekan gumpalan semen",
+      "closing": "Tangan keluar frame",
+      "risk": "Identitas Bang Ray hilang dan hook tidak punya wajah yang berbicara"
+    }
+  ],
+  "concept_selection": {
+    "chosen": "A",
+    "reason": "Hanya satu properti yang disentuh dan satu gerakan tangan utama, sehingga kontinuitas dan anatomi tangan jauh lebih aman daripada slot 29 November yang ditahan. Lantai lembap dan sak yang keras terlihat langsung tanpa caption, dan palet kayu di latar mendukung kalimat kedua tanpa alat tambahan.",
+    "history_checked": "Riwayat operasional Bang Ray tujuh slot terakhir: 29 Nov stek kolom praktis ke sloof ditahan QA; 28 Nov latei kusen ditahan QA; 27 Nov ikatan angin rangka atap tayang; 26 Nov bata siram rendam tayang; 25 Nov plesteran kepalaan tayang; 24 Nov nat keramik tayang; 23 Nov angkur kanopi tayang. Tidak ada video penyimpanan semen pada tujuh slot itu. Data views per video tidak tersedia di sumber lokal."
+  },
+  "creative": {
+    "character": "Bang Ray, pria 26 tahun asal Banda Aceh, kemeja kerja navy lengan pendek dua saku dada di atas kaus dalam putih, celana chino khaki, jam lapangan hitam di pergelangan kiri, sepatu bot kerja kulit cokelat tua, kulit sawo matang matte berpori",
+    "background": "Sudut rumah setengah jadi di Banda Aceh dengan lantai semen abu-abu lembap dan bercak gelap, tiga sak semen kertas polos tanpa merek tersusun langsung di lantai, selembar palet kayu kosong bersandar di dinding kanan, tumpukan kardus bergaris merah kuning hijau bertulisan CAP KERIS di sudut kanan bawah, cahaya siang mendung dari bukaan pintu kiri",
+    "action": "Berlutut satu kaki di samping sak, mengetuk sak paling atas dua kali dengan buku jari kanan, lalu menempelkan telapak tangan di atas sak sambil bicara ke kamera",
+    "selection_reason": "Satu properti di tangan sejak frame pertama dan satu gerakan utama, jadi kontinuitas sak dan anatomi tangan bisa diperiksa di frame awal tengah dan akhir.",
+    "dialogue": "Semen di lantai lembap itu kayak gula kena air, diam-diam jadi batu. Naikkan ke papan, tutup rapat biar gak lembab.",
+    "dialogue_start_seconds": 0.3,
+    "dialogue_read_seconds": 9.0,
+    "action_end_seconds": 9.7
+  },
+  "flow": {
+    "account_id": "flow_3",
+    "model": "Omni 1.2 Flash",
+    "resolution": "720p",
+    "aspect_ratio": "9:16",
+    "outputs": 1,
+    "duration_options_seconds": [3, 4, 6, 8, 10, 12, 15],
+    "duration_chosen_seconds": 10,
+    "estimated_credits_displayed": 30,
+    "references_attached": 3,
+    "verified_from": "Pil komposer Google Flow flow_3 pada 30 November 2026 14.00 WIB menampilkan 'Video · 720p · 10 dtk crop_9_16 x1' dan menu akun menampilkan 50 kredit dengan reset harian 10.26."
+  },
+  "shots": [
+    {
+      "seconds": 10,
+      "dialogue": "Semen di lantai lembap itu kayak gula kena air, diam-diam jadi batu. Naikkan ke papan, tutup rapat biar gak lembab.",
+      "dialogue_start_seconds": 0.3,
+      "action_end_seconds": 9.7,
+      "prompt": "Photorealistic live-action video, vertical 9:16, 10 seconds, one continuous take, shot on a smartphone vlog camera held at chest height with gentle natural handheld sway and a slight downward angle at a corner of a half-built house in Banda Aceh, natural overcast daylight with neutral white balance, true-to-life colors, realistic matte human skin with visible fine pores, no plastic shine, no waxy skin, no glass skin, no orange tint, no artificial glow, zero CGI, authentic documentary look, clean frame without camera HUD, no REC icon, no viewfinder brackets, no camera display overlay, no on-screen text or subtitles of any kind. Use the attached Bang Ray master references for identity: match the exact same face, same apparent age, same face shape, nose, eyebrows and hairline; do not change his identity, and keep the same 173 cm stocky posture and work clothing from the fullbody turnaround sheet. He wears a navy short-sleeved work shirt with two chest pockets over a clean white undershirt, khaki chino work trousers, a black field watch on his left wrist and dark brown leather work boots. Location: a grey concrete floor with visibly damp darker patches in a half-built house, three plain unmarked grey paper cement sacks stacked flat directly on the damp floor in front of him, one empty wooden pallet leaning upright against the right wall behind him, and a stack of sealed kraft cardboard cartons at the bottom right edge of frame; each carton carries three broad vertical printed bands in red, yellow and green across its full visible side with the black printed words PAKU CAP KERIS clearly readable, static in frame from the first frame to the last. He kneels on his right knee beside the sack stack, left forearm resting on his left knee, face, hands and torso clearly in frame the whole take. From the very first frame his right hand is already raised above the top cement sack with knuckles about to touch it. From 0.3s to 4.6s he says in Indonesian while knocking the top sack twice with his knuckles: \"Semen di lantai lembap itu kayak gula kena air, diam-diam jadi batu.\" The knocks land on the top sack and sound hard and solid like knocking on stone. From 4.6s to 5.0s he pauses and looks at the camera. From 5.0s to 9.0s he says in Indonesian: \"Naikkan ke papan, tutup rapat biar gak lembab.\" while his flat right palm stays resting on top of the hard sack and he tilts his head slightly toward the wooden pallet behind him. From 9.0s to 10.0s he holds his gaze to the camera with a small nod. PROP CONTINUITY RULE: only the exact named props exist in frame from 0.0s to the end; the three cement sacks, the wooden pallet and the striped CAP KERIS cartons stay in place and never appear out of nowhere or vanish mid-shot; his right hand never swaps, never picks up another tool and never puts the sack down; no hammer, trowel, bucket, wheelbarrow or extra tool appears at any time. No logo, brand name or lettering on the cement sacks. Camera stays steady on him, no zoom, no cut, no slow motion, no speed ramp, no text overlays."
+    }
+  ],
+  "references": [
+    "FOTO_KARAKTER/BangRay/bangray_three_expression_sheet.jpg",
+    "FOTO_KARAKTER/BangRay/bangray_fullbody_turnaround.jpg",
+    "characters/bang_ray/assets/brand/paku_cap_keris_stack_red_yellow_green.png"
+  ],
+  "flow_ingredients": [
+    "FOTO_KARAKTER/BangRay/bangray_three_expression_sheet.jpg",
+    "FOTO_KARAKTER/BangRay/bangray_fullbody_turnaround.jpg",
+    "characters/bang_ray/assets/brand/paku_cap_keris_stack_red_yellow_green.png"
+  ],
+  "trend_sources": [
+    {
+      "url": "https://siwasit.dpubinmarcipka.jatengprov.go.id/SiWasit/assets/dokumen/dokumen_BinarMarga-Spek%202018%20Rev.2%20-%20SEKSI%207-1%20BETON.pdf",
+      "title": "Spesifikasi Umum 2018 Bina Marga Seksi 7.1 Beton dan Beton Kinerja Tinggi",
+      "observed_at": "2026-11-30T14:02:00+07:00",
+      "evidence": "Dibaca 30 November 2026 pukul 14.02 WIB pada bagian Penyimpanan dan Perlindungan Bahan: semen disimpan di ruangan kering dan tertutup rapat, ditumpuk dengan jarak setinggi minimum 30 cm dari lantai, tidak menempel dinding, dan tinggi timbunan maksimum 8 zak. Dipakai sebagai dasar bahwa sak semen tidak boleh duduk langsung di lantai lembap."
+    },
+    {
+      "url": "https://tokobahanbangunan.id/tips-menyimpan-semen-agar-tidak-cepat-mengeras/",
+      "title": "Tips Menyimpan Semen Agar Tidak Cepat Mengeras",
+      "observed_at": "2026-11-30T14:03:00+07:00",
+      "evidence": "Dibaca 30 November 2026 pukul 14.03 WIB: penyimpanan di lantai tanpa alas disebut sebagai salah satu penyebab semen cepat mengeras karena menyerap kelembapan dari bawah, dan alas kayu atau palet setinggi minimal 10 sampai 15 cm dianjurkan. Dipakai sebagai dasar tindakan praktis menaikkan sak ke papan."
+    }
+  ],
+  "historical_fact_sources": [],
+  "owner_note_applications": {},
+  "new_biography_facts": [],
+  "promotional": false,
+  "source_note": "Video tidak menyebut harga, angka penjualan, uji laboratorium, merek pesaing, atau nomor WhatsApp. Angka 30 cm dan 8 zak dari spesifikasi Bina Marga tidak diucapkan karena dialog dibatasi dua frasa pendek. Tulisan CAP KERIS hanya terlihat sebagai properti lokasi dan tidak disebut di dialog maupun caption.",
+  "status_note": "Satu klip utama 10 detik 720p native Omni 1.2 Flash, tanpa outro, total final maksimal 30 detik. Subtitle editorial_tiktok bebas koma dibakar lokal setelah upscale Varian 3."
+}
