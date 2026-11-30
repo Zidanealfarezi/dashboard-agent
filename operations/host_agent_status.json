@@ -2,13 +2,13 @@
   "environment": "local_mac_mini",
   "is_cloud": false,
   "host_metrics": {
-    "timestamp_wib": "2026-11-30 09:15:24 WIB",
+    "timestamp_wib": "2026-11-30 09:16:06 WIB",
     "platform": "Darwin arm64 (macOS-26.6.2-arm64-arm-64bit)",
     "chip": "Apple M4 / Darwin 26.6.2",
     "cpu_load_1m_5m_15m": [
-      3.72,
-      4.13,
-      3.93
+      3.32,
+      3.97,
+      3.88
     ],
     "ram_summary": "16.0 GB Unified Memory",
     "ram_total_gb": 16.0,
