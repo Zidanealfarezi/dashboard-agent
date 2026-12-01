@@ -1,0 +1,113 @@
+{
+  "id": "bang_ray-2026-12-01",
+  "character_id": "bang_ray",
+  "kind": "video",
+  "duration_seconds": 10,
+  "role_tags": [
+    "kesalahan bangunan yang bikin rugi dijelaskan dengan bahasa awam (keramik meledak terangkat, rangka atap melintir, dinding dan plester retak, rembes dan bocor)",
+    "trik praktis tukang di lapangan (plesteran dan acian, takaran air cor, pasang bata, sambungan pipa pvc, alat sederhana yang bikin kerja cepat)",
+    "keseharian dan humor tukang Banda Aceh serta renovasi rumah hemat tanpa tipu-tipu"
+  ],
+  "role_reason": "Hari ini pilar kedua dipakai untuk kesalahan takaran air cor yang paling sering terjadi di lapangan: tukang menambah air supaya adukan encer dan gampang dituang. Pilar pertama dipakai untuk kerugiannya, yaitu permukaan lantai cor yang lemah, berdebu saat disapu, dan gampang retak. Pilar keempat dipakai untuk analogi lapangan lucu bubur yang kena air. Tidak mengulang topik tujuh slot terakhir: penyimpanan semen 30 November, stek kolom ke sloof 29 November, latei kusen 28 November, ikatan angin rangka atap 27 November, bata siram rendam 26 November, plesteran kepalaan 25 November, dan nat keramik 24 November. Pola pembuka tukang senior dan penutup tim X atau tim Y tidak dipakai karena keduanya sudah terpakai dalam tujuh hari terakhir.",
+  "title": "Adukan Cor Kebanyakan Air Bikin Lantai Ngapur dan Retak",
+  "hook": "Lantai cor yang tiap disapu selalu berdebu itu tanda adukan kebanyakan air. Bang Ray menahan sekop berisi adukan yang melempem seperti bubur, lalu memberi padanan bubur kena air sambil menunjukkan lapisan air yang mengambang di permukaan coran.",
+  "story": "Di rumah setengah jadi di Banda Aceh, sebuah bidang lantai baru dicor masih memperlihatkan lapisan air tipis mengkilap di permukaannya. Sejak frame pertama Bang Ray sudah berjongkok di sisi bidang cor itu dengan sekop beton di tangan kanan berisi adukan abu-abu yang lembek dan mau meleleh turun. Kamera diletakkan rendah hampir setinggi permukaan cor sehingga lapisan air di depan terbaca jelas. Ia menahan sekop miring sambil bicara ke kamera, adukan di atas sekop melengkung mau jatuh tapi tidak menetes. Lalu ia mendatarkan sekop dan menunjuk pelan ke lapisan air di permukaan coran sebelum menutup dengan celetukan soal takaran air. Tumpukan kardus tersegel bergaris merah kuning hijau bertulisan CAP KERIS diam di latar tengah-kiri sebagai properti lokasi dan tidak disebut di dialog maupun caption.",
+  "caption": "Adukan cor yang airnya kebanyakan itu kayak bubur, pas kering lantainya berdebu dan gampang retak. Rakan biasa takar airnya pakai ember atau kira-kira aja?",
+  "hashtags": "#tipskonstruksi #corlantai #adukanbeton #tukangbangunan #bandaaceh",
+  "image_prompt": "Pakai tiga aset yang disahkan: FOTO_KARAKTER/BangRay/bangray_three_expression_sheet.jpg untuk wajah, FOTO_KARAKTER/BangRay/bangray_fullbody_turnaround.jpg untuk postur dan pakaian kerja, serta characters/bang_ray/assets/brand/paku_cap_keris_stack_red_yellow_green.png untuk tumpukan kardus tersegel bergaris merah kuning hijau dengan tulisan CAP KERIS di latar tengah-kiri. Tidak membuat master wajah baru dan tidak menyebut merek di dialog maupun caption.",
+  "concept_options": [
+    {
+      "id": "A",
+      "format": "Berjongkok di sisi bidang cor baru, kamera rendah hampir setinggi permukaan cor, satu take",
+      "opening": "Sejak 0.0s sekop beton berisi adukan lembek sudah di tangan kanan dan lapisan air di permukaan coran terbaca di depan lensa",
+      "camera": "Handheld smartphone rendah setinggi permukaan cor, sedikit menyudut naik ke wajah, goyangan natural tanpa zoom",
+      "core_action": "Menahan sekop miring sampai adukan melengkung mau jatuh, lalu mendatarkan sekop dan menunjuk lapisan air di permukaan",
+      "closing": "Menatap lensa dengan celetukan ringan soal takaran air",
+      "risk": "Adukan di sekop harus tetap di atas sekop dan tidak menetes, jadi kontinuitas satu properti mudah diperiksa"
+    },
+    {
+      "id": "B",
+      "format": "Berdiri mengaduk di atas papan kayu dengan ember air di tangan kiri dan sekop di tangan kanan",
+      "opening": "Ember air dan sekop sudah di kedua tangan sejak frame pertama",
+      "camera": "Handheld setinggi dada menyudut turun ke papan adukan",
+      "core_action": "Menuang air dari ember lalu mengaduk",
+      "closing": "Menunjuk adukan yang encer",
+      "risk": "Dua properti di dua tangan plus aksi menuang dan mengaduk dalam 10 detik rawan tangan melebur dan properti berpindah tangan seperti slot 29 November"
+    },
+    {
+      "id": "C",
+      "format": "Makro ke permukaan coran berair dan butiran semen, tanpa wajah",
+      "opening": "Sejak 0.0s hanya tekstur permukaan coran dan lapisan air",
+      "camera": "Statis sangat dekat ke lantai",
+      "core_action": "Jari menekan permukaan coran yang masih basah",
+      "closing": "Tangan keluar frame",
+      "risk": "Wajah dan postur hilang sehingga identitas Bang Ray tidak terbaca dan hook kehilangan tokoh yang berbicara"
+    }
+  ],
+  "concept_selection": {
+    "chosen": "A",
+    "reason": "Kamera rendah di sisi bidang cor baru memperlihatkan lapisan air di permukaan coran sekaligus adukan lembek di sekop dalam satu frame, jadi kerugiannya terbaca tanpa teks. Hanya satu properti di satu tangan dengan satu gerakan utama, jauh lebih aman daripada slot 29 November yang ditahan QA. Sudut kamera rendah dekat lantai belum dipakai tujuh slot terakhir yang memakai kamera setinggi dada dan setinggi bahu.",
+    "history_checked": "Riwayat operasional Bang Ray tujuh slot terakhir: 30 Nov penyimpanan semen di lantai lembap (jobb gagal saat generate, tidak tayang); 29 Nov stek kolom praktis ke sloof (ditahan QA); 28 Nov latei kusen (ditahan QA); 27 Nov ikatan angin rangka atap (tayang); 26 Nov bata siram rendam (tayang); 25 Nov plesteran kepalaan (tayang); 24 Nov nat keramik (tayang). Tidak ada video takaran air cor pada tujuh slot itu. Data views per video tidak tersedia di sumber lokal."
+  },
+  "creative": {
+    "character": "Bang Ray, pria 26 tahun asal Banda Aceh, kemeja kerja navy lengan pendek dua saku dada di atas kaus dalam putih, celana chino khaki, jam lapangan hitam di pergelangan kiri, sepatu bot kerja kulit cokelat tua, kulit sawo matang matte berpori",
+    "background": "Rumah setengah jadi di Banda Aceh dengan bidang lantai baru dicor seluas dua kali satu meter yang permukaannya masih berlapis air tipis mengkilap, papan kayu bekisting di tepi coran, dinding bata belum diplester di belakang, tumpukan empat kardus tersegel bergaris merah kuning hijau bertulisan CAP KERIS di latar tengah-kiri, cahaya siang mendung dari bukaan pintu kanan",
+    "action": "Berjongkok di sisi bidang cor sambil menahan sekop beton berisi adukan lembek yang melengkung mau jatuh, lalu mendatarkan sekop dan menunjuk lapisan air di permukaan coran sambil bicara ke kamera",
+    "selection_reason": "Satu properti di satu tangan sejak frame pertama dan satu gerakan utama, jadi kontinuitas sekop dan anatomi tangan bisa diperiksa di frame awal tengah dan akhir.",
+    "dialogue": "Adukan cor yang airnya kebanyakan itu kayak bubur, keringnya ngapur. Cukup lembap biar padat, jangan sampai airnya ngambang.",
+    "dialogue_start_seconds": 0.5,
+    "dialogue_read_seconds": 8.8,
+    "action_end_seconds": 9.7
+  },
+  "flow": {
+    "account_id": "flow_3",
+    "model": "Omni 1.2 Flash",
+    "resolution": "720p",
+    "aspect_ratio": "9:16",
+    "outputs": 1,
+    "duration_options_seconds": [3, 4, 6, 8, 10, 12, 15],
+    "duration_chosen_seconds": 10,
+    "estimated_credits_displayed": 30,
+    "references_attached": 3,
+    "verified_from": "Sinkronisasi live flow_3 port 9335 pada 1 Desember 2026 14.02 WIB: menu akun Pemuda (pemuda112200@gmail.com) menampilkan 50 kredit Google Flow, kredit diperbarui setiap hari pukul 10.26. Panel pengaturan komposer 14.03 WIB: mode Video, model Omni 1.2 Flash, 9:16, 720p terpilih, Durasi 10 dtk, x1, 'Pembuatan akan menggunakan 30 kredit'."
+  },
+  "shots": [
+    {
+      "seconds": 10,
+      "dialogue": "Adukan cor yang airnya kebanyakan itu kayak bubur, keringnya ngapur. Cukup lembap biar padat, jangan sampai airnya ngambang.",
+      "dialogue_start_seconds": 0.5,
+      "action_end_seconds": 9.7,
+      "prompt": "Photorealistic live-action video, vertical 9:16, ten seconds, one continuous take, shot on a smartphone vlog camera held very low near floor level at the edge of a freshly poured concrete slab, gentle natural handheld sway, camera looking slightly upward at the man, natural overcast daylight from an open doorway on the right, neutral white balance, true-to-life colors, realistic matte human skin with visible fine pores, no plastic shine, no waxy skin, no glass skin, no orange tint, no artificial glow, zero CGI, authentic documentary look, clean frame without camera HUD, no REC icon, no viewfinder brackets, no camera display overlay, no on-screen text or subtitles of any kind. Use the attached Bang Ray master references for identity: match the exact same face, same apparent age, same face shape, nose, eyebrows and hairline; do not change his identity, and keep the same 173 cm stocky posture and work clothing from the fullbody turnaround sheet; output exactly one man in one continuous shot, never a collage or reference-sheet layout. He wears a navy short-sleeved work shirt with two buttoned chest pockets over a clean white undershirt, khaki chino work trousers, a black field watch on his left wrist and dark brown leather work boots. Location: a half-built brick house in Banda Aceh, a freshly poured grey concrete slab about two by one metre in the foreground whose surface still holds a thin glossy film of water, wooden formwork boards along the slab edge, unplastered red brick wall behind him, and a stack of four sealed kraft cardboard cartons standing in the mid-left background fully inside the frame at least fifteen percent away from every edge; each carton has two horizontal colour bands on its left side (red, yellow and green across the stack) and its front face printed with the black lettering PAKU CAP KERIS together with a red keris emblem, the front facing the camera completely readable, motionless in frame from the first frame to the last. He squats at the slab edge, knees bent, face, right hand and torso clearly in frame the whole take. From the very first frame his right hand already holds one steel concrete trowel with a scoop of loose wet grey concrete mix sitting on it, the mix visibly slumping and about to sag but never dripping off. From 0.5s to 4.3s he says in relaxed Indonesian with an Aceh delivery while holding the trowel tilted so the mix curves and sags: \\\"Adukan cor yang airnya kebanyakan itu kayak bubur, keringnya ngapur.\\\" From 4.3s to 4.8s he pauses and glances down at the water film on the slab. From 4.8s to 8.8s he flattens the trowel level and tips his chin toward the shiny water on the slab surface while saying in Indonesian: \\\"Cukup lembap biar padat, jangan sampai airnya ngambang.\\\" From 8.8s to 10.0s he holds the level trowel, looks into the lens and gives one small nod. PROP CONTINUITY RULE: from 0.0s to the end the only props are one steel trowel with the same scoop of wet mix in his right hand, the wet concrete slab in the foreground, the wooden formwork boards and the four sealed CAP KERIS cartons in the mid-left background; the trowel never swaps hands, is never set down, and no second tool, bucket, wheelbarrow, hose, hammer or extra person appears, moves in, falls or disappears at any instant; the wet mix on the trowel never drips off and no extra lumps appear on the slab; carton colours and lettering never change. Ambient indoor construction room tone with light air movement, no music. Keep his face, shirt, watch, trowel, slab water film and background consistent in every frame. No logo, brand name or lettering anywhere except the physical CAP KERIS print on the cartons. No zoom, no cut, no slow motion, no speed ramp, no text overlays."
+    }
+  ],
+  "references": [
+    "FOTO_KARAKTER/BangRay/bangray_three_expression_sheet.jpg",
+    "FOTO_KARAKTER/BangRay/bangray_fullbody_turnaround.jpg",
+    "characters/bang_ray/assets/brand/paku_cap_keris_stack_red_yellow_green.png"
+  ],
+  "flow_ingredients": [
+    "FOTO_KARAKTER/BangRay/bangray_three_expression_sheet.jpg",
+    "FOTO_KARAKTER/BangRay/bangray_fullbody_turnaround.jpg",
+    "characters/bang_ray/assets/brand/paku_cap_keris_stack_red_yellow_green.png"
+  ],
+  "trend_sources": [
+    {
+      "url": "https://idn.sika.com/in/knowledge-hub/Apa-Itu-Bleeding-Beton-Penyebab-Dampak-dan-Cara-Mengendalikannya.html",
+      "title": "Apa Itu Bleeding Beton? Penyebab, Dampak, dan Cara Mengendalikannya - Sika Indonesia",
+      "observed_at": "2026-12-01T13:59:00+07:00",
+      "evidence": "Diambil 1 Desember 2026 pukul 14.00 WIB. Halaman memuat bagian 'Permukaan Beton Lemah dan Berdebu' yang menyebut air berlebih yang naik ke permukaan melemahkan bagian atas beton sehingga muncul debu akibat abrasi, serta bagian 'Kontrol Jumlah Air Dalam Campuran' yang menganjurkan perbandingan air dan semen yang tepat. Dipakai sebagai dasar bahwa kelebihan air membuat permukaan coran lemah dan berdebu."
+    },
+    {
+      "url": "https://dcktrp.jakarta.go.id/bangunjakarta/contentwebinar/dokumen/content_webinar/1757922747_02PemahamanTeknologiBeton.pdf",
+      "title": "Pemahaman Teknologi Beton - Dinas Cipta Karya DKI Jakarta",
+      "observed_at": "2026-12-01T14:00:00+07:00",
+      "evidence": "Dibaca 1 Desember 2026 pukul 14.00 WIB pada slide water-cement ratio: peningkatan jumlah air memudahkan pengerjaan dan pemadatan tetapi mereduksi kekuatan serta menimbulkan segregasi dan bleeding, dan air bebas mengakibatkan susut dan retak. Dipakai sebagai dasar kalimat kedua bahwa adukan cukup lembap, bukan encer."
+    }
+  ],
+  "historical_fact_sources": [],
+  "owner_note_applications": {},
+  "new_biography_facts": [],
+  "promotional": false,
+  "source_note": "Video tidak menyebut harga, angka penjualan, uji laboratorium, merek pesaing, atau nomor WhatsApp. Tidak ada rumus faktor air semen di dialog karena dibatasi dua frasa pendek. Tulisan CAP KERIS hanya terlihat sebagai properti lokasi dan tidak disebut di dialog maupun caption.",
+  "status_note": "Satu klip utama 10 detik 720p native Omni 1.2 Flash, tanpa outro, total final maksimal 30 detik. Subtitle editorial_tiktok bebas koma dibakar lokal setelah upscale Varian 3."
+}
