@@ -1,0 +1,127 @@
+{
+  "brief_id": "tiktok-trend-dinda-2026-12-01",
+  "character_id": "dinda",
+  "slot": "morning",
+  "collected_at": "2026-12-01T09:05:00+07:00",
+  "collected_by": "hermes-cron-ootd-trend",
+  "note": "Riset pagi Selasa 1 Desember 2026. KUOTA INFO PUBLIK PRAKTIS SUDAH PENUH: dihitung dari tabel trend_selections karakter dinda untuk 24-30 November 2026 ada tiga topik info publik praktis (30 Nov beras premium Pasar KM 5, 28 Nov harga sagu, 27 Nov layanan KTP LAMBIDARO), sedangkan batasnya maksimal dua kali dalam tujuh hari terakhir. Karena itu ketiga kandidat hari ini sengaja diambil dari pilar non-info-publik: kuliner non-pempek dan spot nongkrong (A dan B) serta satu kandidat budaya/busana sebagai penjaga variasi (C). Tidak ada satu pun kandidat dari keluarga pempek/cuko/tekwan hari ini (batas maksimal satu per brief), jadi pola pempek benar-benar istirahat. Riset juga menolak topik lalu lintas satu arah AKBP Cek Agus-Dr M Isa dan info mati air PDAM yang memenuhi halaman indeks Tribun pagi ini, karena masuk kategori info publik yang kuotanya sudah habis. Halaman lagitren.id/tiktok diperbarui 1 Desember 2026 pukul 04.00 WIB dan sepuluh video viralnya masih didominasi sisa Hari Guru (hariguru 18,8 jt, teachersday 17,6 jt, hariguru25november 10,5 jt, hgn 17,6 jt), plus tag stopbullying 74,1 jt dan bullying 27,6 jt, serta auralys 1,1 jt. Daftar lima belas hashtag tren halaman itu tidak memuat satu pun tag kuliner, OOTD, atau daerah Palembang sehingga brief ini tidak mengklaim angka tren nasional makanan atau fesyen apa pun dan bersandar pada artikel lokal bertanggal yang benar-benar dibaca. Tidak ada ramalan cuaca BMKG, rilis seremonial instansi, atau statistik inflasi; semua angka di brief ini adalah harga menu, jam buka, tanggal acara, jumlah menu, dan target pengunjung yang tertulis langsung di artikel.",
+  "candidates": [
+    {
+      "url": "https://radarpalembang.disway.id/hiburan-lifestyle/read/663568/awas-kalap-gang-senggol-viral-kembali-hadir-puluhan-kuliner-favorit-padati-lobi-barat-ptc-mall",
+      "title": "Awas Kalap! Gang Senggol Viral Kembali Hadir, Puluhan Kuliner Favorit Padati Lobi Barat PTC Mall (Radar Palembang)",
+      "verification_status": "source_read",
+      "published_at": "2026-11-28T06:41:00+07:00",
+      "observed_at": "2026-12-01T08:42:00+07:00",
+      "evidence": "Tayang Sabtu 28 November 2026 pukul 06.41 WIB (datePublished 2026-11-28T06:41:00+0700), penulis Henny Effendi, seluruh isi artikel dibaca Selasa 1 Desember 2026 pukul 08.42 WIB. Isi: Festival Kuliner Halal Jakarta Gang Senggol Viral kembali digelar di Lobi Barat Palembang Trade Center (PTC) Mall mulai 27 November sampai 6 Desember 2026, buka pukul 10.00-22.00 WIB. Vice General Manager PTC Mall Felice menyebut target pengunjung sekitar 5.000 orang, melebihi target sebelumnya, dan area kuliner berada di dalam ruangan ber-AC dengan area outdoor khusus untuk merokok. Tenant yang disebut lengkap: Rujak Bang Shultan (bumbu pakai kecombrang, lobi-lobi, dan markisa; buah nanas, mangga, timun, bengkuang, belimbing, jambu air; pembeli bisa minta level pedas ekstra dengan cabai rawit; Rp50 ribu per porsi), Asinan & Rujak Juhi, Mih Kocong Mang Dadeng Bandung & Batagor Djuanda, Floaties by Haru, Nasi Pedas Ibu Andika Bali & Nasi Campur Ayam Betutu Bali, Bakso Cuanki Cirayu Asli Bandung, Bakso Ikan Ahan khas Pontianak, J'Oystet Omellete, Goden Cheese, Crunchy Kalkoon, Jia Jia Dessert, Gerry Catering, Roti Dari Suami, Peckingducklovers, Gohyong Viral Cikini JKT, Masakan Singkawang MR Gouw, dan Egg Tart 60 cm by Gerry Creation. Artikel tidak menyebut harga tiket masuk, jumlah tenant pasti (hanya 'puluhan brand'), atau harga menu tenant selain rujak."
+    },
+    {
+      "url": "https://radarpalembang.disway.id/hiburan-lifestyle/read/663572/bukan-ayam-goreng-biasa-crunche-palembang-indah-mall-bakal-bikin-ketagihan",
+      "title": "Bukan Ayam Goreng Biasa, Crunche Palembang Indah Mall Bakal Bikin Ketagihan (Radar Palembang)",
+      "verification_status": "source_read",
+      "published_at": "2026-11-29T06:56:00+07:00",
+      "observed_at": "2026-12-01T08:46:00+07:00",
+      "evidence": "Tayang Minggu 29 November 2026 pukul 06.56 WIB (datePublished 2026-11-29T06:56:00+0700), penulis Henny Effendi, seluruh isi artikel dibaca Selasa 1 Desember 2026 pukul 08.46 WIB. Isi: Crunche, tenant camilan ayam di Market Square Lower Ground Palembang Indah Mall, membawa delapan varian menu yang sebagian besar masih jarang ditemukan di Palembang dengan tampilan tenant serba merah muda. Owner Adelia Maharani menyebut konsepnya camilan ayam kekinian untuk anak muda dan keluarga, memakai ayam dari peternakan sendiri dan sebagian bumbu didatangkan dari China untuk menu Spicy Chicken Paws. Menu yang disebut: Spicy Chicken Paws (ceker berbumbu), Nori Pocket Roll, Cheesy Chick Dimsum, Oat Chicken Popcorn, dan Cheesy Bleu Ball berisi smoked beef dan keju. Ada paket bundling Pinkies A berisi Spicy Chick Paws, Nori Pocket Roll, dan Cheesy Chick Dimsum dengan harga Rp119.000. Artikel tidak menyebut tanggal pembukaan resmi, harga menu satuan, atau jam operasional."
+    },
+    {
+      "url": "https://radarpalembang.disway.id/hiburan-lifestyle/read/663565/miss-chinese-indonesia-sumsel-pertama-borong-mahkota-di-ajang-nasional-dua-wakil-sabet-juara-pertama",
+      "title": "Miss Chinese Indonesia Sumsel Pertama Borong Mahkota di Ajang Nasional, Dua Wakil Sabet Juara Pertama (Radar Palembang)",
+      "verification_status": "source_read",
+      "published_at": "2026-11-27T17:57:00+07:00",
+      "observed_at": "2026-12-01T08:52:00+07:00",
+      "evidence": "Tayang Jumat 27 November 2026 pukul 17.57 WIB (datePublished 2026-11-27T17:57:00+0700), penulis Henny Effendi, seluruh isi artikel dibaca Selasa 1 Desember 2026 pukul 08.52 WIB. Isi: kontingen Sumatera Selatan di ajang Miss Chinese Indonesia tingkat nasional di Jakarta memborong mahkota, dua wakilnya juara pertama di kategori remaja dan dewasa. Dari delapan peserta yang dikirim Sumsel, enam di kategori remaja dan dua di kategori dewasa. Nama yang disebut antara lain Auliya Irfina (Miss Museum Indonesia Teen 2026), Syeren Ng (Miss Coffee Indonesia Teen 2026), Seravina Tan (Miss Culinary Indonesia Teen 2026 sekaligus Miss Chinese Indonesia Teen Photogenic 2026), Joelin Noviana Jopi (Miss Inspirator Indonesia Teen 2026), dan Livia Naomi (Miss Chinese Indonesia Best Personality 2026). Karantina di Jakarta berlangsung tiga hari untuk kategori remaja dan sepekan untuk kategori dewasa. Pemenang yang disapa Gaby menyebut rencana advokasi Gaby Legacy untuk pemberdayaan perempuan dan pelestarian budaya Tionghoa Indonesia. Artikel tidak menyebut tanggal final, nama lengkap pemenang kategori dewasa, atau detail busana yang dipakai peserta."
+    },
+    {
+      "url": "https://lagitren.id/tiktok",
+      "title": "TikTok Viral Indonesia Hari Ini 1 Desember 2026 (lagitren.id)",
+      "verification_status": "source_read",
+      "observed_at": "2026-12-01T08:21:00+07:00",
+      "evidence": "Halaman diakses Selasa 1 Desember 2026 pukul 08.21 WIB, tertulis 'Hari ini, 1 Desember 2026, diperbarui 1 Des, 04.00 WIB'. Sepuluh video viral: auralys (1,1 jt), teachersday (17,6 jt), harigurunasional2026 (3,8 jt), teacherday (17,6 jt), hariguru25november (10,5 jt), stopbullying (74,1 jt), terimakasihguru (2,5 jt), bullying (27,6 jt), hariguru (18,8 jt), hgn (17,6 jt). Lima belas hashtag tren: auralys, teachersday, harigurunasional2026, teacherday, hariguru25november, stopbullying, terimakasihguru, bullying, hariguru, hgn, hgn2026, hariguru2026, usuttuntas, boomclapchallenge, silva. Tidak ada tag kuliner, makanan, OOTD, atau daerah Palembang, dan halaman tidak memuat angka tren nasional untuk topik makanan atau fesyen."
+    }
+  ],
+  "topic_candidates": [
+    {
+      "code": "A",
+      "title": "Gang Senggol Viral Balik ke PTC Mall Sampai 6 Desember, Rujak Rp50 Ribu Jadi Rebutan",
+      "pillar": "Lifestyle & spot nongkrong (kuliner non-pempek)",
+      "hook": "Festival kuliner Gang Senggol Viral balik lagi di Lobi Barat PTC Mall dari 27 November sampai 6 Desember, buka jam 10 pagi sampai 10 malam, dan rujak Bang Shultan Rp50 ribu itu pedasnya bisa minta level rawit.",
+      "shots": [
+        "Shot 1 (9s): Dinda berdiri di depan papan acara di Lobi Barat PTC Mall, menyebut festival kuliner halal Gang Senggol Viral berlangsung 27 November sampai 6 Desember 2026 pukul 10.00-22.00 WIB, areanya di dalam ruangan ber-AC, dan pengelola menargetkan sekitar 5.000 pengunjung.",
+        "Shot 2 (9s): Dinda berjalan menyusuri deretan tenant sambil menyebut Rujak Bang Shultan yang bumbunya pakai kecombrang, lobi-lobi, dan markisa dengan harga Rp50 ribu per porsi, lalu menyebut tenant lain seperti Bakso Ikan Ahan Pontianak, Gohyong Viral Cikini, dan Egg Tart 60 cm."
+      ],
+      "sound": "Ambience mal dan keramaian pengunjung, tanpa musik",
+      "outfit": "Pastel Taupe Knit Cardigan with Fitted Inner & Wide Leg Pants (outfit_dinda_pagi_20261201)",
+      "caption": "Gang Senggol Viral balik lagi di Lobi Barat PTC Mall sampai 6 Desember, buka jam 10 pagi sampai 10 malam. Rujak Bang Shultan Rp50 ribu itu pedasnya bisa minta level rawit, kamu tim pedas atau tim manis?",
+      "hashtags": "#palembang #kulinarpalembang #gangsenggol #ptcmall #kulinerhalal",
+      "sources": [
+        "https://radarpalembang.disway.id/hiburan-lifestyle/read/663568/awas-kalap-gang-senggol-viral-kembali-hadir-puluhan-kuliner-favorit-padati-lobi-barat-ptc-mall",
+        "https://lagitren.id/tiktok"
+      ],
+      "factors": {
+        "pain_point_intensity": 6.5,
+        "actionable_solution": 9.0,
+        "local_relevance": 9.4,
+        "momentum": 8.6,
+        "evidence_strength": 9.0,
+        "format_fit": 9.0,
+        "risk_safety": 9.2
+      },
+      "why": "Pemenang hari ini karena satu-satunya kandidat yang bisa langsung dipakai penonton pagi ini: acaranya masih berjalan sampai 6 Desember 2026, buka 10.00-22.00 WIB, jadi siapa pun yang bingung mau ke mana sore ini sudah punya jawaban lengkap dengan lokasi, jam, dan nama tenant. Isinya konkret dan bisa dicek tanpa membaca berita: Rujak Bang Shultan Rp50 ribu per porsi dengan bumbu kecombrang, lobi-lobi, dan markisa plus level pedas yang bisa diminta, ditambah deretan tenant dari Bakso Ikan Ahan Pontianak sampai Egg Tart 60 cm. Skor akhir 9,09, runner-up 7,59. Skor dasar tanpa boost 8,29 (pain 6,5 x 0,25 = 1,63; solusi 9,0 x 0,25 = 2,25; lokal 9,4 x 0,20 = 1,88; momentum 8,6 x 0,15 = 1,29; novelty 8,33 x 0,15 = 1,25), lalu ditambah boost 0,8 karena teks kandidat memuat frasa 'tim pedas atau tim manis' yang masuk daftar tensi tinggi. Tidak ada boost pain-plus-solution karena korpusnya tidak memuat kata kunci 'mahal', 'pilih', atau sejenisnya, jadi skor ini bukan hasil penggelembungan kata kunci. Pain point sedang dan bukan finansial: masalahnya bosan akhir pekan dan takut kalap belanja di festival, bukan kerugian uang. Novelty 8,33 karena satu-satunya topik serumpun di bank memori adalah bazar kuliner Charming Events Palembang 2027 di Kampung Kapitan yang belum pernah diproduksi, jadi tidak diklaim sebagai near duplicate. Risikonya rendah karena ini acara publik yang sedang berjalan dan artikel hanya menyebut harga satu tenant, jadi caption memakai angka Rp50 ribu untuk rujak saja dan tidak mengarang harga tenant lain, tiket masuk, atau jumlah tenant pasti."
+    },
+    {
+      "code": "B",
+      "title": "Crunche di Palembang Indah Mall Bawa Delapan Menu Ayam, Bundling Rp119 Ribu Isi Tiga Camilan",
+      "pillar": "Kuliner non-pempek & keseharian",
+      "hook": "Crunche di Market Square Lower Ground Palembang Indah Mall bawa delapan menu ayam yang sebagian belum ada di Palembang, dari ceker pedas Spicy Chicken Paws sampai Cheesy Bleu Ball isi smoked beef.",
+      "shots": [
+        "Shot 1 (9s): Dinda berdiri di depan tenant merah muda Crunche di Lower Ground Palembang Indah Mall, menyebut delapan varian menu ayam kekinian dengan tampilan tenant yang mencolok dan pemilik bernama Adelia Maharani.",
+        "Shot 2 (9s): Dinda menunjuk paket bundling Pinkies A berisi Spicy Chick Paws, Nori Pocket Roll, dan Cheesy Chick Dimsum seharga Rp119.000 sambil menyebut menu lain seperti Oat Chicken Popcorn dan Cheesy Bleu Ball."
+      ],
+      "sound": "Ambience food court mal, tanpa musik",
+      "outfit": "Pastel Taupe Knit Cardigan with Fitted Inner & Wide Leg Pants (outfit_dinda_pagi_20261201)",
+      "caption": "Crunche di Lower Ground Palembang Indah Mall bawa delapan menu ayam yang sebagian belum ada di Palembang. Paket Pinkies A isi tiga camilan Rp119 ribu, lebih enak dicoba rame-rame atau sendirian?",
+      "hashtags": "#palembang #kulinarpalembang #jajanpalembang #palembangindahmall",
+      "sources": [
+        "https://radarpalembang.disway.id/hiburan-lifestyle/read/663572/bukan-ayam-goreng-biasa-crunche-palembang-indah-mall-bakal-bikin-ketagihan",
+        "https://lagitren.id/tiktok"
+      ],
+      "factors": {
+        "pain_point_intensity": 5.0,
+        "actionable_solution": 8.5,
+        "local_relevance": 8.8,
+        "momentum": 7.6,
+        "evidence_strength": 8.4,
+        "format_fit": 8.5,
+        "risk_safety": 8.8
+      },
+      "why": "Kandidat paling baru (tayang 29 November 2026 pukul 06.56 WIB) dan satu-satunya yang menyebut harga pasti satu paket, yaitu bundling Pinkies A Rp119.000 untuk tiga camilan, plus delapan varian menu yang sebagian jarang ada di Palembang. Skor akhir 7,59 tanpa boost kata kunci apa pun (pain 5,0 x 0,25 = 1,25; solusi 8,5 x 0,25 = 2,13; lokal 8,8 x 0,20 = 1,76; momentum 7,6 x 0,15 = 1,14; novelty 8,78 x 0,15 = 1,32), kalah 1,50 dari A. Kelemahannya dua: cakupannya cuma satu tenant di satu mal sehingga terasa seperti konten promosi, dan artikel tidak menyebut harga menu satuan maupun jam buka. Pain point rendah karena tidak ada yang sedang dirugikan; nilainya ada di rasa penasaran menu baru. Kalau A gagal diproduksi, ini cadangan pertama karena lokasinya mudah dijangkau dan harganya sudah terverifikasi."
+    },
+    {
+      "code": "C",
+      "title": "Dua Wakil Sumsel Bawa Pulang Mahkota Miss Chinese Indonesia 2026 di Jakarta",
+      "pillar": "Budaya & busana (penjaga variasi harian)",
+      "hook": "Dari delapan peserta yang dikirim Sumatera Selatan, dua wakil pulang jadi juara pertama Miss Chinese Indonesia 2026 di kategori remaja dan dewasa.",
+      "shots": [
+        "Shot 1 (7s): Dinda duduk di bangku mal sambil menyebut kontingen Sumsel mengirim delapan peserta, enam kategori remaja dan dua kategori dewasa, dan dua di antaranya juara pertama tingkat nasional di Jakarta.",
+        "Shot 2 (7s): Dinda menyebut masa karantina tiga hari untuk kategori remaja dan sepekan untuk kategori dewasa, lalu menyebut pemenang yang disapa Gaby berencana menjalankan advokasi Gaby Legacy untuk pemberdayaan perempuan dan pelestarian budaya Tionghoa Indonesia."
+      ],
+      "sound": "Ambience mal, tanpa musik",
+      "outfit": "Pastel Taupe Knit Cardigan with Fitted Inner & Wide Leg Pants (outfit_dinda_pagi_20261201)",
+      "caption": "Dua wakil Sumsel pulang bawa mahkota Miss Chinese Indonesia 2026 di kategori remaja dan dewasa. Kamu paling suka busana panggung yang mewah atau yang simpel modern?",
+      "hashtags": "#palembang #sumselberprestasi #misschineseindonesia #budayationghoa",
+      "sources": [
+        "https://radarpalembang.disway.id/hiburan-lifestyle/read/663565/miss-chinese-indonesia-sumsel-pertama-borong-mahkota-di-ajang-nasional-dua-wakil-sabet-juara-pertama",
+        "https://lagitren.id/tiktok"
+      ],
+      "factors": {
+        "pain_point_intensity": 3.0,
+        "actionable_solution": 5.0,
+        "local_relevance": 7.8,
+        "momentum": 5.0,
+        "evidence_strength": 8.0,
+        "format_fit": 8.0,
+        "risk_safety": 9.0
+      },
+      "why": "Kandidat budaya dan busana wajib harian, disertakan supaya variasi pilar tetap terjaga setelah dua hari berturut-turut pemenang datang dari harga pangan. Buktinya artikel Radar Palembang bertanggal 27 November 2026 pukul 17.57 WIB yang dibaca utuh: delapan peserta Sumsel, dua juara pertama nasional, karantina tiga hari dan sepekan, plus nama-nama pemenang kategori remaja. Skor akhir 5,64 tanpa boost (pain 3,0 x 0,25 = 0,75; solusi 5,0 x 0,25 = 1,25; lokal 7,8 x 0,20 = 1,56; momentum 5,0 x 0,15 = 0,75; novelty 8,86 x 0,15 = 1,33) karena tidak ada keresahan dan tidak ada yang bisa langsung dilakukan penonton, dan artikelnya tidak memuat detail busana peserta sehingga caption hanya bertanya soal gaya busana panggung secara umum tanpa mengarang jenis kebaya atau gaun. Ditempatkan sebagai penjaga variasi, bukan pemenang."
+    }
+  ]
+}
