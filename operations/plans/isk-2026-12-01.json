@@ -1,0 +1,116 @@
+{
+  "id": "isk-2026-12-01",
+  "plan_date": "2026-12-01",
+  "status": "draft_awaiting_owner_acc",
+  "character_id": "isk",
+  "kind": "video",
+  "duration_seconds": 10,
+  "final_duration_seconds": 14.07,
+  "role_tags": [
+    "membongkar trik toko nakal dan material banci (kawat galvanis abal-abal, timbangan paku kurang)",
+    "uji ketahanan ekstrem material (stress test paku cap keris vs paku kiloan, tes lentur kawat)"
+  ],
+  "role_reason": "Rotasi 4 pilar wajib: 30 November Kawat Licin Diamond, 29 November Kereta Sorong Five Star, 28 November Paku Cap Keris, 27 November Kawat Duri Diamond. Pilar yang paling lama tidak tampil adalah Kawat Duri Diamond (27 November, empat hari), jadi hari ini pilar itu dipakai lagi dengan format edukasi membongkar trik toko nakal yang berbeda dari 27 November: bukan tarik kencang antar dua patok, melainkan uji tekuk tajam berulang di satu titik lalu diperiksa seng tidak mengelupas. Tidak ada tema timbangan 25 kg dan tidak ada nomor WhatsApp di naskah maupun caption.",
+  "title": "Kawat Murah Cepat Karat Dicek dengan Tekuk Tajam",
+  "hook": "Kawat ditekuk tajam berulang di satu titik lalu diangkat ke samping roll resmi, lapisan seng tetap utuh dan tidak mengelupas",
+  "story": "Di meja kerja bengkel bangunan sederhana, satu roll Kawat Duri Diamond resmi sudah berdiri di sisi kiri meja sejak detik nol dengan label oval dan cap DIAMOND menghadap kamera, ditemani potongan pendek kawat yang sama di tangan pekerja. Pekerja menjepit kawat itu dengan tang sekitar selebar tangan dari ujungnya, menekuk ujung bebasnya tajam ke atas dan ke bawah tiga kali tepat di titik jepitan yang sama, lalu mengangkat kawat bengkok itu ke samping roll dan mengusap bagian tekukan dengan ibu jari bersarung tangan. Permukaan seng tetap matte keperakan rata tanpa serpihan yang menempel di sarung tangan. Penutup: ia menurunkan kawat ke meja dan mengangguk tenang ke arah kamera, lalu mengarahkan penonton bertanya ukuran lewat DM tanpa nomor WhatsApp.",
+  "caption": "Kawat murah biasanya cepat berkarat karena lapisan sengnya tipis. Coba tekuk di satu titik, kalau sengnya mengelupas berarti tipis. Mau tanya ukuran untuk pagar kebun? Balas di DM ya.\n#kawatduridiamond #pagarkebun #kawaturi #materialbangunan",
+  "hashtags": [
+    "#kawatduridiamond",
+    "#pagarkebun",
+    "#kawaturi",
+    "#materialbangunan"
+  ],
+  "image_prompt": "Pakai referensi produk resmi characters/isk/assets/brand/kawat_duri_diamond_reference.jpg: roll silinder kawat galvanis berkilau dengan lilitan rapi dan label oval bertuliskan BARBED IRON WIRE dengan cap merah logo roda gigi dan simbol DIAMOND. Tidak membuat master wajah baru; pekerja digambarkan generik tanpa mengklaim identitas karakter lain.",
+  "concept_options": [
+    {
+      "id": "A",
+      "format": "Uji tekuk di meja kerja, kamera ponsel setinggi meja tiga per empat, satu take",
+      "opening": "Sejak 0.0s roll kawat duri resmi berdiri di sisi kiri meja dengan label DIAMOND menghadap kamera dan potongan kawat sudah dijepit tang",
+      "camera": "Ponsel setinggi meja, sudut tiga per empat sedikit dari atas, goyangan tangan sangat halus, tanpa cut",
+      "core_action": "Menekuk ujung kawat tajam ke atas dan ke bawah tiga kali di titik jepitan yang sama, lalu mengangkat kawat dan mengusap tekukannya",
+      "closing": "Menurunkan kawat ke meja, satu anggukan tenang ke kamera",
+      "risk": "Bila tang menutupi titik tekukan, bukti seng tidak mengelupas tidak terlihat; wajib dijaga sudut kamera"
+    },
+    {
+      "id": "B",
+      "format": "Makro statis sangat dekat ke titik tekukan di atas meja, tanpa wajah",
+      "opening": "Sejak 0.0s hanya tang dan titik tekukan kawat yang terlihat",
+      "camera": "Statis sangat dekat dari atas, fokus ke permukaan kawat",
+      "core_action": "Kawat ditekuk tiga kali lalu diputar ke arah cahaya",
+      "closing": "Kawat diletakkan di samping roll",
+      "risk": "Wajah dan konteks pekerja hilang, label produk tidak terbaca, hook produk pada 3 detik pertama lemah"
+    },
+    {
+      "id": "C",
+      "format": "Edukasi di depan rak toko membandingkan dua gulung kawat, wide statis",
+      "opening": "Dua gulungan kawat berdampingan sejak 0.0s, satu mengkilap satu kusam",
+      "camera": "Wide statis setinggi pinggang di lorong toko bangunan",
+      "core_action": "Menunjuk kawat kusam lalu kawat mengkilap sambil menjelaskan ciri seng tipis",
+      "closing": "Menunjuk roll Kawat Duri Diamond lalu bicara ke kamera",
+      "risk": "Menampilkan produk pesaing dan menyiratkan uji banding yang tidak benar-benar dilakukan"
+    }
+  ],
+  "concept_selection": {
+    "chosen": "A",
+    "reason": "Uji tekuk berulang di satu titik memperlihatkan klaim seng tidak mengelupas secara kasat mata dalam satu take, roll resmi dengan cap DIAMOND terbaca sejak detik nol sebagai hook produk, dan geraknya berbeda dari tarik kencang antar patok 27 November, uji lentur kawat licin 30 November, dorong kereta 29 November, serta pukul paku 28 November.",
+    "history_checked": "Riwayat operasional ISK lima slot terakhir: 30 Nov Kawat Licin Diamond uji ikat besi (paket ditahan QA audio, tidak terbit); 29 Nov Kereta Sorong Five Star penuh batu di jalan bergelombang (published, https://www.tiktok.com/@intansuarkartika/video/7713469151104240897); 28 Nov Paku Cap Keris dipukul miring (published, .../video/7713097768721550644); 27 Nov Kawat Duri Diamond ditarik kencang (published, .../video/7712737378300906758); 26 Nov Kawat Licin Diamond uji lipat (published, .../video/7712355404969217281). Tidak ada data views per video di sumber lokal."
+  },
+  "creative": {
+    "character": "Pekerja bengkel bangunan Indonesia pria 40 tahun, kemeja kerja abu-biru pudar berlengan digulung, celana kerja gelap, tanpa topi, sarung tangan kain abu-abu, kulit sawo matang, ekspresi tenang dan ramah",
+    "background": "Bengkel bangunan sederhana: meja kayu penuh goresan, rak material blur di belakang, cahaya siang terang mendung dari kiri",
+    "action": "Menjepit potongan kawat duri dengan tang selebar tangan dari ujungnya, menekuk ujung bebasnya tajam ke atas dan ke bawah tiga kali di titik jepitan yang sama, mengangkat kawat ke samping roll resmi, mengusap bagian tekukan dengan ibu jari bersarung tangan, lalu menurunkan kawat ke meja",
+    "selection_reason": "Satu aksi tekuk yang bisa diperiksa frame awal sampai akhir, produk resmi terlihat sejak detik nol, properti hanya roll kawat, satu potong kawat dan tang sehingga kontinuitas mudah dijaga.",
+    "dialogue": "Kawat murah sengnya tipis, cepat berkarat. Kawat Duri Diamond PT Intan Suar Kartika tidak mengelupas.",
+    "dialogue_start_seconds": 0.5,
+    "dialogue_read_seconds": 8.4,
+    "action_end_seconds": 9.7
+  },
+  "flow": {
+    "account_id": "flow_2",
+    "model": "Omni 1.2 Flash",
+    "resolution": "720p",
+    "aspect_ratio": "9:16",
+    "outputs": 1,
+    "duration_options_seconds": [4, 6, 8, 10, 12],
+    "duration_chosen_seconds": 10,
+    "estimated_credits_displayed": 30,
+    "references_attached": 1,
+    "verified_from": "Pil komposer Google Flow flow_2 pada 1 Desember 2026 11.00 WIB: 'Video · 720p · 10 dtk crop_9_16 x1'. Menu akun menampilkan 50 kredit Google Flow dengan keterangan kredit diperbarui setiap hari pukul 10.35."
+  },
+  "shots": [
+    {
+      "seconds": 10,
+      "dialogue": "Kawat murah sengnya tipis, cepat berkarat. Kawat Duri Diamond PT Intan Suar Kartika tidak mengelupas.",
+      "dialogue_start_seconds": 0.6,
+      "action_end_seconds": 9.7,
+      "prompt": "Photorealistic live-action video, vertical 9:16, 10 seconds, one continuous take, shot on a smartphone vlog camera resting steadily at workbench height with only very subtle natural handheld sway, three-quarter angle slightly above a scarred wooden workshop table, natural clean daylight neutral white balance, true-to-life colors, realistic matte human skin with visible fine pores, no plastic shine, no waxy skin, no glass skin, no yellow or orange tint, no artificial golden glow, zero CGI, authentic non-AI documentary look, clean frame without camera HUD, no REC icon, no viewfinder brackets, no camera display overlay, no on-screen text or captions of any kind. Location: a simple Indonesian building-materials workshop, one scarred hardwood table in the foreground, blurred shelves of cement sacks and tools far behind, bright overcast late-morning light from the left. From the very first frame one upright roll of galvanised barbed wire built exactly like the single attached official reference photo stands on the left side of the table, its tight shiny silver coil and the oval label with the red gear mark and the DIAMOND mark clearly facing the camera, and a 40-year-old Indonesian workshop man in a faded grey-blue work shirt with rolled sleeves, dark work trousers, no cap and grey cotton work gloves stands behind the table with one short cut piece of the same silver barbed wire in his right hand and steel pliers in his left hand. His face, gloved hands and torso stay in frame for the whole take. PROP CONTINUITY RULE: from 0.0s to 10.0s exactly one barbed wire roll standing on the left of the table, one short cut piece of wire, one pair of steel pliers, one wooden tabletop and this one man are the only props; no second roll, no extra wire, no hammer, nail, carton, bucket, machine, second person or animal may appear, slide in, fall or disappear at any instant, the roll must not unroll or vanish, the silver color and shine of the wire must not change, and the pliers must never be swapped or leave his left hand. BEATS: from 0.4s to 1.0s he closes the pliers on the cut wire about one hand-width from its end. From 1.0s to 4.2s he bends the free end sharply up and down three times at exactly that same clamped point while turning his head to the camera and says in calm clear Indonesian: \"Kawat murah sengnya tipis, cepat berkarat.\" From 4.2s to 5.2s he lifts the bent wire and turns it slowly toward the window light. From 5.2s to 8.6s he holds the bent wire upright beside the wire roll so both are inside the frame, rubs the bend with his gloved thumb while the galvanised surface stays uniformly matte silver with no flakes and nothing sticks to the glove, and says calmly in clear Indonesian: \"Kawat Duri Diamond PT Intan Suar Kartika tidak mengelupas.\" From 8.6s to 9.7s he lowers the wire onto the table and gives one slow calm nod toward the camera. Calm slow natural speech with clear articulation and natural breathing pauses, no shouting, quiet workshop ambience only, no music. Keep his face, clothing, gloves, the roll position, the table and the background consistent in every frame."
+    }
+  ],
+  "references": [
+    "characters/isk/assets/brand/kawat_duri_diamond_reference.jpg"
+  ],
+  "flow_ingredients": [
+    "characters/isk/assets/brand/kawat_duri_diamond_reference.jpg"
+  ],
+  "trend_sources": [
+    {
+      "url": "https://www.galvanized-wire.com/wire/astm-standard-for-zinc-coated-steel-wire.html",
+      "title": "ASTM A 641 Standard for Zinc Coated Steel Wire",
+      "observed_at": "2026-12-01T11:02:00+07:00",
+      "evidence": "Dibaca 1 Desember 2026 pukul 11.02 WIB, bagian 10 Adherence of Coating: kawat berlapis seng harus bisa dililit rapat pada mandrel tanpa retak atau mengelupas sampai ada seng yang bisa lepas saat digosok jari, dan butir seng permukaan yang lepas karena poles mekanis bukan alasan penolakan. Dipakai sebagai dasar bahwa uji tekuk tajam lalu digosok sarung tangan adalah cara wajar memeriksa lapisan seng masih menempel, bukan klaim angka."
+    },
+    {
+      "url": "https://halarag.id/produk/kawat-duri",
+      "title": "Kawat Berduri Halarag SNI 07-0107-1987 | Pabrik Kawat Duri",
+      "observed_at": "2026-12-01T11:03:00+07:00",
+      "evidence": "Dibaca 1 Desember 2026 pukul 11.03 WIB: kawat berduri mengikuti SNI 07-0107-1987 dengan dua pilihan lapisan, standar galvanis dan heavy galvanis, keduanya dari kawat baja karbon rendah berlapis seng, dengan kawat inti 2,0-2,1 mm dan jarak duri 100 mm. Dipakai sebagai konteks bahwa lapisan seng punya kelas tebal tipis, sehingga kawat dengan lapisan tipis memang lebih cepat kehilangan perlindungan di luar ruangan."
+    }
+  ],
+  "historical_fact_sources": [],
+  "owner_note_applications": {},
+  "new_biography_facts": [],
+  "promotional": false,
+  "source_note": "Video tidak menyebut harga, angka penjualan, uji laboratorium, atau merek pesaing. Sumber hanya dipakai untuk konteks fungsi lapisan seng dan kelas ketebalannya. Klaim ketahanan dibatasi pada apa yang benar-benar terlihat di klip. Tidak ada nomor WhatsApp di caption maupun naskah; ajakan diarahkan halus ke DM. Durasi klip 10 detik 720p native, outro resmi 4.07 detik dirakit lokal sehingga durasi final 14.07 detik.",
+  "status_note": "Slot 10 detik 720p native, outro resmi 4.07 detik dirakit lokal sehingga durasi final 14.07 detik."
+}
