@@ -1,0 +1,75 @@
+{
+  "id": "pak_vincent-2026-12-01",
+  "character_id": "pak_vincent",
+  "kind": "video",
+  "duration_seconds": 12,
+  "final_duration_seconds": 12,
+  "title": "Bonggol Putih di Pangkal Batang, Jangan Tunggu Pokok Tumbang",
+  "hook": "Ada bonggol jamur putih nempel di pangkal batang, itu tanda pangkalnya sudah busuk dan pokok bisa tumbang lalu menular ke pokok sebelah",
+  "story": "Pak Vincent sudah jongkok di pangkal satu pokok sawit sejak frame pertama sambil memegang sekop kecil di tangan kanan. Ia mengeruk permukaan bonggol jamur putih di kulit pangkal batang dan bilang pokoknya sudah kalah, lalu mendorong serpihan putihnya menjauh dari pangkal batang sambil menyuruh bongkar dan bakar supaya tidak menular, kemudian menatap kamera dan bertanya apakah kebun kawan pernah kena hal serupa. Kamera medium handheld setinggi dada, bukan wide rendah seperti 28 November dan bukan medium berdiri seperti 30 November. Kereta sorong merah FIVE STAR diparkir di kiri depan frame dengan sisi luar bak menghadap tiga perempat ke lensa supaya tulisan FIVE STAR terbaca sejak frame pertama.",
+  "role_tags": [
+    "ancaman kebun petani swadaya (bibit palsu, jamur ganoderma, kumbang tanduk, babi hutan, tikus)"
+  ],
+  "role_reason": "Sudut dipilih karena jamur ganoderma belum pernah jadi topik dalam tujuh hari terakhir: 25 November potongan timbangan, 26 November buah nginep di bak, 27 November bibit palsu, 28 November pupuk tabur, 30 November berat tangkai panjang. Tujuh rencana terakhir juga sudah memakai penutup tim egrek lawan dodos dan celoteh pupuk, jadi hari ini penutupnya pertanyaan pengalaman dan topiknya ancaman kebun yang belum disentuh. Posisi jongkok di pangkal batang dipilih supaya bonggol putih terlihat jelas di frame, sekaligus membedakan pembuka dari dua slot sebelumnya yang dibuka dengan berdiri.",
+  "caption": "Bonggol putih di pangkal batang itu tanda busuk pangkal batang bukan jamur biasa. Dibiarkan bisa tumbang dan menular ke pokok sebelah wak.\n#kebunsawit #ganoderma #petanisawit #sawitriau #pekebunsawit #busukpangkalbatang",
+  "hashtags": ["#kebunsawit", "#ganoderma", "#petanisawit", "#sawitriau", "#pekebunsawit", "#busukpangkalbatang"],
+  "image_prompt": "Identitas memakai entitas Personal Flow Character 'Pak Vincent' untuk wajah dan postur. Pakaian kerja: kaos katun lengan panjang biru tua polos tanpa logo atau grafis, celana kerja gelap, sandal karet, kepala terbuka tanpa topi dengan rambut hitam pendek rapi. Aksi: jongkok di samping pangkal satu pokok sawit dewasa sambil memegang sekop kecil di tangan kanan dan mengeruk bonggol jamur putih berbentuk kipas di kulit pangkal batang. Properti: satu kereta sorong baja merah bertulisan FIVE STAR pada sisi luar bak mengacu characters/isk/assets/brand/kereta_sorong_five_star_angle.jpg, kosong, parkir di kiri depan frame dengan sisi luar bak menghadap tiga perempat ke kamera. Latar tanah laterit merah, pelepah sawit, cahaya siang netral lembut, Pekanbaru Riau.",
+  "shots": [
+    {
+      "seconds": 12,
+      "prompt": "Create an original 12-second vertical 9:16 handheld smartphone vlog camera documentary video at an oil-palm smallholding near Pekanbaru, Riau. Use the attached personal Flow Character reference of Pak Vincent for his face and body: one lean wiry Indonesian plantation worker of about 35 with weathered sun-tanned skin, a thin mustache, warm friendly eyes, short neat black hair and a BARE HEAD, wearing absolutely no hat, no cap and no headwear of any kind. Dress him in a plain navy-blue long-sleeve cotton work shirt with no logo, no graphic and no lettering, dark work trousers and rubber work sandals. Output exactly ONE man in ONE continuous shot, never a collage, split screen or reference-sheet layout. ACTION AND FRAMING: handheld medium shot from about 2 metres away at his chest height, camera slightly to his right, gentle natural handheld sway, no zoom and no pan. He is already crouching on his heels beside the base of one mature oil-palm trunk at frame right, torso upright and his face clearly visible in the upper half of the frame with his eyes in the upper third. In his right hand he holds one small steel hand trowel and keeps it in that same hand for the whole clip; his left hand rests still on his knee. At the trunk base a single white-grey fan-shaped fungal conk about the size of a palm grows on the bark just above the soil line. From 0.3 s to 3.8 s, while he scrapes the face of that white conk once with the trowel, he says in conversational Riau Indonesian: \"Bonggol putih di pangkal, pokok sudah kalah.\" From 4.2 s to 7.6 s, while he pushes the scraped white fragments away from the trunk base with the same trowel, he says: \"Bongkar dan bakar, jangan biar menular.\" From 9.0 s to 11.2 s he looks straight into the lens and asks: \"Kebun kawan pernah kena begini, wak?\" Hold his warm expression until the clip ends. PROP CONTINUITY: one single red steel wheelbarrow matching the attached official FIVE STAR wheelbarrow reference photo stands parked empty on the packed red laterite soil at frame left in the foreground, with its OUTWARD tray wall facing the lens at a three-quarter angle, fully unobstructed and completely inside the frame with clear margin from every frame edge; the physical red paint lettering reading exactly FIVE STAR on that outward red wall stays fully legible from the first frame to the last frame, with its black tyre and support legs planted at the same spot at the same believable scale. The wheelbarrow does not move and nobody touches it. LIGHT AND LOOK: shot on smartphone vlog camera, natural clean daylight neutral white balance, true-to-life colors, realistic matte human skin with visible fine pores, no plastic shine, no waxy skin, no glass skin, no yellow or orange tint, no artificial golden glow, zero CGI, authentic non-AI documentary look, clean frame without camera HUD, no REC icon, no viewfinder brackets, no camera display overlay. Zero invented letters, numbers, logos, signage, subtitles, titles or watermarks anywhere in the frame, including his shirt, trousers and hair. Keep his face, clothing and the wheelbarrow consistent throughout the whole clip.",
+      "dialogue": "Bonggol putih di pangkal, pokok sudah kalah. Bongkar dan bakar, jangan biar menular. Kebun kawan pernah kena begini, wak?",
+      "dialogue_start_seconds": 0.3,
+      "dialogue_read_seconds": 11.2,
+      "action_end_seconds": 11.6
+    }
+  ],
+  "references": [
+    "FOTO_KARAKTER/PakVincent/pakvincent_three_expression_sheet.jpg",
+    "FOTO_KARAKTER/PakVincent/pakvincent_fullbody_turnaround.jpg",
+    "characters/isk/assets/brand/kereta_sorong_five_star_angle.jpg"
+  ],
+  "flow_ingredients": [
+    "Flow Character: Pak Vincent",
+    "characters/isk/assets/brand/kereta_sorong_five_star_angle.jpg"
+  ],
+  "flow": {
+    "account_id": "flow_5",
+    "model": "Omni 1.2 Flash",
+    "resolution": "720p",
+    "aspect_ratio": "9:16",
+    "outputs": 1,
+    "duration_seconds": 12,
+    "duration_options_seconds": [3, 10, 15],
+    "estimated_credits_displayed": null,
+    "duration_credit_verified": false,
+    "references_attached": 2,
+    "identity_chip_policy": "Memakai entitas Personal Flow Character Pak Vincent sebagai chip identitas, ditambah satu foto produk kereta sorong FIVE STAR.",
+    "verified_from": "Pembacaan live panel Flow flow_5 (port 9334) 1 Desember 2026 16.31 WIB: settings 'Video · 720p · 12 dtk crop_9_16 x1', saldo akun 297 kredit dari sync_flow_status.js."
+  },
+  "trend_sources": [
+    {
+      "url": "https://balaimedan.ditjenbun.pertanian.go.id/mekanisme-ganoderma-boninense-pat-menurunkan-produktivitas-tanaman-kelapa-sawit/",
+      "title": "BBPPTP Medan: mekanisme Ganoderma boninense menurunkan produktivitas kelapa sawit",
+      "observed_at": "2026-12-01T16:12:00+07:00",
+      "evidence": "Dibaca 1 Desember 2026, terbit 30 Oktober 2023. Stadium 3 ditandai basidiokarp atau tubuh buah di pangkal batang, 75 persen pembuluh tidak berfungsi dan kehilangan produksi 80 persen; stadium 4 tubuh buah mengelilingi pangkal, seluruh daun kering, tanaman tumbang dan mati dalam 6 sampai 12 bulan dengan meninggalkan inokulum yang siap menginfeksi pohon sehat sekitar radius 200 meter."
+    },
+    {
+      "url": "https://ditjenbun.pertanian.go.id/template/uploads/2026/04/LAKIN-DITLIN-2025-HASIL-REVIEW-GAB-1.pdf",
+      "title": "Laporan Kinerja Direktorat Pelindungan Perkebunan 2025 - koefisien kehilangan hasil OPT",
+      "observed_at": "2026-12-01T16:14:00+07:00",
+      "evidence": "Dibaca 1 Desember 2026. Koefisien kehilangan hasil busuk pangkal batang sawit (Ganoderma sp.) 0,35 sehingga serangan yang dibiarkan berpotensi menurunkan produksi sampai 35 persen."
+    },
+    {
+      "url": "https://journal.ipb.ac.id/jfiti/article/download/8516/6671",
+      "title": "Pengendalian busuk pangkal batang kelapa sawit secara kultur teknis (J. Fitopatologi Indonesia)",
+      "observed_at": "2026-12-01T16:16:00+07:00",
+      "evidence": "Dibaca 1 Desember 2026. Sanitasi sisa akar dan batang terinfeksi meminimalkan kontak akar sehat dengan sisa akar terinfeksi yang jadi jalur utama penyebaran Ganoderma; pembongkaran dan pembumbunan memperpanjang umur pokok terinfeksi sampai tiga tahun, parit isolasi menahan penularan ke pokok tetangga sampai dua tahun."
+    }
+  ],
+  "historical_fact_sources": [],
+  "new_biography_facts": [],
+  "promotional": false,
+  "source_note": "Tanda tubuh buah di pangkal batang, kehilangan produksi stadium 3 dan tumbangnya pokok 6 sampai 12 bulan serta penyebaran inokulum radius 200 meter mengacu BBPPTP Medan Ditjenbun. Angka potensi kehilangan 35 persen mengacu Laporan Kinerja Ditlin Perkebunan 2025. Anjuran bongkar dan bakar sisa terinfeksi serta parit isolasi mengacu Jurnal Fitopatologi Indonesia (Pusat Penelitian Kelapa Sawit). Kereta sorong FIVE STAR hanya properti kerja latar dan tidak disebut di dialog maupun caption.",
+  "production_note": "Satu klip 12 detik 720p native 9:16. Dialog tiga frasa 18 kata: frasa pertama beat 0.3-3.8 detik, frasa kedua 4.2-7.6 detik, frasa ketiga 9.0-11.2 detik. Kepala wajib terbuka tanpa topi sesuai signature_wardrobe profil agar tidak muncul huruf acak seperti render 30 November. Sisi luar bak kereta diarahkan tiga perempat ke kamera dan wajib terbaca sejak frame pertama sampai akhir. Satu properti di tangan kanan dari awal sampai akhir, kereta diam. Frame mentah wajib bebas teks AI, lalu dirakit python3 -m app.media --character pak_vincent menjadi characters/pak_vincent/content/pak_vincent-2026-12-01/vin_011226_v1.mp4."
+}
