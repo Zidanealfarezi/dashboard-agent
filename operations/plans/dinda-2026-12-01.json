@@ -1,0 +1,75 @@
+{
+  "character_id": "dinda",
+  "kind": "video",
+  "duration_seconds": 10,
+  "final_duration_seconds": 10,
+  "slot_id": "dinda-2026-12-01",
+  "title": "Gang Senggol Balik di PTC Mall Sampai 6 Desember, Rujak Rp50 Ribu Jadi Rebutan",
+  "hook": "Festival Gang Senggol balik lagi di Lobi Barat PTC Mall Palembang sampai 6 Desember, dan rujak Bang Shultan Rp50 ribu yang paling ramai diperebutkan.",
+  "story": "Dinda berdiri di area festival kuliner dalam ruangan ber-AC di PTC Mall Palembang, memegang piring kertas berisi potongan buah rujak. Ia menyebut festival Gang Senggol kembali digelar di PTC Mall sampai 6 Desember, lalu menunjuk satu tenant yang paling ramai yaitu Rujak Bang Shultan dengan harga Rp50 ribu per porsi dan bumbu kecombrang, lobi-lobi, serta markisa. Penutupnya ia menantang penonton menyebut level pedas yang berani mereka coba.",
+  "caption": "Gang Senggol balik lagi di Lobi Barat PTC Mall sampai 6 Desember, buka jam 10 pagi sampai 10 malam. Rujak Bang Shultan Rp50 ribu dengan bumbu kecombrang dan markisa, mau coba level pedas berapa?",
+  "hashtags": ["#kulinerpalembang", "#ptcmall", "#gangsenggol", "#jajanviral", "#palembanghits"],
+  "role_tags": ["lifestyle & spot nongkrong anak muda Palembang (senja tepi Musi BKB, lari pagi di Kambang Iwak, kafe aesthetic lokal, thrifting di Pasar BJ/Monpera)"],
+  "role_reason": "Topik diambil apa adanya dari baris trend_selections hari ini (id sel_dinda_2026-12-01_morning, slot morning, trend_id opt_dinda_A_1796087235, decided_by pm_autonomous, skor 9,09). Eksekutor tidak memilih topik baru, tidak mengganti ke topik kuliner lain, dan tidak mengirim opsi A/B/C ke Telegram. Pilar yang dipakai adalah larik kedua profil apa adanya karena festival kuliner ber-AC di Lobi Barat PTC Mall adalah spot nongkrong akhir pekan anak muda Palembang yang sedang ramai sampai 6 Desember 2026. Isi video hanya memakai fakta dari artikel Radar Palembang: tanggal 27 November sampai 6 Desember 2026, jam 10.00 sampai 22.00 WIB, nama tenant Rujak Bang Shultan, harga Rp50 ribu per porsi, dan bahan bumbu kecombrang, lobi-lobi, serta markisa. Tidak ada angka tambahan seperti tiket masuk atau jumlah tenant pasti.",
+  "image_prompt": "Identitas memakai entitas Personal Flow Character 'Dinda Kemala' untuk wajah dan postur. Busana OOTD hari ini dari character_wardrobe id outfit_dinda_5144187e (status active, terakhir dipakai 28 November 2026 sehingga paling lama tidak dipakai dan belum dipakai hari ini): cardigan rajut kancing motif garis taupe-khaki dan broken white, dalaman inner krem pas badan, celana palazzo krem high-waisted berlipit longgar, pashmina jersey taupe tersemat rapi, kalung liontin bulat emas kecil. Latar area festival kuliner dalam ruangan ber-AC dengan kanopi tenda putih polos, loyang stainless dan tumpukan gelas kertas tanpa tulisan di belakang yang lembut blur, pengunjung jauh di latar belakang yang tidak pernah mendekat. Ia memegang piring kertas putih polos berisi potongan buah rujak. Cahaya ruangan netral terang tanpa warna kuning atau jingga berlebih, tekstur kulit manusia matte dengan pori halus terlihat, tanpa kilau plastik atau kulit lilin.",
+  "shots": [
+    {
+      "seconds": 10,
+      "prompt": "Create an original ten-second vertical 9:16 handheld smartphone documentary vlog inside an indoor air-conditioned halal food festival hall at a shopping mall in Palembang, South Sumatra, in the late morning. Use the attached personal Flow Character named Dinda Kemala for the face and body: one young Indonesian woman of about 24 wearing a taupe striped knit button cardigan over a fitted cream inner top, wide cream high-waisted pleated palazzo trousers, a soft taupe jersey pashmina hijab draped neatly, and a small gold round pendant necklace, natural light makeup, no earrings and no other jewellery. Realistic matte human skin with visible fine pores and natural micro-texture, no plastic shine, no waxy or glass skin, no beauty-filter smoothing, true-to-life warm brown skin tone with no orange or yellow colour cast, zero CGI, authentic non-AI documentary look. Output exactly ONE woman in ONE continuous shot, never a collage, split screen or reference-sheet layout. SETTING: a bright indoor festival food area with plain white tent canopies, stainless steel serving trays and a stack of plain unbranded paper cups softly out of focus behind her, a few blurred visitors far in the background who never come close and never speak to her, and she holds a plain white paper plate of chopped fresh fruit salad in one hand. No lettering, no printed words, no signage, no banners, no menu boards with text, no logos on the stalls, cups, plate or clothing. CAMERA: handheld medium close-up from about 1.4 metres away at her chest height, very slight natural handheld sway, framing her from the waist up with her eyes in the upper third of the frame, no zoom and no pan. BEATS: from the first frame she stands already speaking toward the lens with a light relaxed Palembang conversational delivery; at about 0.4 to 3.0 seconds she says in Indonesian \"Gang Senggol balik lagi di PTC Mall sampai 6 Desember\"; at about 3.4 to 6.6 seconds she lifts the paper plate slightly toward the lens and says \"Rujak Bang Shultan Rp50 ribu, bumbunya kecombrang dan markisa\"; at about 7.0 to 9.3 seconds she smiles and tilts her head while asking \"Berani coba pedas berapa?\". Natural conversational Indonesian with a light Palembang accent, calm cheerful tone, one continuous take, no cuts. Absolutely no on-screen text, no subtitles, no captions, no viewfinder overlay, no camera HUD, no timestamp, no watermark.",
+      "dialogue": "Gang Senggol balik lagi di PTC Mall sampai 6 Desember. Rujak Bang Shultan Rp50 ribu, bumbunya kecombrang dan markisa. Berani coba pedas berapa?",
+      "dialogue_start_seconds": 0.4,
+      "dialogue_read_seconds": 9.3,
+      "action_end_seconds": 9.7
+    }
+  ],
+  "wardrobe": {
+    "outfit_id": "outfit_dinda_5144187e",
+    "name": "Striped Taupe Knit Cardigan & Cream Palazzo",
+    "closeup_photo_path": "characters/dinda/wardrobe/outfit_dinda_5144187e/master_closeup.png",
+    "fullbody_photo_path": "characters/dinda/wardrobe/outfit_dinda_5144187e/master_fullbody.png",
+    "selection_reason": "Auto-Stylist memilih dari character_wardrobe busana berstatus active yang paling lama tidak dipakai dan belum dipakai hari ini: terakhir dipakai 28 November 2026, times_used 4, master close-up dan full-body lengkap. Busana cream linen choco (outfit_dinda_pagi_20261111) dipakai 29 November dan mocha linen (outfit_dinda_pagi_20261110) dipakai 30 November sehingga keduanya dilewati. Baris wardrobe hari ini (outfit_dinda_pagi_20261201 dan outfit_dinda_malam_20261201) masih status incomplete tanpa path foto dan tidak punya folder di disk, jadi belum bisa dijadikan referensi. Chip fullbody busana ini sudah terpasang di library Flow flow_1 sebagai dinda_ootd_20261121_striped_taupe_fullbody.jpg. Palet taupe dan krem netral cocok untuk adegan festival kuliner siang di dalam ruangan."
+  },
+  "references": [
+    "FOTO_KARAKTER/Dinda/_Kemala_Three-Expression_Reference_Sheet-1.png_ccfbeaff.jpg",
+    "FOTO_KARAKTER/Dinda/dinda.jpg",
+    "characters/dinda/wardrobe/outfit_dinda_5144187e/master_fullbody.png"
+  ],
+  "flow_ingredients": [
+    "FOTO_KARAKTER/Dinda/_Kemala_Three-Expression_Reference_Sheet-1.png_ccfbeaff.jpg",
+    "FOTO_KARAKTER/Dinda/dinda.jpg",
+    "characters/dinda/wardrobe/outfit_dinda_5144187e/master_fullbody.png"
+  ],
+  "flow": {
+    "account_id": "flow_1",
+    "model": "Omni 1.2 Flash",
+    "resolution": "720p",
+    "aspect_ratio": "9:16",
+    "outputs": 1,
+    "duration_seconds": 10,
+    "duration_options_seconds": [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15],
+    "estimated_credits_displayed": 30,
+    "duration_credit_verified": true,
+    "references_attached": 3,
+    "identity_chip_policy": "Memakai tiga chip referensi karakter pribadi: three-expression sheet, dinda.jpg, dan fullbody OOTD striped taupe hari ini.",
+    "verified_from": "Pembacaan live panel Flow flow_1 (port 9333) 1 Desember 2026 09:05 WIB: 'Omni 1.2 Flash · 720p · 9:16 · x1', slider Length 10 sec menampilkan 'Generating will use 30 credits', pill komposer 'Video · 720p · 10s', saldo akun terbaca 809 kredit."
+  },
+  "trend_sources": [
+    {
+      "url": "https://radarpalembang.disway.id/hiburan-lifestyle/read/663568/awas-kalap-gang-senggol-viral-kembali-hadir-puluhan-kuliner-favorit-padati-lobi-barat-ptc-mall",
+      "title": "Awas Kalap! Gang Senggol Viral Kembali Hadir, Puluhan Kuliner Favorit Padati Lobi Barat PTC Mall (Radar Palembang)",
+      "observed_at": "2026-12-01T09:02:00+07:00",
+      "evidence": "Dibaca langsung dari radarpalembang.disway.id pada 1 Desember 2026 pukul 09.02 WIB. Isi artikel: Festival Kuliner Halal Jakarta Gang Senggol Viral kembali hadir di Lobi Barat Palembang Trade Center Mall mulai 27 November sampai 6 Desember 2026 pukul 10.00 sampai 22.00 WIB, area kuliner di dalam ruangan ber-AC, tenant Rujak Bang Shultan menjual satu porsi rujak Rp50 ribu dengan bumbu kecombrang, lobi-lobi, dan markisa serta pilihan tingkat kepedasan termasuk tambahan cabai rawit. Artikel juga menyebut target kunjungan sekitar 5.000 orang menurut Vice General Manager PTC Mall, angka itu tidak dipakai sebagai klaim di video karena hanya target internal."
+    },
+    {
+      "url": "https://lagitren.id/tiktok",
+      "title": "TikTok Viral Indonesia Hari Ini 1 Desember 2026 (lagitren.id)",
+      "observed_at": "2026-12-01T09:03:00+07:00",
+      "evidence": "Diakses 1 Desember 2026 pukul 09.03 WIB dengan label 'diperbarui 1 Des, 04.00 WIB'. Daftar tren nasional hari ini didominasi tagar Hari Guru, stopbullying, auralys, dan boomclapchallenge; tidak ada tagar kuliner atau Palembang. Topik festival Gang Senggol karena itu dipakai sebagai informasi praktis lokal dari seleksi PM, bukan karena sedang tren di TikTok."
+    }
+  ],
+  "historical_fact_sources": [],
+  "new_biography_facts": [],
+  "promotional": false,
+  "source_note": "Semua angka dan nama di dialog serta caption berasal dari artikel Radar Palembang di atas: nama festival dan lokasi Lobi Barat PTC Mall, rentang tanggal 27 November sampai 6 Desember 2026, jam 10.00 sampai 22.00 WIB, tenant Rujak Bang Shultan, harga Rp50 ribu satu porsi, dan bumbu kecombrang, lobi-lobi, markisa. Jam operasional hanya disebut di caption, bukan di dialog, karena klip dibatasi 10 detik.",
+  "production_note": "Satu klip 10 detik 720p native Omni 1.2 Flash, 9:16, output 1, tiga chip bahan: three-expression sheet, dinda.jpg, dan chip outfit dinda_ootd_20261121_striped_taupe_fullbody.jpg. Biaya 30 kredit sesuai panel Flow dan masih di bawah batas akun flow_1 (809 dari 850). Setelah unduh, rakit lewat python3 -m app.media --character dinda: upscale Varian 3 Hybrid Foto-Realistik ke 1080x1920 (upscayl-lite-4x, texture preserve 0.45, micro grain), hardsub editorial_tiktok dua tingkat bebas tanda koma, mixing lo-fi akustik 15 persen dengan vokal 100 persen. Nama final dnd_011226_v1.mp4. QA final wajib memeriksa kebersihan frame mentah, ketepatan angka Rp50 ribu dan tanggal 6 Desember, serta tidak adanya teks atau HUD kamera."
+}
