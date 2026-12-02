@@ -1,0 +1,113 @@
+{
+  "id": "bang_ray-2026-12-02",
+  "character_id": "bang_ray",
+  "kind": "video",
+  "duration_seconds": 10,
+  "role_tags": [
+    "kesalahan bangunan yang bikin rugi dijelaskan dengan bahasa awam (keramik meledak terangkat, rangka atap melintir, dinding dan plester retak, rembes dan bocor)",
+    "trik praktis tukang di lapangan (plesteran dan acian, takaran air cor, pasang bata, sambungan pipa pvc, alat sederhana yang bikin kerja cepat)",
+    "keseharian dan humor tukang Banda Aceh serta renovasi rumah hemat tanpa tipu-tipu"
+  ],
+  "role_reason": "Hari ini pilar pertama dipakai untuk kerugian cat tembok yang menggelembung lalu mengelotok karena dinding masih basah waktu dicat, jadi biaya cat dan upah habis dua kali. Pilar ketiga dipakai untuk cara memeriksa permukaan sebelum mengecat, dan pilar keempat dipakai untuk analogi lapangan lucu stiker kena sabun. Tidak mengulang topik tujuh slot terakhir: 1 Desember takaran air cor, 30 November penyimpanan semen di lantai lembap, 29 November stek kolom ke sloof, 28 November latei kusen, 27 November ikatan angin rangka atap, 26 November bata siram rendam, dan 25 November plesteran kepalaan. Pola pembuka tukang senior bilang dan penutup tim X atau tim Y tidak dipakai karena keduanya sudah terpakai dalam tujuh hari terakhir.",
+  "title": "Cat Ngelotok Tanda Tembok Masih Basah",
+  "hook": "Cat tembok yang menggelembung seperti bungkus permen lalu mengelotok itu tanda dindingnya masih basah waktu dicat. Bang Ray sudah memegang kape di depan gelembung cat sejak frame pertama, lalu mengupas satu lembar cat dan memperlihatkan plester gelap yang masih lembap di baliknya, dengan padanan lapangan stiker kena sabun.",
+  "story": "Di kamar rumah setengah jadi di Banda Aceh, dindingnya sudah dicat abu-abu muda tetapi ada satu bagian setinggi dada yang catnya menggelembung dan sudah mulai terkelupas. Sejak frame pertama tangan kanan Bang Ray sudah memegang kape kecil datar menempel di bawah gelembung itu. Kamera dipegang setinggi bahu, sedikit menyudut ke samping, jadi wajah, tangan dan permukaan dinding terbaca dalam satu frame. Ia bicara sambil menyelipkan mata kape ke bawah gelembung lalu mengupas satu lembar cat pendek ke bawah sampai plester di baliknya yang lebih gelap dan lembap terlihat. Lembaran cat itu tetap menempel di mata kape, tidak dilempar. Ia menahan kape di posisi yang sama lalu menatap lensa untuk kalimat terakhir. Tumpukan kardus tersegel bergaris merah kuning hijau bertulisan CAP KERIS diam di latar tengah-kiri sebagai properti lokasi dan tidak disebut di dialog maupun caption.",
+  "caption": "Cat tembok yang nggelembung kayak gitu tandanya dindingnya masih basah waktu dicat, bukan catnya yang jelek. Di rumah Rakan ada juga yang mulai ngelotok begitu?",
+  "hashtags": "#tipskonstruksi #catdinding #temboklembap #tukangbangunan #bandaaceh",
+  "image_prompt": "Pakai tiga aset yang disahkan: FOTO_KARAKTER/BangRay/bangray_three_expression_sheet.jpg untuk wajah, FOTO_KARAKTER/BangRay/bangray_fullbody_turnaround.jpg untuk postur dan pakaian kerja, serta characters/bang_ray/assets/brand/paku_cap_keris_stack_red_yellow_green.png untuk tumpukan kardus tersegel bergaris merah kuning hijau dengan tulisan CAP KERIS di latar tengah-kiri. Tidak membuat master wajah baru dan tidak menyebut merek di dialog maupun caption.",
+  "concept_options": [
+    {
+      "id": "A",
+      "format": "Berdiri dekat dinding yang catnya menggelembung, kamera setinggi bahu sedikit menyudut, satu take",
+      "opening": "Sejak 0.0s kape kecil sudah di tangan kanan menempel di bawah gelembung cat setinggi dada",
+      "camera": "Handheld smartphone setinggi bahu, sudut tiga per empat ke dinding, goyangan natural tanpa zoom",
+      "core_action": "Menyelipkan kape di bawah gelembung lalu mengupas satu lembar cat ke bawah sampai plester lembap terlihat",
+      "closing": "Menahan kape di posisi yang sama dan menatap lensa dengan nasihat singkat",
+      "risk": "Lembaran cat harus tetap menempel di kape dan tidak jatuh, jadi kontinuitas satu properti mudah diperiksa"
+    },
+    {
+      "id": "B",
+      "format": "Berdiri memegang kuas dan kaleng cat terbuka di dua tangan",
+      "opening": "Kuas di tangan kanan dan kaleng cat di tangan kiri sejak frame pertama",
+      "camera": "Handheld setinggi dada menyudut turun ke kaleng",
+      "core_action": "Mencelup kuas lalu menyapukan cat di atas gelembung",
+      "closing": "Menunjuk gelembung yang tetap menggelembung",
+      "risk": "Dua properti di dua tangan plus aksi mencelup dan menyapukan dalam 10 detik rawan tangan melebur dan properti berpindah tangan"
+    },
+    {
+      "id": "C",
+      "format": "Makro ke permukaan cat yang menggelembung dan serpihan yang terkelupas, tanpa wajah",
+      "opening": "Sejak 0.0s hanya tekstur gelembung cat dan serpihan",
+      "camera": "Statis sangat dekat ke dinding",
+      "core_action": "Jari menekan gelembung sampai penyok",
+      "closing": "Tangan keluar frame",
+      "risk": "Wajah dan postur hilang sehingga identitas Bang Ray tidak terbaca dan hook kehilangan tokoh yang berbicara"
+    }
+  ],
+  "concept_selection": {
+    "chosen": "A",
+    "reason": "Kamera setinggi bahu yang menyudut ke dinding membuat gelembung cat, kape dan plester lembap di baliknya terbaca dalam satu frame tanpa teks. Hanya satu properti di satu tangan dengan satu gerakan utama, jadi jauh lebih aman daripada slot 29 November yang ditahan QA. Sudut kamera setinggi bahu menyudut belum dipakai dua slot terakhir yang memakai kamera rendah dekat lantai dan kamera setinggi dada menyudut turun.",
+    "history_checked": "Riwayat operasional Bang Ray tujuh slot terakhir: 1 Des takaran air cor (tayang); 30 Nov penyimpanan semen di lantai lembap (gagal saat generate, tidak tayang); 29 Nov stek kolom praktis ke sloof (ditahan QA); 28 Nov latei kusen (ditahan QA); 27 Nov ikatan angin rangka atap (tayang); 26 Nov bata siram rendam (tayang); 25 Nov plesteran kepalaan (tayang). Tidak ada video cat dinding menggelembung pada tujuh slot itu. Data views per video tidak tersedia di sumber lokal."
+  },
+  "creative": {
+    "character": "Bang Ray, pria 26 tahun asal Banda Aceh, kemeja kerja navy lengan pendek dua saku dada di atas kaus dalam putih, celana chino khaki, jam lapangan hitam di pergelangan kiri, sepatu bot kerja kulit cokelat tua, kulit sawo matang matte berpori",
+    "background": "Kamar rumah setengah jadi di Banda Aceh dengan dinding dicat abu-abu muda, satu bagian setinggi dada catnya menggelembung dan terkelupas sehingga plester gelap lembap terlihat, lantai semen abu-abu belum dilapis keramik, tumpukan empat kardus tersegel bergaris merah kuning hijau bertulisan CAP KERIS di latar tengah-kiri, cahaya siang mendung dari jendela kanan tanpa kaca",
+    "action": "Berdiri dekat dinding sambil menyelipkan kape di bawah gelembung cat lalu mengupas satu lembar cat ke bawah sampai plester lembap terlihat, tetap memegang kape sambil bicara ke kamera",
+    "selection_reason": "Satu properti di satu tangan sejak frame pertama dan satu gerakan utama, jadi kontinuitas kape dan anatomi tangan bisa diperiksa di frame awal tengah dan akhir.",
+    "dialogue": "Cat nggelembung gitu kayak stiker kena sabun, temboknya masih basah. Keringin dulu sampai beneran kering, kalau nggak ngelotok lagi.",
+    "dialogue_start_seconds": 0.3,
+    "dialogue_read_seconds": 8.7,
+    "action_end_seconds": 9.7
+  },
+  "flow": {
+    "account_id": "flow_3",
+    "model": "Omni 1.2 Flash",
+    "resolution": "720p",
+    "aspect_ratio": "9:16",
+    "outputs": 1,
+    "duration_options_seconds": [3, 4, 6, 8, 10, 12, 15],
+    "duration_chosen_seconds": 10,
+    "estimated_credits_displayed": 30,
+    "references_attached": 3,
+    "verified_from": "Sinkronisasi live flow_3 port 9335 pada 2 Desember 2026 14.01 dan 14.02 WIB: menu akun Pemuda (pemuda112200@gmail.com) menampilkan 50 kredit Google Flow, pil komposer 'Video · 720p · 10 dtk crop_9_16 x1' tanpa perubahan ke 360p. Total kredit di panel komposer wajib dibaca ulang sebelum Generate."
+  },
+  "shots": [
+    {
+      "seconds": 10,
+      "dialogue": "Cat nggelembung gitu kayak stiker kena sabun, temboknya masih basah. Keringin dulu sampai beneran kering, kalau nggak ngelotok lagi.",
+      "dialogue_start_seconds": 0.3,
+      "action_end_seconds": 9.7,
+      "prompt": "Photorealistic live-action video, vertical 9:16, ten seconds, one continuous take, shot on a smartphone vlog camera held at shoulder height slightly off to the side of a painted interior wall, gentle natural handheld sway, camera angled a little toward the wall in a medium shot, natural clean daylight neutral white balance, true-to-life colors, realistic matte human skin with visible fine pores, no plastic shine, no waxy skin, no glass skin, no yellow or orange tint, no artificial golden glow, zero CGI, authentic non-AI documentary look, clean frame without camera HUD, no REC icon, no viewfinder brackets, no camera display overlay, no on-screen text or subtitles of any kind. Use the attached Bang Ray master references for identity: match the exact same face, same apparent age, same face shape, nose, eyebrows and hairline; do not change his identity; keep the same 173 cm stocky posture and work clothing from the fullbody turnaround sheet; output exactly one man in one continuous shot, never a collage or reference-sheet layout. He wears a navy short-sleeved work shirt with two buttoned chest pockets over a clean white undershirt, khaki chino work trousers, a black field watch on his left wrist and dark brown leather work boots. Location: an unfinished room in Banda Aceh, a pale grey-white painted wall with one palm-sized patch of blistered lifted paint at chest height, the plaster behind it darker and damp-looking, unpainted grey cement skirting at the wall base, bare grey concrete floor, and a stack of four sealed kraft cardboard cartons standing in the mid-left background fully inside the frame at least fifteen percent away from every edge; each carton has two horizontal colour bands on its left side (red, yellow and green across the stack) and its front face printed with the black lettering PAKU CAP KERIS together with a red keris emblem, the front facing the camera completely readable, motionless in frame from the first frame to the last. Only two props exist in this shot: the small flat putty knife in his right hand and the paint blisters on the wall; the knife stays in his right hand from 0.0s to the last frame without being switched, dropped or handed over, and no other tool or object appears out of nowhere or vanishes mid-shot. From the very first frame his right hand already holds the putty knife flat against the lower edge of the blistered paint. From 0.3s to 4.6s he speaks in Indonesian while he slides the blade under the blister and peels one short strip of paint downward, showing the darker damp plaster underneath: he says 'Cat nggelembung gitu kayak stiker kena sabun, temboknya masih basah.' From 4.6s to 5.2s the peeled strip stays bent on the blade and the darker plaster patch is clearly visible. From 5.2s to 9.0s he keeps the blade steady in the same right hand at the same spot and looks straight into the lens, saying 'Keringin dulu sampai beneran kering, kalau nggak ngelotok lagi.' From 9.0s to 10.0s he holds the pose with the knife still against the wall, a small confident nod, no new gesture. Face, hands and torso stay clearly in frame the whole take. Dialogue is in Indonesian with a light Banda Aceh accent, natural conversational pacing, no shouting, no music. Ambient sound only: faint outdoor traffic and distant birds."
+    }
+  ],
+  "references": [
+    "FOTO_KARAKTER/BangRay/bangray_three_expression_sheet.jpg",
+    "FOTO_KARAKTER/BangRay/bangray_fullbody_turnaround.jpg",
+    "characters/bang_ray/assets/brand/paku_cap_keris_stack_red_yellow_green.png"
+  ],
+  "flow_ingredients": [
+    "FOTO_KARAKTER/BangRay/bangray_three_expression_sheet.jpg",
+    "FOTO_KARAKTER/BangRay/bangray_fullbody_turnaround.jpg",
+    "characters/bang_ray/assets/brand/paku_cap_keris_stack_red_yellow_green.png"
+  ],
+  "trend_sources": [
+    {
+      "url": "https://kumparan.com/hendro-ari-gunawan/penyebab-cat-dinding-mengelupas-di-area-lembap-dan-cara-mengatasinya-26aOLMiga3z",
+      "title": "Penyebab Cat Dinding Mengelupas di Area Lembap dan Cara Mengatasinya - kumparan.com",
+      "observed_at": "2026-12-02T14:04:00+07:00",
+      "evidence": "Hasil pencarian 2 Desember 2026 pukul 14.04 WIB memuat bagian 'Persiapan Permukaan Dinding yang Tidak Tepat': dinding sering tampak kering di permukaan padahal masih menyimpan kelembapan, dan mengecat kondisi seperti itu memerangkap uap air di bawah lapisan cat sehingga muncul gelembung lalu cat mengelupas menjadi serpihan. Dipakai sebagai dasar hook dan kalimat gejala."
+    },
+    {
+      "url": "https://blog.tokocatwawawa.co.id/2020/10/cek-dulu-tingkat-kelembaban-dinding.html",
+      "title": "Cek Dulu Tingkat Kelembaban Dinding Sebelum Mengecat - Toko Cat Warna Abadi",
+      "observed_at": "2026-12-02T14:04:00+07:00",
+      "evidence": "Hasil pencarian 2 Desember 2026 pukul 14.04 WIB: acian yang kering terlihat lebih terang sedangkan acian lembap terlihat lebih gelap, dan pengecatan sebaiknya ditunda selama dinding masih lembap. Dipakai sebagai dasar visual plester gelap di balik cat yang terkelupas dan nasihat menunggu kering."
+    }
+  ],
+  "historical_fact_sources": [],
+  "owner_note_applications": {},
+  "new_biography_facts": [],
+  "promotional": false,
+  "source_note": "Video tidak menyebut harga, angka penjualan, uji laboratorium, merek pesaing, atau nomor WhatsApp. Tidak memakai rumus atau istilah buku teknik sipil; istilah lapangan yang dipakai hanya nggelembung dan ngelotok. Tulisan CAP KERIS hanya terlihat sebagai properti lokasi dan tidak disebut di dialog maupun caption.",
+  "status_note": "Satu klip utama 10 detik 720p native Omni 1.2 Flash, tanpa outro, total final maksimal 30 detik. Subtitle editorial_tiktok bebas koma dibakar lokal setelah upscale Varian 3."
+}
