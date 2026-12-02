@@ -1,0 +1,127 @@
+{
+  "brief_id": "tiktok-trend-dinda-2026-12-02",
+  "character_id": "dinda",
+  "slot": "morning",
+  "collected_at": "2026-12-02T08:20:00+07:00",
+  "collected_by": "hermes-cron-ootd-trend",
+  "note": "Riset pagi Rabu 2 Desember 2026. Tiga kandidat hari ini sengaja nol dari keluarga pempek/cuko/tekwan (batas maksimal satu per brief) dan nol dari info publik praktis seperti lalu lintas, layanan dokumen, atau harga kebutuhan pokok, sehingga tema pempek dan tema rilis instansi sama-sama istirahat setelah pekan lalu padat harga pangan. Pilar yang dipakai: kuliner non-pempek plus tempat nongkrong (A dan B) dan budaya/busana sebagai penjaga variasi (C). Catatan kuota: mengikuti klarifikasi pemilik 2 Desember 2026, tidak ada batas maksimum topik info publik per minggu; yang berlaku hanya batas maksimal satu kandidat pempek per brief, dan brief ini tidak memakai jatah itu sama sekali. Halaman lagitren.id/tiktok diperbarui 2 Desember 2026 pukul 07.00 WIB; sepuluh video viralnya masih sisa Hari Guru dan challenge (boomclap 28,8 jt, happyteachersday 17,6 jt, teachersday 17,6 jt, teacherday 17,6 jt, selamathariguru 15,9 jt, harigurunasional 7,1 jt, promomakangajian 7,2 jt, hariguru25november 4,8 jt, harigurunasional2026 3,9 jt, auralys 1,1 jt) dan daftar hashtag trennya tidak memuat tag kuliner, OOTD, atau daerah Palembang, jadi brief ini tidak mengklaim angka tren nasional makanan atau fesyen apa pun dan bersandar pada artikel lokal bertanggal yang benar-benar dibaca. Tidak ada ramalan cuaca BMKG, rilis seremonial instansi, atau statistik inflasi; semua angka di brief ini adalah harga paket, harga menu, tarif sewa, kapasitas ruang, jumlah menu, dan tanggal penetapan yang tertulis langsung di artikel. Kandidat dari indeks hari ini yang ditolak: UMK/upah (statistik), mutasi pejabat Polda Sumsel (seremonial), BSU Rp900 ribu (nasional, bukan Palembang), dan promo hotel Diskon 50 persen (iklan properti kamar tanpa angka menu).",
+  "candidates": [
+    {
+      "url": "https://radarpalembang.bacakoran.co/read/26969/kopilo-cafe-and-resto-tawarkan-paket-makan-berlima-cuma-rp139-ribu",
+      "title": "Kopilo Cafe and Resto Tawarkan Paket Makan Berlima Cuma Rp139 Ribu (Radar Palembang / Koran Radar)",
+      "verification_status": "source_read",
+      "published_at": "2026-11-26T18:11:00+07:00",
+      "observed_at": "2026-12-02T08:12:00+07:00",
+      "evidence": "Tayang Kamis 26 November 2026 pukul 18.11 WIB (datePublished 2026-11-26T18:11:00+0700 di JSON-LD halaman), editor Asif Ardiansyah, seluruh isi artikel dibaca Rabu 2 Desember 2026 pukul 08.12 WIB. Isi: Kopilo Cafe and Resto meluncurkan promo Paket Hemat Rp139 ribu untuk makan lima orang, berisi nasi untuk lima orang, Pindang Tulang, Pindang Patin, Ayam Bawang, dan Nila Bakar. Owner Fitri menyebut menu lain berupa masakan Nusantara, pilihan menu Western, sampai camilan. Fasilitas: karaoke di lantai 1 dan lantai 2, ruang karaoke lantai 2 bisa dipakai dengan minimal transaksi Rp300 ribu per jam atau datang rombongan minimal 10 orang, sedangkan lantai 1 gratis. Area lantai 2 berkapasitas sampai 60 orang dengan pilihan indoor dan outdoor. Sewa permainan mahjong Rp50 ribu per jam pukul 11.00-16.00 dan Rp60 ribu per jam pada jam ramai 16.00-22.00 WIB, plus bonus satu jam gratis setelah lima jam bermain. Artikel tidak menyebut alamat lengkap, tanggal berakhir promo, atau jam buka resto."
+    },
+    {
+      "url": "https://kompas.com/food/read/2026/11/20/084713175/5-kuliner-palembang-di-bawah-rp-100000-untuk-libur-akhir-tahun",
+      "title": "5 Kuliner Palembang di Bawah Rp 100.000 untuk Libur Akhir Tahun (Kompas.com Food)",
+      "verification_status": "source_read",
+      "published_at": "2026-11-20T08:47:13+07:00",
+      "observed_at": "2026-12-02T08:16:00+07:00",
+      "evidence": "Tayang Jumat 20 November 2026 pukul 08.47 WIB (datePublished 2026-11-20T01:47:13+0000), penulis Aska Bagus Aldika dan Ni Nyoman Wira Widyanti, seluruh isi artikel dibaca Rabu 2 Desember 2026 pukul 08.16 WIB. Isi lima tempat dan kisaran harga: (1) Mie Celor 26 Ilir H. M. Syafei Z., Jalan Merdeka Nomor 54 Talang Semut Ilir Barat I, menu mulai Rp5.500 sampai Rp81.400, juga menjual mi celor spesial, pempek, laksan, tekwan, model tahu, dan kue srikaya; (2) Martabak HAR Sudirman, Jalan Jenderal Sudirman Nomor 597A 18 Ilir Ilir Timur I, Rp17.000 sampai Rp85.000, ada martabak telur ayam, telur bebek, keju tandoori, nasi kebuli kambing, dan nasi minyak ayam tandoori; (3) Es Kacang Mamat Lapangan Hatta, Jalan Kebun Manggis Kepandean Baru Ilir Timur I, Rp18.000 per porsi, es kacang merah, es campur, es tape, es nangka, es alpukat; (4) Pempek Beringin, Jalan Lingkaran 1 Nomor 20 9 Ilir Ilir Timur II, Rp7.000 sampai Rp44.000, sepuluh jenis pempek dari lenjer sampai panggang; (5) Es Asuk Koboy, Jalan Slamet Riady Nomor 374 11 Ilir Ilir Timur II, Rp19.000 sampai Rp23.000, es cendol, cincau, kacang merah, kolang-kaling, tape, ketan hitam, campur, jongkong, nangka, alpukat. Artikel menulis sendiri peringatan bahwa harga bisa berubah sewaktu-waktu."
+    },
+    {
+      "url": "https://sumsel.tribunnews.com/sumsel/1037274/ditetapkan-jadi-warisan-budaya-takbenda-2026-begini-sejarah-dan-makna-tari-silampari-musi-rawas",
+      "title": "Ditetapkan Jadi Warisan Budaya Takbenda 2026, Begini Sejarah dan Makna Tari Silampari Musi Rawas (Tribun Sumsel)",
+      "verification_status": "source_read",
+      "published_at": "2026-12-01T21:45:38+07:00",
+      "observed_at": "2026-12-02T08:18:00+07:00",
+      "evidence": "Tayang Selasa 1 Desember 2026 pukul 21.45 WIB (pubDate RSS Tribun Sumsel Tue, 01 Dec 2026 21:45:38 +0700), seluruh isi artikel dibaca Rabu 2 Desember 2026 pukul 08.18 WIB. Isi: lima tari dan budaya khas Kabupaten Musi Rawas ditetapkan sebagai Warisan Budaya Takbenda oleh Kementerian Kebudayaan tahun 2026, salah satunya Tari Silampari. Kabid Kebudayaan Disbudpar Musi Rawas Erwina menyebut Tari Silampari berasal dari Bukit Sulap dan cerita rakyat Muara Kelingi, awalnya dipentaskan di halaman rumah adat Musi Rawas untuk menyambut tamu agung dengan penonton satu arah dari depan, kini bisa dipentaskan di pentas prosenium untuk acara kenegaraan dan pesta pernikahan. Busana penari disebut lengkap: sanggul malang, kembang urai, kembang goyang cabang 3, kembang cempako, mahkota, gandik, cuping, antingan, kalung susun tiga, teratai, pending, gelang puru, gelang gepeng, dan gelang burung. Artikel tidak menyebut tanggal penetapan resmi, nomor surat keputusan, atau nama empat tari lain."
+    },
+    {
+      "url": "https://lagitren.id/tiktok",
+      "title": "TikTok Viral Indonesia Hari Ini 2 Desember 2026 (lagitren.id)",
+      "verification_status": "source_read",
+      "observed_at": "2026-12-02T08:05:00+07:00",
+      "evidence": "Halaman diakses Rabu 2 Desember 2026 pukul 08.05 WIB dan tertulis 'Hari ini, 2 Desember 2026, diperbarui 2 Des, 07.00 WIB'. Sepuluh video viral: boomclap (28,8 jt), happyteachersday (17,6 jt), teachersday (17,6 jt), teacherday (17,6 jt), selamathariguru (15,9 jt), harigurunasional (7,1 jt), promomakangajian (7,2 jt), hariguru25november (4,8 jt), harigurunasional2026 (3,9 jt), auralys (1,1 jt). Daftar hashtag tren yang tampil di halaman hanya sisipan tag Hari Guru, auralys, dan promomakangajian; tidak ada tag kuliner, makanan, OOTD, atau daerah Palembang, dan halaman tidak memuat angka tren nasional untuk topik makanan atau fesyen."
+    }
+  ],
+  "topic_candidates": [
+    {
+      "code": "A",
+      "title": "Kopilo Cafe and Resto: Paket Makan Berlima Rp139 Ribu, Karaoke Lantai Satu Gratis",
+      "pillar": "Kuliner non-pempek & tempat nongkrong",
+      "hook": "Makan berlima di Kopilo Cafe and Resto cuma Rp139 ribu, isinya pindang tulang, pindang patin, ayam bawang, dan nila bakar, dan karaoke lantai satunya gratis.",
+      "shots": [
+        "Shot 1 (9s): Dinda duduk di meja cafe sambil menyebut promo Paket Hemat Kopilo Cafe and Resto Rp139 ribu untuk lima orang, dengan isi nasi lima porsi, pindang tulang, pindang patin, ayam bawang, dan nila bakar.",
+        "Shot 2 (9s): Dinda menyebut fasilitasnya: karaoke lantai satu gratis, ruang karaoke lantai dua bisa dipakai kalau transaksi minimal Rp300 ribu per jam atau datang minimal 10 orang, ruang lantai dua muat sampai 60 orang, dan sewa mahjong Rp50 ribu per jam sebelum jam 4 sore lalu Rp60 ribu per jam saat ramai."
+      ],
+      "sound": "Ambience cafe dan suara alat makan, tanpa musik",
+      "outfit": "Pastel Taupe Knit Cardigan with Fitted Inner & Wide Leg Pants (outfit_dinda_pagi_20261202)",
+      "caption": "Kopilo Cafe and Resto punya paket hemat makan berlima Rp139 ribu isi pindang tulang, pindang patin, ayam bawang, dan nila bakar, jadi sekitar Rp28 ribu per orang. Karaoke lantai satunya gratis, kalian mau kumpul di sini atau tempat lain?",
+      "hashtags": "#palembang #kulinarpalembang #tempatnongkrong #kopilocafe #kumpulkeluarga",
+      "sources": [
+        "https://radarpalembang.bacakoran.co/read/26969/kopilo-cafe-and-resto-tawarkan-paket-makan-berlima-cuma-rp139-ribu",
+        "https://lagitren.id/tiktok"
+      ],
+      "factors": {
+        "pain_point_intensity": 6.2,
+        "actionable_solution": 8.8,
+        "local_relevance": 9.2,
+        "momentum": 7.4,
+        "evidence_strength": 8.8,
+        "format_fit": 8.8,
+        "risk_safety": 7.6
+      },
+      "why": "Pemenang hari ini karena satu-satunya kandidat yang menjawab masalah nyata penonton pagi ini: mau kumpul lima orang atau arisan tanpa bon belanja membengkak. Angkanya lengkap dan bisa langsung dipakai, yaitu paket Rp139 ribu untuk lima orang atau sekitar Rp28 ribu per orang dengan isi pindang tulang, pindang patin, ayam bawang, dan nila bakar, ditambah karaoke lantai satu gratis, ruang lantai dua muat 60 orang, syarat minimal transaksi Rp300 ribu per jam untuk karaoke lantai dua, dan tarif mahjong Rp50 ribu per jam sebelum jam 16.00 lalu Rp60 ribu per jam sesudahnya. Sumbernya artikel Radar Palembang bertanggal 26 November 2026 yang dibaca utuh, bukan promo tanpa jejak. Kelemahannya jujur: artikel tidak menyebut alamat lengkap, jam buka, atau tanggal berakhir promo, jadi caption tidak mengarang ketiganya dan menyebut 'sekitar Rp28 ribu per orang' sebagai hitungan pembagian sederhana dari Rp139 ribu dibagi lima, bukan angka resmi resto. Novelty tinggi karena bank memori belum pernah memakai resto ini; satu-satunya yang serumpun adalah Haraku Ramen Palembang Square yang juga belum pernah diproduksi, jadi tidak ditandai near duplicate. Penilaian pain point sengaja moderat karena keresahannya soal rencana kumpul dan budget, bukan kerugian uang. Runner-up adalah kandidat B yang lebih tua dua belas hari dan isinya panduan lama, sedangkan C adalah penjaga variasi budaya. Skor akhir 7,97 sama dengan skor dasar tanpa tambahan boost (pain 6,2 x 0,25 = 1,55; solusi 8,8 x 0,25 = 2,20; lokal 9,2 x 0,20 = 1,84; momentum 7,4 x 0,15 = 1,11; novelty 8,44 x 0,15 = 1,27), jadi kemenangannya murni dari angka faktor yang dinilai, bukan dari penggelembungan kata kunci."
+    },
+    {
+      "code": "B",
+      "title": "Lima Kuliner Palembang di Bawah Rp100 Ribu: Mie Celor Rp5.500 Sampai Es Kacang Rp18 Ribu",
+      "pillar": "Kuliner non-pempek & keseharian",
+      "hook": "Lima tempat makan Palembang yang masih di bawah Rp100 ribu, dari mie celor mulai Rp5.500 di 26 Ilir sampai es kacang merah Rp18 ribu di Lapangan Hatta.",
+      "shots": [
+        "Shot 1 (8s): Dinda menyebut panduan lima tempat makan Palembang di bawah Rp100 ribu, mulai Mie Celor 26 Ilir H. M. Syafei Z. di Jalan Merdeka Nomor 54 yang menunya mulai Rp5.500 sampai Rp81.400.",
+        "Shot 2 (8s): Dinda menyebut dua pembanding harga: Es Kacang Mamat Lapangan Hatta Rp18.000 per porsi dan Es Asuk Koboy di Jalan Slamet Riady Rp19.000 sampai Rp23.000, lalu menyebut Martabak HAR Sudirman Rp17.000 sampai Rp85.000."
+      ],
+      "sound": "Ambience jalan, tanpa musik",
+      "outfit": "Pastel Taupe Knit Cardigan with Fitted Inner & Wide Leg Pants (outfit_dinda_pagi_20261202)",
+      "caption": "Lima tempat makan Palembang ini masih di bawah Rp100 ribu, dari mie celor mulai Rp5.500 di Jalan Merdeka sampai es kacang merah Rp18.000 di Lapangan Hatta. Kalau libur akhir tahun begini kalian pilih yang murah meriah atau yang porsinya besar?",
+      "hashtags": "#palembang #kulinarpalembang #kulinerhemat #miecelor #jajanmurah",
+      "sources": [
+        "https://kompas.com/food/read/2026/11/20/084713175/5-kuliner-palembang-di-bawah-rp-100000-untuk-libur-akhir-tahun",
+        "https://lagitren.id/tiktok"
+      ],
+      "factors": {
+        "pain_point_intensity": 6.4,
+        "actionable_solution": 8.2,
+        "local_relevance": 9.0,
+        "momentum": 6.4,
+        "evidence_strength": 9.2,
+        "format_fit": 8.4,
+        "risk_safety": 8.8
+      },
+      "why": "Kandidat paling rapi soal angka: lima tempat dengan alamat jalan dan kisaran harga yang ditulis Kompas.com, dari mie celor Rp5.500 sampai Rp81.400 di Jalan Merdeka Nomor 54, Martabak HAR Sudirman Rp17.000-Rp85.000, Es Kacang Mamat Rp18.000 per porsi, Pempek Beringin Rp7.000-Rp44.000, sampai Es Asuk Koboy Rp19.000-Rp23.000. Kekuatannya cakupan, kelemahannya umur: tayang 20 November 2026, sudah dua belas hari, isinya panduan evergreen dan bukan peristiwa yang punya momentum, jadi skor momentum lebih rendah dari A. Artikelnya sendiri menulis harga bisa berubah sewaktu-waktu, sehingga caption menyebut kisaran, bukan harga pasti hari ini. Kalau A gagal diproduksi, ini cadangan pertama karena semua lokasi mudah dicek dan tidak ada klaim yang butuh hitungan tambahan."
+    },
+    {
+      "code": "C",
+      "title": "Tari Silampari Musi Rawas Jadi Warisan Budaya Takbenda 2026, Sanggul Malang sampai Gelang Burung",
+      "pillar": "Budaya & busana (penjaga variasi harian)",
+      "hook": "Lima tari dan budaya Musi Rawas masuk Warisan Budaya Takbenda 2026, salah satunya Tari Silampari yang dulu dipentaskan di halaman rumah adat untuk menyambut tamu.",
+      "shots": [
+        "Shot 1 (7s): Dinda menyebut lima tari dan budaya khas Musi Rawas ditetapkan sebagai Warisan Budaya Takbenda 2026 oleh Kementerian Kebudayaan dan Tari Silampari salah satunya, dengan asal cerita dari Bukit Sulap dan Muara Kelingi.",
+        "Shot 2 (7s): Dinda menyebut penari Tari Silampari memakai sanggul malang, kembang urai, kembang goyang cabang tiga, mahkota, kalung susun tiga, sampai gelang burung, dan dulu tarian ini dipentaskan di halaman rumah adat untuk menyambut tamu agung."
+      ],
+      "sound": "Ambience ruangan, tanpa musik",
+      "outfit": "Pastel Taupe Knit Cardigan with Fitted Inner & Wide Leg Pants (outfit_dinda_pagi_20261202)",
+      "caption": "Lima tari dan budaya Musi Rawas resmi jadi Warisan Budaya Takbenda 2026, salah satunya Tari Silampari yang penarinya pakai sanggul malang dan kembang goyang. Kamu pernah lihat tarian ini dipentaskan langsung?",
+      "hashtags": "#palembang #sumsel #warisanbudaya #tarisilampari #budayamusrawas",
+      "sources": [
+        "https://sumsel.tribunnews.com/sumsel/1037274/ditetapkan-jadi-warisan-budaya-takbenda-2026-begini-sejarah-dan-makna-tari-silampari-musi-rawas",
+        "https://lagitren.id/tiktok"
+      ],
+      "factors": {
+        "pain_point_intensity": 3.0,
+        "actionable_solution": 4.2,
+        "local_relevance": 8.2,
+        "momentum": 7.4,
+        "evidence_strength": 8.6,
+        "format_fit": 7.8,
+        "risk_safety": 9.2
+      },
+      "why": "Kandidat budaya dan busana wajib harian, disertakan supaya variasi pilar tetap terjaga di hari ketika dua kandidat lain sama-sama soal makan. Buktinya artikel Tribun Sumsel bertanggal 1 Desember 2026 pukul 21.45 WIB yang dibaca utuh: lima tari Musi Rawas masuk Warisan Budaya Takbenda 2026, Tari Silampari berasal dari Bukit Sulap dan cerita Muara Kelingi, dulu dipentaskan di halaman rumah adat untuk tamu agung, dan busana penarinya disebut rinci dari sanggul malang sampai gelang burung. Skornya rendah karena tidak ada keresahan dan tidak ada yang bisa langsung dikerjakan penonton, ditambah artikel tidak menyebut tanggal penetapan resmi maupun nama empat tari lain sehingga caption tidak menyebut keduanya. Ditempatkan sebagai penjaga variasi, bukan pemenang."
+    }
+  ]
+}
