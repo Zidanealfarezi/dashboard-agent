@@ -2,19 +2,19 @@
   "environment": "local_mac_mini",
   "is_cloud": false,
   "host_metrics": {
-    "timestamp_wib": "2026-12-02 10:27:24 WIB",
+    "timestamp_wib": "2026-12-02 10:31:37 WIB",
     "platform": "Darwin arm64 (macOS-26.6.2-arm64-arm-64bit)",
     "chip": "Apple M4 / Darwin 26.6.2",
     "cpu_load_1m_5m_15m": [
-      3.88,
-      3.69,
-      3.42
+      7.93,
+      5.27,
+      4.12
     ],
     "ram_summary": "16.0 GB Unified Memory",
     "ram_total_gb": 16.0,
-    "disk_free_gb": 28.1,
+    "disk_free_gb": 27.9,
     "disk_total_gb": 228.3,
-    "disk_used_percent": 87.7
+    "disk_used_percent": 87.8
   },
   "services": [
     {
