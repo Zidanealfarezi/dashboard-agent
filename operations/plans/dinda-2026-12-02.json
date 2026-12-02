@@ -1,0 +1,75 @@
+{
+  "character_id": "dinda",
+  "kind": "video",
+  "duration_seconds": 10,
+  "final_duration_seconds": 10,
+  "slot_id": "dinda-2026-12-02",
+  "title": "Kopilo Cafe and Resto: Paket Makan Berlima Rp139 Ribu, Karaoke Lantai Satu Gratis",
+  "hook": "Kopilo Cafe and Resto punya paket Rp139 ribu buat makan berlima, lengkap dengan karaoke lantai satu yang gratis.",
+  "story": "Dinda duduk di meja kayu Kopilo Cafe and Resto Palembang dengan piring nasi dan lauk pindang di depannya. Ia menyebut paket hemat Rp139 ribu untuk makan lima orang, lalu menyebut isinya: nasi untuk lima orang, pindang tulang, pindang patin, ayam bawang, dan nila bakar. Penutupnya ia angkat tangan ke arah ruang karaoke dan menyebut karaoke lantai satu gratis.",
+  "caption": "Kopilo Cafe and Resto punya paket Rp139 ribu buat makan berlima, isinya pindang tulang sampai nila bakar. Karaoke lantai satu gratis, mau ngajak siapa nih?",
+  "hashtags": ["#kulinerpalembang", "#kopilocafe", "#nongkrongpalembang", "#infopalembang", "#makanberlima"],
+  "role_tags": ["lifestyle & spot nongkrong anak muda Palembang (senja tepi Musi BKB, lari pagi di Kambang Iwak, kafe aesthetic lokal, thrifting di Pasar BJ/Monpera)"],
+  "role_reason": "Topik diambil apa adanya dari baris trend_selections hari ini (id sel_dinda_2026-12-02_morning, slot morning, trend_id opt_dinda_A_1796173493, decided_by pm_autonomous, skor 7,97). Eksekutor tidak memilih topik baru, tidak mengganti ke topik kuliner lain, dan tidak mengirim opsi A/B/C ke Telegram. Pilar yang dipakai adalah larik kedua profil apa adanya karena Kopilo Cafe and Resto adalah kafe lokal Palembang yang juga menjadi tempat nongkrong, arisan, dan kumpul komunitas. Isi video hanya memakai fakta dari artikel Radar Palembang 26 November 2026: paket hemat Rp139 ribu untuk lima orang, nasi lima orang, pindang tulang, pindang patin, ayam bawang, nila bakar, dan karaoke lantai satu gratis. Tidak ada alamat, jam buka, atau tanggal berakhir promo karena artikel tidak menyebutkannya; angka sekitar Rp28 ribu per orang di rationale PM tidak diucapkan sebagai harga resmi resto.",
+  "image_prompt": "Identitas memakai entitas Personal Flow Character 'Dinda Kemala' untuk wajah dan postur. Busana OOTD hari ini dari character_wardrobe id outfit_dinda_pagi_20261111 (status active, terakhir dipakai 29 November 2026 sehingga paling lama tidak dipakai dan belum dipakai hari ini): kemeja linen krem terang longgar berbalut inner cokelat tua yang dimasukkan, celana palazzo cokelat tua high-waisted lebar berlipit, pashmina jersey cokelat tua tersemat rapi, kalung liontin bulat emas kecil. Latar ruang makan kafe dalam ruangan dengan meja kayu, piring nasi putih, mangkuk pindang kuning bening, dan gelas kaca air putih di depannya, kursi kosong dan tanaman hias di belakang yang lembut blur. Cahaya siang netral dari jendela samping tanpa warna kuning atau jingga berlebih, tekstur kulit manusia matte dengan pori halus terlihat, tanpa kilau plastik atau kulit lilin.",
+  "shots": [
+    {
+      "seconds": 10,
+      "prompt": "Create an original ten-second vertical 9:16 handheld smartphone documentary vlog inside a casual local cafe dining room in Palembang, South Sumatra, in the late morning. Use the attached personal Flow Character named Dinda Kemala for the face and body: one young Indonesian woman of about 24 wearing a light cream loose linen button-up shirt over a tucked-in dark chocolate brown inner top, dark chocolate brown high-waisted wide-leg pleated palazzo trousers, a chocolate brown jersey pashmina hijab draped neatly, and a small gold round pendant necklace, natural light makeup, no earrings and no other jewellery. Realistic matte human skin with visible fine pores and natural micro-texture, no plastic shine, no waxy or glass skin, no beauty-filter smoothing, true-to-life warm brown skin tone with no orange or yellow colour cast, zero CGI, authentic non-AI documentary look. Output exactly ONE woman in ONE continuous shot, never a collage, split screen or reference-sheet layout. SETTING: a simple wooden dining table in a local cafe, a plate of white rice with a bowl of pale yellow pindang fish soup and a grilled fish plate in front of her, a plain glass of water, blurred empty wooden chairs and a leafy indoor plant behind her, a few blurred guests far in the background who never come close and never speak to her. No lettering, no printed words, no signage, no banners, no menu boards with text, no logos on the crockery, glasses or clothing. CAMERA: handheld medium close-up from about 1.4 metres away at her chest height, very slight natural handheld sway, framing her from the waist up with her eyes in the upper third of the frame, no zoom and no pan. BEATS: from the first frame she sits already speaking toward the lens with a light relaxed Palembang conversational delivery; at about 0.4 to 3.2 seconds she says in Indonesian \\\"Kopilo punya paket Rp139 ribu buat makan berlima\\\"; at about 3.6 to 6.8 seconds she gestures at the plates and says \\\"Pindang tulang, pindang patin, ayam bawang, nila bakar\\\"; at about 7.2 to 9.4 seconds she points off to the side with a smile and says \\\"Karaoke lantai satu gratis\\\". Natural conversational Indonesian with a light Palembang accent, calm cheerful tone, one continuous take, no cuts. Absolutely no on-screen text, no subtitles, no captions, no viewfinder overlay, no camera HUD, no timestamp, no watermark.",
+      "dialogue": "Kopilo punya paket Rp139 ribu buat makan berlima. Pindang tulang, pindang patin, ayam bawang, nila bakar. Karaoke lantai satu gratis.",
+      "dialogue_start_seconds": 0.4,
+      "dialogue_read_seconds": 9.4,
+      "action_end_seconds": 9.8
+    }
+  ],
+  "wardrobe": {
+    "outfit_id": "outfit_dinda_pagi_20261111",
+    "name": "Cream Oversized Linen Shirt & Chocolate Brown Palazzo",
+    "closeup_photo_path": "characters/dinda/wardrobe/outfit_dinda_pagi_20261111/closeup_portrait_916.jpg",
+    "fullbody_photo_path": "characters/dinda/wardrobe/outfit_dinda_pagi_20261111/fullbody_ootd_916.jpg",
+    "selection_reason": "Auto-Stylist memilih dari character_wardrobe busana berstatus active yang paling lama tidak dipakai dan belum dipakai hari ini: terakhir dipakai 29 November 2026, times_used 4, master close-up dan full-body lengkap dengan vibe_tags kuliner/sarapan yang cocok untuk adegan makan siang di kafe. Busana mocha linen (outfit_dinda_pagi_20261110) dipakai 30 November dan striped taupe (outfit_dinda_5144187e) dipakai 1 Desember sehingga keduanya dilewati. Baris wardrobe hari ini (outfit_dinda_pagi_20261202 dan outfit_dinda_malam_20261202) masih status incomplete tanpa path foto dan tanpa folder di disk, jadi belum bisa dijadikan referensi. Chip fullbody busana ini sudah ada di library Flow flow_1 sebagai dinda_ootd_20261116_cream_linen_choco_fullbody.jpg. Palet krem dan cokelat netral cocok untuk interior kafe kayu pada cahaya siang."
+  },
+  "references": [
+    "FOTO_KARAKTER/Dinda/_Kemala_Three-Expression_Reference_Sheet-1.png_ccfbeaff.jpg",
+    "FOTO_KARAKTER/Dinda/dinda.jpg",
+    "characters/dinda/wardrobe/outfit_dinda_pagi_20261111/fullbody_ootd_916.jpg"
+  ],
+  "flow_ingredients": [
+    "FOTO_KARAKTER/Dinda/_Kemala_Three-Expression_Reference_Sheet-1.png_ccfbeaff.jpg",
+    "FOTO_KARAKTER/Dinda/dinda.jpg",
+    "characters/dinda/wardrobe/outfit_dinda_pagi_20261111/fullbody_ootd_916.jpg"
+  ],
+  "flow": {
+    "account_id": "flow_1",
+    "model": "Omni 1.2 Flash",
+    "resolution": "720p",
+    "aspect_ratio": "9:16",
+    "outputs": 1,
+    "duration_seconds": 10,
+    "duration_options_seconds": [4, 6, 8, 10, 12],
+    "estimated_credits_displayed": 30,
+    "duration_credit_verified": true,
+    "references_attached": 3,
+    "identity_chip_policy": "Memakai tiga chip referensi karakter pribadi: three-expression sheet, dinda.jpg, dan fullbody OOTD cream linen choco hari ini.",
+    "verified_from": "Pembacaan live panel Flow flow_1 2 Desember 2026 09.01 WIB lewat scripts/sync_flow_status.js: 'Video · 720p · 10s crop_9_16 x1' sebelum dan sesudah, pill 720p terkunci, saldo akun terbaca 809 kredit. Tarif 10 detik 30 kredit mengikuti panel akun yang sama pada 1 Desember 2026."
+  },
+  "trend_sources": [
+    {
+      "url": "https://radarpalembang.bacakoran.co/read/26969/kopilo-cafe-and-resto-tawarkan-paket-makan-berlima-cuma-rp139-ribu",
+      "title": "Kopilo Cafe and Resto Tawarkan Paket Makan Berlima Cuma Rp139 Ribu! (Radar Palembang)",
+      "observed_at": "2026-12-02T09:02:00+07:00",
+      "evidence": "Dibaca utuh dari radarpalembang.bacakoran.co pada 2 Desember 2026 pukul 09.02 WIB, artikel terbit Kamis 26 November 2026 18.11 WIB oleh Asif Ardiansyah. Isi: promo Paket Hemat Rp139 ribu untuk makan lima orang, terdiri dari nasi untuk 5 orang, Pindang Tulang, Pindang Patin, Ayam Bawang, dan Nila Bakar. Owner Fitri menyebut kafe ini juga menyediakan menu Western dan camilan. Fasilitas karaoke tersedia di lantai 1 dan lantai 2; lantai 1 gratis, lantai 2 butuh minimal transaksi Rp300 ribu per jam atau rombongan minimal 10 orang dengan kapasitas 60 orang indoor dan outdoor. Sewa mahjong Rp50 ribu per jam pukul 11.00-16.00 dan Rp60 ribu per jam pukul 16.00-22.00 WIB dengan bonus satu jam setelah lima jam bermain. Artikel tidak menyebut alamat lengkap, jam buka resto, atau tanggal berakhir promo; ketiganya tidak dikarang di video maupun caption."
+    },
+    {
+      "url": "https://lagitren.id/tiktok",
+      "title": "TikTok Viral Indonesia Hari Ini 2 Desember 2026 (lagitren.id)",
+      "observed_at": "2026-12-02T09:03:00+07:00",
+      "evidence": "Diakses 2 Desember 2026 pukul 09.03 WIB dengan label 'diperbarui 2 Des, 07.00 WIB'. Sepuluh tagar teratas didominasi Hari Guru dan challenge (#happyteachersday 17,6 juta, #selamathariguru 15,9 juta, #harigurunasional 7,1 juta, #boomclap 28,8 juta, #promomakangajian 7,2 juta). Tidak ada tagar kuliner Palembang di daftar. Topik Kopilo karena itu dipakai sebagai informasi praktis lokal dari seleksi PM, bukan karena sedang tren di TikTok nasional."
+    }
+  ],
+  "historical_fact_sources": [],
+  "new_biography_facts": [],
+  "promotional": false,
+  "source_note": "Semua angka dan nama di dialog serta caption berasal dari artikel Radar Palembang di atas: nama Kopilo Cafe and Resto, paket Rp139 ribu untuk lima orang, nasi lima orang, pindang tulang, pindang patin, ayam bawang, nila bakar, dan karaoke lantai satu gratis. Harga per orang sekitar Rp28 ribu hanya ada di rationale PM sebagai pembagian sederhana dan tidak dipakai sebagai klaim harga resmi.",
+  "production_note": "Satu klip 10 detik 720p native Omni 1.2 Flash, 9:16, output 1, tiga chip bahan: three-expression sheet, dinda.jpg, dan chip outfit dinda_ootd_20261116_cream_linen_choco_fullbody.jpg. Estimasi biaya 30 kredit. Setelah unduh, rakit lewat python3 -m app.media --character dinda: upscale Varian 3 Hybrid Foto-Realistik ke 1080x1920 (upscayl-lite-4x, texture preserve 0.45, micro grain), hardsub editorial_tiktok dua tingkat bebas tanda koma, mixing lo-fi akustik 15 persen dengan vokal 100 persen. Nama final dnd_021226_v1.mp4. QA final wajib memeriksa kebersihan frame mentah, ketepatan angka Rp139 ribu dan lima orang, serta tidak adanya teks atau HUD kamera."
+}
