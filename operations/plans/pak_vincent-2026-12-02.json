@@ -1,0 +1,75 @@
+{
+  "id": "pak_vincent-2026-12-02",
+  "character_id": "pak_vincent",
+  "kind": "video",
+  "duration_seconds": 12,
+  "final_duration_seconds": 12,
+  "title": "Babi Hutan Bongkar Piringan Sawit Muda",
+  "hook": "Babi hutan masuk kebun sawit muda wak, piringan dibongkar cari akar dan umbut sampai pokok mudanya mati",
+  "story": "Pak Vincent sudah berdiri di samping satu pokok sawit muda sejak frame pertama sambil memegang sehelai pelepah muda yang robek compang-camping di tangan kanan. Ia mengangkat pelepah itu ke arah lensa dan bilang babi hutan sudah masuk, lalu menunjuk permukaan tanah piringan yang dibongkar dan penuh bekas kuku ke arah kamera dengan pelepah yang sama sambil bilang akar mudanya habis, kemudian menatap kamera dan bertanya kawan jaga pakai apa. Kamera medium handheld setinggi pinggang, sedikit rendah dari dadanya, dari sisi kiri Pak Vincent, tanpa zoom dan tanpa pan. Kereta sorong merah FIVE STAR diparkir kosong di kiri depan frame dengan sisi luar bak menghadap tiga perempat ke lensa supaya tulisan FIVE STAR terbaca sejak frame pertama sampai akhir.",
+  "role_tags": [
+    "ancaman kebun petani swadaya (bibit palsu, jamur ganoderma, kumbang tanduk, babi hutan, tikus)"
+  ],
+  "role_reason": "Dipilih karena hama babi hutan belum pernah jadi topik dalam tujuh hari terakhir: 24 November brondolan tertinggal, 25 November potongan timbangan, 26 November buah nginep di bak, 27 November bibit palsu, 28 November pupuk tabur, 30 November berat tangkai panjang, 1 Desember ganoderma. Tiga konsep yang dibandingkan: (A) berdiri medium setinggi pinggang sambil memegang pelepah robek sebagai bukti, (B) kamera rendah tanah menyorot piringan yang dibongkar lalu ia jongkok, (C) kamera mengikuti dari belakang saat ia berjalan ke pokok. Dipilih A karena bukti serangan (pelepah robek dan piringan terbongkar) terbaca dalam satu frame tanpa perlu gerak kamera, dan pembukanya berbeda dari tiga slot sebelumnya yang jongkok di pangkal batang, medium berdiri, serta wide rendah. Penutup hari ini ajakan berbagi trik, bukan pertanyaan tim A atau tim B yang sudah dipakai 25, 26, dan 30 November.",
+  "caption": "Babi hutan paling rajin datang November sampai Desember wak. Piringan dibongkar cari akar sampai pokok muda mati. Kawan di kebun jaga pakai apa?\n#kebunsawit #babihutan #petanisawit #sawitriau #pekebunsawit #hamaSawit",
+  "hashtags": ["#kebunsawit", "#babihutan", "#petanisawit", "#sawitriau", "#pekebunsawit", "#hamaSawit"],
+  "image_prompt": "Identitas memakai entitas Personal Flow Character 'Pak Vincent' untuk wajah dan postur. Pakaian kerja: kaos katun lengan panjang biru tua polos tanpa logo atau grafis, celana kerja gelap, sandal karet, kepala terbuka tanpa topi dengan rambut hitam pendek rapi. Aksi: berdiri di samping satu pokok sawit muda setinggi bahu sambil memegang sehelai pelepah muda yang robek compang-camping di tangan kanan dan menunjuk permukaan piringan yang dibongkar penuh bekas kuku ke arah kamera. Properti: satu kereta sorong baja merah bertulisan FIVE STAR pada sisi luar bak mengacu characters/isk/assets/brand/kereta_sorong_five_star_angle.jpg, kosong, parkir di kiri depan frame dengan sisi luar bak menghadap tiga perempat ke kamera. Latar tanah laterit merah, pelepah sawit, cahaya siang netral lembut, Pekanbaru Riau.",
+  "shots": [
+    {
+      "seconds": 12,
+      "prompt": "Create an original 12-second vertical 9:16 handheld smartphone vlog camera documentary video at an oil-palm smallholding near Pekanbaru, Riau. Use the attached personal Flow Character reference of Pak Vincent for his face and body: one lean wiry Indonesian plantation worker of about 35 with weathered sun-tanned skin, a thin mustache, warm friendly eyes, short neat black hair and a BARE HEAD, wearing absolutely no hat, no cap and no headwear of any kind. Dress him in a plain navy-blue long-sleeve cotton work shirt with no logo, no graphic and no lettering, dark work trousers and rubber work sandals. Output exactly ONE man in ONE continuous shot, never a collage, split screen or reference-sheet layout. ACTION AND FRAMING: handheld medium shot from about 2 metres away at his waist height, slightly below his chest, camera to his left, gentle natural handheld sway, no zoom and no pan. He is already standing beside one young two-year-old oil-palm plant at frame right, the plant about shoulder height with upright green fronds, his face clearly visible in the upper half of the frame with his eyes in the upper third. In his right hand he holds one single young palm frond with its leaflets torn and chewed to ragged shreds, and he keeps that same frond in that same hand for the whole clip; his left arm hangs relaxed at his side and does not move. On the ground around the plant base the soil circle is dug open and churned with fresh cloven hoof prints and uprooted soil. From 0.3 s to 3.8 s, while he raises the torn frond and tilts it toward the lens, he says in conversational Riau Indonesian: \"Babi hutan masuk kebun, wak.\" From 4.2 s to 7.8 s, while he points the same frond down at the churned soil of the plant base, he says: \"Piringan dibongkar, akar muda habis.\" From 9.0 s to 11.2 s he looks straight into the lens and asks: \"Kawan jaga pakai apa?\" Hold his warm friendly expression until the clip ends. PROP CONTINUITY: one single red steel wheelbarrow matching the attached official FIVE STAR wheelbarrow reference photo stands parked empty on the packed red laterite soil at frame left in the foreground, with its OUTWARD tray wall facing the lens at a three-quarter angle, fully unobstructed and completely inside the frame with clear margin from every frame edge; the physical red paint lettering reading exactly FIVE STAR on that outward red wall stays fully legible from the first frame to the last frame, with its black tyre and support legs planted at the same spot at the same believable scale. The wheelbarrow does not move and nobody touches it. LIGHT AND LOOK: shot on smartphone vlog camera, natural clean daylight neutral white balance, true-to-life colors, realistic matte human skin with visible fine pores, no plastic shine, no waxy skin, no glass skin, no yellow or orange tint, no artificial golden glow, zero CGI, authentic non-AI documentary look, clean frame without camera HUD, no REC icon, no viewfinder brackets, no camera display overlay. Zero invented letters, numbers, logos, signage, subtitles, titles or watermarks anywhere in the frame, including his shirt, trousers and hair. Keep his face, clothing and the wheelbarrow consistent throughout the whole clip.",
+      "dialogue": "Babi hutan masuk kebun, wak. Piringan dibongkar, akar muda habis. Kawan jaga pakai apa?",
+      "dialogue_start_seconds": 0.3,
+      "dialogue_read_seconds": 11.2,
+      "action_end_seconds": 11.6
+    }
+  ],
+  "references": [
+    "FOTO_KARAKTER/PakVincent/pakvincent_three_expression_sheet.jpg",
+    "FOTO_KARAKTER/PakVincent/pakvincent_fullbody_turnaround.jpg",
+    "characters/isk/assets/brand/kereta_sorong_five_star_angle.jpg"
+  ],
+  "flow_ingredients": [
+    "Flow Character: Pak Vincent",
+    "characters/isk/assets/brand/kereta_sorong_five_star_angle.jpg"
+  ],
+  "flow": {
+    "account_id": "flow_5",
+    "model": "Omni 1.2 Flash",
+    "resolution": "720p",
+    "aspect_ratio": "9:16",
+    "outputs": 1,
+    "duration_seconds": 12,
+    "duration_options_seconds": [3, 10, 15],
+    "estimated_credits_displayed": null,
+    "duration_credit_verified": false,
+    "references_attached": 2,
+    "identity_chip_policy": "Memakai entitas Personal Flow Character Pak Vincent sebagai chip identitas, ditambah satu foto produk kereta sorong FIVE STAR.",
+    "verified_from": "Pembacaan live panel Flow flow_5 (port 9334) 2 Desember 2026 16.31 WIB: settings 'Video · 720p · 12 dtk crop_9_16 x1', saldo akun 297 kredit dari sync_flow_status.js."
+  },
+  "trend_sources": [
+    {
+      "url": "https://sawitindonesia.com/pengendalian-hama-babi-hutan",
+      "title": "Sawit Indonesia: Pengendalian Hama Babi Hutan",
+      "observed_at": "2026-12-02T16:18:00+07:00",
+      "evidence": "Dibaca 2 Desember 2026, terbit 3 September 2014. Babi hutan menyerang pohon sawit yang baru ditanam atau berusia muda sehingga tanaman rusak bahkan mati; kerusakan terjadi pada akar makan (feeding roots) di sekitar piringan sehingga penyerapan air dan hara terhambat dan memicu penyakit akar. Umbut pohon dan tandan buah juga jadi sasaran. Perangkap disarankan dipasang November sampai Desember karena masa bunting."
+    },
+    {
+      "url": "https://sinta.ditjenbun.pertanian.go.id/babi-hutan",
+      "title": "Ditjenbun SinTa: Babi Hutan",
+      "observed_at": "2026-12-02T16:19:00+07:00",
+      "evidence": "Dibaca 2 Desember 2026. Kearifan lokal Kecamatan Ketahun Bengkulu Utara memasang pagar seng setinggi kurang lebih 40 cm mengelilingi batang tanaman kelapa sawit sejak mulai tanam sampai umur 2 tahun; pagar hidup salak berjarak tanam 35 sampai 40 cm juga dilaporkan efektif menahan babi hutan masuk lahan."
+    },
+    {
+      "url": "https://iopri.co.id/warta/download/211",
+      "title": "Warta PPKS Vol 18 No 1 2013: Design Pagar Individu untuk Hama Babi Hutan dan Landak",
+      "observed_at": "2026-12-02T16:21:00+07:00",
+      "evidence": "Susanto dan Prasetyo, PPKS. Babi hutan dan landak hama utama pada sawit yang baru ditanam. Uji pagar individu di Desa Muara Danau Tanjung Jabung Barat Jambi: pagar kayu segitiga terbaik dengan kematian tanaman 0 persen selama tiga bulan, pagar seng 7,62 persen, pagar kayu trempinis 5,71 persen; pagar seng relatif tahan cuaca karena seng tetap melingkar walau tiang lapuk."
+    }
+  ],
+  "historical_fact_sources": [],
+  "new_biography_facts": [],
+  "promotional": false,
+  "source_note": "Serangan babi hutan pada sawit muda, kerusakan akar makan di piringan, dan waktu bunting November sampai Desember mengacu artikel Sawit Indonesia. Pagar seng 40 cm sejak tanam sampai umur 2 tahun mengacu Ditjenbun SinTa. Perbandingan jenis pagar individu dan angka kematian tanaman mengacu Warta PPKS Vol 18 No 1 2013. Kereta sorong FIVE STAR hanya properti kerja latar dan tidak disebut di dialog maupun caption.",
+  "production_note": "Satu klip 12 detik 720p native 9:16. Dialog tiga frasa 14 kata: frasa pertama beat 0.3-3.8 detik, frasa kedua 4.2-7.8 detik, frasa ketiga 9.0-11.2 detik. Kepala wajib terbuka tanpa topi sesuai signature_wardrobe profil. Sisi luar bak kereta diarahkan tiga perempat ke kamera dan wajib terbaca sejak frame pertama sampai akhir. Satu properti di tangan kanan (pelepah robek) dari awal sampai akhir, kereta diam. Frame mentah wajib bebas teks AI, lalu dirakit python3 -m app.media --character pak_vincent menjadi characters/pak_vincent/content/pak_vincent-2026-12-02/vin_021226_v1.mp4."
+}
