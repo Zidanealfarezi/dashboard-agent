@@ -58,7 +58,7 @@
       "id": "flow_2",
       "reported_monthly_credits": 1000,
       "balance_verified": true,
-      "verified_balance": 50,
+      "verified_balance": 20,
       "assigned_character": "isk",
       "target_resolution": "720p",
       "project_url": "https://flow.google.com/project/33b10f02-20fa-4df2-87c3-ca4696d342c6",
@@ -68,10 +68,10 @@
       "email": "coralgaming88@gmail.com",
       "chrome_profile_label": "Coral Gaming (FLOW)",
       "subscription_tier_observed": "FREE",
-      "balance_verified_at": "2026-12-02T11:02:27+07:00",
+      "balance_verified_at": "2026-12-02T11:07:30+07:00",
       "project_title": "intansuarkartika",
       "credits_reset_label_as_displayed": "Kredit diperbarui setiap hari pukul 10.35",
-      "balance_source": "Sinkronisasi CDP otomatis 2026-12-02T11:02:27+07:00: 50 kredit Google Flow (intansuarkartika)."
+      "balance_source": "Sinkronisasi CDP otomatis 2026-12-02T11:07:30+07:00: 20 kredit Google Flow (intansuarkartika)."
     },
     {
       "id": "flow_3",
