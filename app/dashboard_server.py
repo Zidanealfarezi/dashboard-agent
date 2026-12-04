@@ -11,6 +11,7 @@ import json
 import sqlite3
 import mimetypes
 import urllib.parse
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from http.server import HTTPServer, BaseHTTPRequestHandler
 from socketserver import ThreadingMixIn
@@ -38,6 +39,28 @@ def load_json(path):
         except Exception:
             return None
     return None
+
+
+def flow_balance_snapshot(accounts, now):
+    balances = []
+    for account in accounts:
+        balance = account.get('verified_balance')
+        stamp = account.get('balance_verified_at')
+        checked_at = None
+        if account.get('balance_verified') is True and type(balance) is int and balance >= 0 and isinstance(stamp, str):
+            try:
+                checked_at = datetime.fromisoformat(stamp.replace('Z', '+00:00'))
+            except ValueError:
+                pass
+        verified = checked_at is not None and checked_at.tzinfo is not None and checked_at <= now
+        balances.append({
+            'id': account['id'],
+            'assigned_character': account.get('assigned_character'),
+            'verified_balance': balance if verified else None,
+            'balance_verified_at': stamp if verified else None,
+            'balance_fresh': verified and now - checked_at <= timedelta(hours=24),
+        })
+    return balances
 
 try:
     from app.system_monitor import get_combined_agent_status
@@ -221,8 +244,9 @@ class DashboardHandler(BaseHTTPRequestHandler):
                 latest_publication = None
 
             flow_cfg = load_json(CONFIG_DIR / "flow_accounts.json") or {}
-            flow_accounts = flow_cfg.get("accounts", [])
-            total_credits = sum((acc.get("verified_balance") or acc.get("reported_monthly_credits") or 0) for acc in flow_accounts)
+            flow_accounts = flow_balance_snapshot(flow_cfg.get("accounts", []), datetime.now(timezone.utc))
+            fresh_balances = [acc['verified_balance'] for acc in flow_accounts if acc['balance_fresh']]
+            total_credits = sum(fresh_balances) if fresh_balances else None
 
             recent_pubs = cur.execute("""
                 SELECT 
@@ -706,16 +730,15 @@ class DashboardHandler(BaseHTTPRequestHandler):
         <!-- CARD 3: VIVID CYAN (WORKING FLOW CREDITS) -->
         <div class="bg-gradient-to-br from-[#00d5dc] to-[#25e2e8] rounded-2xl p-5 text-slate-900 shadow-md flex flex-col justify-between border border-[#00c5cc] min-h-[145px]">
           <div class="flex items-center justify-between">
-            <span class="text-xs font-bold text-slate-800">Total Working Flow Balance</span>
-            <span id="hero-flow-accounts-badge" class="text-[10px] px-2 py-0.5 rounded-md bg-slate-900/10 font-bold uppercase">5 Akun Pro</span>
+            <span class="text-xs font-bold text-slate-800">Saldo Google Flow Terverifikasi</span>
+            <span id="hero-flow-accounts-badge" class="text-[10px] px-2 py-0.5 rounded-md bg-slate-900/10 font-bold uppercase">Memuat</span>
           </div>
           <div>
-            <h2 id="hero-total-credits" class="text-2xl font-black text-slate-950 tracking-tight">3,883 <span class="text-sm font-semibold">KREDIT</span></h2>
+            <h2 id="hero-total-credits" class="text-2xl font-black text-slate-950 tracking-tight">—</h2>
             <p class="text-[11px] text-slate-800 font-medium">Resolusi Baku 720p &bull; Varian 3 M4 Upscale</p>
           </div>
           <div class="flex items-center justify-between text-xs border-t border-slate-900/10 pt-2">
-            <span class="text-[11px] text-slate-800">Kapasitas Produksi:</span>
-            <span id="hero-flow-capacity" class="font-bold text-slate-950">~161 Video Baru</span>
+            <span class="text-[11px] text-slate-800">Diperiksa dalam 24 jam terakhir</span>
           </div>
         </div>
 
@@ -769,12 +792,11 @@ class DashboardHandler(BaseHTTPRequestHandler):
         <!-- MICRO CHART 3: KREDIT PER TALENT -->
         <div class="bg-white rounded-2xl p-4 shadow-sm border border-slate-200/70 flex items-center justify-between">
           <div>
-            <p class="text-xs text-slate-500 font-medium">Cadangan Flow Kredit</p>
+            <p class="text-xs text-slate-500 font-medium">Verifikasi Saldo Flow</p>
             <div class="flex items-baseline space-x-2 mt-1">
-              <span id="micro-flow-accounts" class="text-xl font-extrabold text-slate-900">5 Akun Pro</span>
-              <span id="micro-flow-badge" class="text-[10px] font-bold text-cyan-600 bg-cyan-50 px-1.5 py-0.5 rounded-md">Healthy</span>
+              <span id="micro-flow-accounts" class="text-xl font-extrabold text-slate-900">—</span>
             </div>
-            <p id="micro-flow-sub" class="text-[10px] text-slate-400 mt-0.5">Semua Profil Terisolasi</p>
+            <p class="text-[10px] text-slate-400 mt-0.5">Akun diperiksa dalam 24 jam terakhir</p>
           </div>
           <!-- Bar visual representation -->
           <div class="flex items-end space-x-1.5 h-12" id="micro-flow-bars">
@@ -944,37 +966,9 @@ class DashboardHandler(BaseHTTPRequestHandler):
             <div class="pt-4 border-t border-slate-100">
               <div class="flex items-center justify-between mb-2">
                 <span class="text-[11px] font-bold text-slate-400 uppercase tracking-wider block">Akun Google Flow</span>
-                <span class="text-[10px] font-bold text-purple-600 bg-purple-50 px-2 py-0.5 rounded-md">5 Profil Terhubung</span>
               </div>
               <div class="grid grid-cols-2 gap-2 text-xs" id="overview-flow-accounts-list">
-                <div class="p-2.5 bg-slate-50 rounded-xl border border-slate-100 flex flex-col justify-between">
-                  <span class="text-[10px] text-slate-500 font-medium truncate block">flow_1 (dinda)</span>
-                  <div class="flex items-baseline justify-between mt-1">
-                    <span class="font-bold text-purple-700 font-mono text-xs">323</span>
-                    <span class="text-[9px] text-slate-400">Kredit</span>
-                  </div>
-                </div>
-                <div class="p-2.5 bg-slate-50 rounded-xl border border-slate-100 flex flex-col justify-between">
-                  <span class="text-[10px] text-slate-500 font-medium truncate block">flow_2 (isk)</span>
-                  <div class="flex items-baseline justify-between mt-1">
-                    <span class="font-bold text-purple-700 font-mono text-xs">1,008</span>
-                    <span class="text-[9px] text-slate-400">Kredit</span>
-                  </div>
-                </div>
-                <div class="p-2.5 bg-slate-50 rounded-xl border border-slate-100 flex flex-col justify-between">
-                  <span class="text-[10px] text-slate-500 font-medium truncate block">flow_3 (bang_ray)</span>
-                  <div class="flex items-baseline justify-between mt-1">
-                    <span class="font-bold text-purple-700 font-mono text-xs">926</span>
-                    <span class="text-[9px] text-slate-400">Kredit</span>
-                  </div>
-                </div>
-                <div class="p-2.5 bg-slate-50 rounded-xl border border-slate-100 flex flex-col justify-between">
-                  <span class="text-[10px] text-slate-500 font-medium truncate block">flow_5 (pak_vincent)</span>
-                  <div class="flex items-baseline justify-between mt-1">
-                    <span class="font-bold text-purple-700 font-mono text-xs">906</span>
-                    <span class="text-[9px] text-slate-400">Kredit</span>
-                  </div>
-                </div>
+                <p class="col-span-2 text-slate-500">Memuat saldo terakhir…</p>
               </div>
             </div>
           </div>
@@ -1395,21 +1389,19 @@ class DashboardHandler(BaseHTTPRequestHandler):
     }
 
     async function refreshData() {
+      let overviewLoaded = false;
       try {
-        const res = await fetch('/api/overview');
+        const res = await fetch('/api/overview', { cache: 'no-store' });
+        if (!res.ok) throw new Error(`Overview HTTP ${res.status}`);
         const data = await res.json();
+        overviewLoaded = true;
 
         // 1. Hero Card 3: Working Flow Credits & Capacity
-        if (data.total_credits !== undefined) {
-          const heroCreditsEl = document.getElementById('hero-total-credits');
-          if (heroCreditsEl) {
-            heroCreditsEl.innerHTML = `${Number(data.total_credits).toLocaleString()} <span class="text-sm font-semibold">KREDIT</span>`;
-          }
-          const capEl = document.getElementById('hero-flow-capacity');
-          if (capEl) {
-            const cap = Math.floor(Number(data.total_credits) / 24);
-            capEl.innerText = `~${cap} Video Baru`;
-          }
+        const heroCreditsEl = document.getElementById('hero-total-credits');
+        if (heroCreditsEl) {
+          heroCreditsEl.textContent = Number.isInteger(data.total_credits)
+            ? `${data.total_credits.toLocaleString('id-ID')} Kredit`
+            : '—';
         }
 
         // 2. Hero Card 1: Latest Published Video
@@ -1466,9 +1458,9 @@ class DashboardHandler(BaseHTTPRequestHandler):
         const flowAccountsEl = document.getElementById('micro-flow-accounts');
         const flowAccountsBadge = document.getElementById('hero-flow-accounts-badge');
         if (flowAccountsEl && data.flow_accounts) {
-          const accCount = data.flow_accounts.length;
-          flowAccountsEl.innerText = `${accCount} Akun Pro`;
-          if (flowAccountsBadge) flowAccountsBadge.innerText = `${accCount} Akun Pro`;
+          const freshCount = data.flow_accounts.filter(account => account.balance_fresh).length;
+          flowAccountsEl.innerText = `${freshCount}/${data.flow_accounts.length}`;
+          if (flowAccountsBadge) flowAccountsBadge.innerText = `${freshCount} akun terkini`;
         }
 
         // 5. Right Column Dynamic Widgets
@@ -1519,6 +1511,12 @@ class DashboardHandler(BaseHTTPRequestHandler):
         `;
         lucide.createIcons();
       } catch (e) {
+        if (!overviewLoaded) {
+          document.getElementById('hero-total-credits').textContent = '—';
+          document.getElementById('micro-flow-accounts').textContent = '—';
+          document.getElementById('hero-flow-accounts-badge').textContent = 'Gagal dimuat';
+          renderFlowAccountsSummary([]);
+        }
         console.error("Failed to load overview:", e);
       }
     }
@@ -1573,17 +1571,27 @@ class DashboardHandler(BaseHTTPRequestHandler):
 
     function renderFlowAccountsSummary(accounts) {
       const container = document.getElementById('overview-flow-accounts-list');
-      if (!container || !accounts) return;
+      if (!container) return;
+      if (!accounts?.length) {
+        container.innerHTML = '<p class="col-span-2 text-slate-500">Saldo Flow belum tersedia.</p>';
+        return;
+      }
+      const timestampFormat = new Intl.DateTimeFormat('id-ID', {
+        dateStyle: 'medium', timeStyle: 'short', timeZone: 'Asia/Jakarta'
+      });
       container.innerHTML = accounts.map(acc => {
-        const bal = acc.verified_balance ?? acc.reported_monthly_credits ?? 0;
-        const charName = acc.assigned_character || acc.display_name || acc.id;
+        const hasBalance = Number.isInteger(acc.verified_balance);
+        const balance = hasBalance ? acc.verified_balance.toLocaleString('id-ID') : '—';
+        const name = escapeHtml(acc.assigned_character ? `${acc.id} (${acc.assigned_character})` : acc.id);
+        const checkedAt = hasBalance ? `${timestampFormat.format(new Date(acc.balance_verified_at))} WIB` : 'Belum diverifikasi';
         return `
           <div class="p-2.5 bg-slate-50 rounded-xl border border-slate-100 hover:bg-white hover:border-purple-200 transition-all flex flex-col justify-between">
-            <span class="text-[10px] text-slate-500 font-medium truncate block" title="${escapeHtml(acc.id)} (${escapeHtml(charName)})">${acc.id} (${charName})</span>
+            <span class="text-[10px] text-slate-500 font-medium truncate block" title="${name}">${name}</span>
             <div class="flex items-baseline justify-between mt-1">
-              <span class="font-bold text-purple-700 font-mono text-xs">${Number(bal).toLocaleString()}</span>
-              <span class="text-[9px] text-slate-400">Kredit</span>
+              <span class="font-bold text-purple-700 font-mono text-xs">${balance}</span>
+              ${hasBalance ? '<span class="text-[9px] text-slate-400">Kredit</span>' : ''}
             </div>
+            <span class="mt-1 text-[10px] ${acc.balance_fresh ? 'text-slate-500' : 'text-amber-700'}">${hasBalance && !acc.balance_fresh ? 'Data lama · ' : ''}${checkedAt}</span>
           </div>
         `;
       }).join('');
